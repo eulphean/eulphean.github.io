@@ -1,0 +1,92 @@
+/* amaykataria design system: core tokens (shared by every site) + the Art theme.
+   Values taken from Design-System-v2 and the Site-10 prototype. */
+
+:root {
+  /* spacing */
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px;
+  --space-6: 32px; --space-7: 48px; --space-8: 64px; --space-9: 96px; --space-10: 128px;
+
+  /* radius */
+  --radius-sm: 10px;      /* thumbnails */
+  --radius-ctl: 14px;     /* buttons inside glass */
+  --radius-media: 20px;   /* images */
+  --radius-panel: 28px;   /* cards, modals */
+  --radius-pill: 999px;   /* chips, fields */
+
+  /* motion */
+  --dur-fast: .25s; --dur-med: .6s; --dur-slow: 1.2s; --dur-page: 2.75s;
+  --ease-settle: cubic-bezier(.22, 1, .36, 1);
+  --ease-line: cubic-bezier(.37, 0, .63, 1);
+  --ease-cut: cubic-bezier(.65, 0, .35, 1);
+
+  /* the gold bead. Core, because every site draws the same line. */
+  --gold-hi: #FFE6A8;
+  --gold: #F2B544;
+  --gold-deep: #D98A2B;
+  --color-ink-on-gold: #16203A;
+
+  /* focus */
+  --focus-ring: 2px solid var(--gold);
+}
+
+html.theme-art {
+  font-family: var(--font-body);
+  background: var(--color-surface);
+  color: var(--color-fg);
+}
+
+/* ---------- Art theme (amaykataria.com) ---------- */
+.theme-art {
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Instrument Sans', system-ui, sans-serif;
+  --font-label: 'DM Mono', ui-monospace, monospace;
+}
+
+.theme-art.mode-light {
+  --color-surface: #FAFAF7;
+  --color-surface-alt: #F0EFEA;
+  --color-fg: #16203A;
+  --color-fg-rgb: 22, 32, 58;
+  --color-fg-soft: #3A4170;
+  --color-fg-muted: #6A665E;
+  --color-accent: #A0511C;        /* accent as text */
+  --color-accent-fill: #F2B544;   /* gold: lines, beads, stamp */
+  --color-on-accent: #16203A;
+  --color-border: rgba(22, 32, 58, .14);
+  --color-chip-bg: rgba(255, 255, 255, .55);
+  --glass-tint: rgba(250, 250, 247, .36);
+  --glass-face: .35;
+  --glass-edge: .55;
+  /* holographic card */
+  --card-ink: #16203A;
+  --card-muted: rgba(22, 32, 58, .62);
+  --card-face: linear-gradient(160deg, rgba(255,255,255,.62) 0%, rgba(255,255,255,.34) 55%, rgba(255,255,255,.46) 100%);
+  --card-rim: rgba(255, 255, 255, .85);
+  --card-rim2: rgba(22, 32, 58, .08);
+  --card-edge: rgba(255, 255, 255, .35);
+  --card-shadow: rgba(22, 32, 58, .28);
+}
+
+.theme-art.mode-dark {
+  --color-surface: #232B3B;
+  --color-surface-alt: #2D3648;
+  --color-fg: #F1EEE6;
+  --color-fg-rgb: 241, 238, 230;
+  --color-fg-soft: #CBC9DE;
+  --color-fg-muted: #9E9CB8;
+  --color-accent: #F2B544;
+  --color-accent-fill: #F2B544;
+  --color-on-accent: #232B3B;
+  --color-border: rgba(241, 238, 230, .14);
+  --color-chip-bg: rgba(35, 43, 59, .35);
+  --glass-tint: rgba(35, 43, 59, .58);
+  --glass-face: .10;
+  --glass-edge: .35;
+  --card-ink: #F1EEE6;
+  --card-muted: rgba(241, 238, 230, .66);
+  --card-face: linear-gradient(160deg, rgba(255,255,255,.16) 0%, rgba(255,255,255,.05) 55%, rgba(255,255,255,.09) 100%);
+  --card-rim: rgba(255, 255, 255, .32);
+  --card-rim2: rgba(0, 0, 0, .25);
+  --card-edge: rgba(255, 255, 255, .12);
+  --card-shadow: rgba(0, 0, 0, .55);
+}

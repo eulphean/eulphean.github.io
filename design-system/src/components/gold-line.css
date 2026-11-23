@@ -1,0 +1,101 @@
+.gold-line {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 7px;
+}
+
+.gold-line__bead {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 3px;
+  height: 6px;
+  opacity: 0;
+  background: radial-gradient(
+    circle at 50% 40%,
+    var(--gold-hi) 0%,
+    var(--gold) 50%,
+    var(--gold-deep) 100%
+  );
+  transition: left var(--dur-slow) var(--ease-line), opacity 0.5s ease 1s;
+}
+
+.gold-line__bead--l {
+  margin-left: -3px;
+  border-radius: 99px 0 0 99px;
+}
+
+.gold-line__bead--r {
+  border-radius: 0 99px 99px 0;
+}
+
+.gold-line__line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 2.5px;
+  height: 1px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transition: transform var(--dur-slow) var(--ease-line);
+}
+
+.lk {
+  color: var(--color-fg);
+  text-decoration: none;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  font: inherit;
+  padding: 0;
+}
+
+.lk:hover,
+.lk:focus-visible {
+  color: var(--color-accent);
+}
+
+.lk:hover .gold-line__bead,
+.lk:focus-visible .gold-line__bead,
+.is-selected .gold-line__bead {
+  opacity: 1;
+  transition: opacity var(--dur-fast) ease, left var(--dur-slow) var(--ease-line);
+}
+
+.lk:hover .gold-line__bead--l,
+.lk:focus-visible .gold-line__bead--l,
+.is-selected .gold-line__bead--l {
+  left: 0;
+}
+
+.lk:hover .gold-line__bead--r,
+.lk:focus-visible .gold-line__bead--r,
+.is-selected .gold-line__bead--r {
+  left: 100%;
+}
+
+.lk:hover .gold-line__line,
+.lk:focus-visible .gold-line__line,
+.is-selected .gold-line__line {
+  transform: scaleX(1);
+}
+
+.lk:focus-visible,
+.btn:focus-visible,
+.seg__btn:focus-visible,
+.field__submit:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 3px;
+}
+
+.pill .gold-line {
+  padding-bottom: 0;
+}
+
+.pill .gold-line__bead {
+  bottom: -6px;
+}
+
+.pill .gold-line__line {
+  bottom: -3.5px;
+}

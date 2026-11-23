@@ -1,0 +1,14 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gold-line__bead,
+  .gold-line__line,
+  .btn,
+  .field__submit {
+    transition: none;
+  }
+}

@@ -1,0 +1,27 @@
+.seg {
+  position: relative;
+  display: inline-flex;
+  gap: 2px;
+  padding: 6px 8px;
+  border-radius: 28px;
+}
+
+.seg__btn {
+  position: relative;
+  z-index: 1;
+  height: 44px;
+  padding: 2px 14px 0;
+  border: 0;
+  border-radius: var(--radius-ctl);
+  background: transparent;
+  color: var(--color-fg);
+  cursor: pointer;
+  font-family: var(--font-label);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.seg__btn.is-selected {
+  color: var(--color-accent);
+}

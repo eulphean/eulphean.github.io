@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Design system v2 · Core + site themes (Art: light and dark)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&amp;family=DM+Mono:wght@400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+/* ---------- CORE (shared by every site) ---------- */
+.ds{--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;--space-9:96px;--space-10:128px;
+  --radius-sm:10px;--radius-ctl:14px;--radius-media:20px;--radius-panel:28px;--radius-pill:999px;
+  --dur-fast:.25s;--dur-med:.6s;--dur-slow:1.2s;--dur-page:2.75s;
+  --ease-settle:cubic-bezier(.22,1,.36,1);--ease-line:cubic-bezier(.37,0,.63,1);--ease-cut:cubic-bezier(.65,0,.35,1);
+  --font-display:'Cormorant Garamond',Georgia,serif;--font-body:'Instrument Sans',system-ui,sans-serif;--font-label:'DM Mono',ui-monospace,monospace;
+  font-family:var(--font-body);color:var(--fg);background:var(--surface);transition:background .4s ease,color .4s ease}
+/* ---------- SITE THEME: Art (amaykataria.com) ---------- */
+.theme-light{--surface:#FAFAF7;--surface-alt:#F0EFEA;--fg:#16203A;--fg-rgb:22,32,58;--fg-soft:#3A4170;--fg-muted:#6A665E;--accent:#A0511C;--accent-fill:#F2B544;--on-accent:#16203A;--border:rgba(22,32,58,.14);--chip-bg:rgba(255,255,255,.55);--glass-tint:rgba(250,250,247,.36);--glass-face:.35;--glass-edge:.55;--scrim:rgba(22,32,58,.18);--shadow-media:0 40px 80px -46px rgba(22,32,58,.55)}
+.theme-dark{--surface:#232B3B;--surface-alt:#2D3648;--fg:#F1EEE6;--fg-rgb:241,238,230;--fg-soft:#CBC9DE;--fg-muted:#9E9CB8;--accent:#F2B544;--accent-fill:#F2B544;--on-accent:#232B3B;--border:rgba(241,238,230,.14);--chip-bg:rgba(35,43,59,.35);--glass-tint:rgba(35,43,59,.58);--glass-face:.10;--glass-edge:.35;--scrim:rgba(8,11,20,.55);--shadow-media:0 40px 80px -40px rgba(0,0,0,.7)}
+.ds *{box-sizing:border-box}
+.wrap{max-width:1312px;margin:0 auto;padding:72px 64px 120px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:40px;padding-bottom:40px;border-bottom:1px solid var(--border)}
+.kick{display:block;font-family:var(--font-label);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--fg-muted)}
+.h1{margin:14px 0 16px;font-family:var(--font-display);font-weight:400;font-size:88px;line-height:.95;letter-spacing:-.01em}
+.intro{margin:0;max-width:720px;font-size:18px;line-height:1.6;color:var(--fg-muted)}
+.sec{padding-top:112px}
+.sec-h{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;align-items:baseline;margin-bottom:40px}
+.sec-no{font-family:var(--font-label);font-size:12px;letter-spacing:.14em;color:var(--accent)}
+.sec-t{margin:0;font-family:var(--font-display);font-weight:400;font-size:52px;line-height:1}
+.sec-d{grid-column:2;margin:12px 0 0;max-width:720px;font-size:16px;line-height:1.6;color:var(--fg-muted)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.box{position:relative;padding:28px;border-radius:var(--radius-panel);box-shadow:inset 0 0 0 1px var(--border);background:var(--surface)}
+.box h3{margin:10px 0 10px;font-family:var(--font-display);font-weight:400;font-size:32px;line-height:1.05}
+.box p{margin:0;font-size:15px;line-height:1.6;color:var(--fg-muted)}
+.box ul{margin:14px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14.5px}
+.box li{display:flex;gap:10px}.box li::before{content:'';flex:0 0 5px;height:5px;margin-top:8px;border-radius:50%;background:var(--accent-fill)}
+.tagS{display:inline-block;padding:5px 10px 4px;border-radius:999px;background:var(--chip-bg);box-shadow:inset 0 0 0 1px var(--border);font-family:var(--font-label);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.arrow{display:flex;align-items:center;justify-content:center;font-family:var(--font-label);font-size:12px;color:var(--fg-muted)}
+.layers{display:grid;grid-template-columns:1fr 40px 1fr 40px 1fr;align-items:stretch}
+/* glass recipe */
+.glass{position:relative;isolation:isolate}
+.glass::before{content:'';position:absolute;inset:0;border-radius:inherit;z-index:-1;background:linear-gradient(150deg,rgba(255,255,255,var(--glass-face)),transparent 44%),linear-gradient(var(--glass-tint),var(--glass-tint));-webkit-backdrop-filter:blur(8px) saturate(1.3);backdrop-filter:blur(8px) saturate(1.3);box-shadow:inset 0 0 0 .75px rgba(255,255,255,var(--glass-edge)),inset 0 1px 1px rgba(255,255,255,calc(var(--glass-edge) * 1.6)),0 10px 30px -14px rgba(0,0,0,.25)}
+/* color */
+.themes{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.tpanel{padding:28px;border-radius:var(--radius-panel);background:var(--surface);color:var(--fg);box-shadow:inset 0 0 0 1px var(--border)}
+.tpanel .kick{margin-bottom:18px}
+.sw{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:16px;align-items:center;padding:10px 0;border-bottom:1px solid var(--border)}
+.sw i{display:block;width:56px;height:40px;border-radius:12px;box-shadow:inset 0 0 0 1px var(--border)}
+.sw b{font-weight:500;font-size:14.5px}.sw span{display:block;font-family:var(--font-label);font-size:10.5px;letter-spacing:.08em;color:var(--fg-muted);margin-top:2px}
+.sw code{font-family:var(--font-label);font-size:11px;color:var(--fg-muted)}
+/* type */
+.type-row{display:grid;grid-template-columns:220px minmax(0,1fr) 260px;gap:32px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--border)}
+.type-row .meta{font-family:var(--font-label);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--fg-muted);line-height:1.6}
+/* space / radius */
+.sp{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap}
+.sp div{display:flex;flex-direction:column;align-items:center;gap:8px;font-family:var(--font-label);font-size:10.5px;color:var(--fg-muted)}
+.sp i{display:block;background:var(--accent-fill);opacity:.85;border-radius:2px}
+.rad{display:flex;gap:20px;flex-wrap:wrap}
+.rad div{display:flex;flex-direction:column;gap:10px;align-items:center;font-family:var(--font-label);font-size:10.5px;color:var(--fg-muted)}
+.rad i{display:block;width:96px;height:72px;background:var(--surface-alt);box-shadow:inset 0 0 0 1px var(--border)}
+/* motion demos */
+@keyframes dsDraw{0%,15%{transform:scaleX(0)}55%,100%{transform:scaleX(1)}}
+@keyframes dsUp{0%,40%{transform:none}80%,100%{transform:translateY(-52%)}}
+@keyframes dsDown{0%,40%{transform:none}80%,100%{transform:translateY(52%)}}
+@keyframes dsFade{0%,100%{opacity:0;transform:translateY(8px);filter:blur(6px)}30%,80%{opacity:1;transform:none;filter:none}}
+.mo{position:relative;height:150px;border-radius:var(--radius-media);overflow:hidden;background:var(--surface-alt);box-shadow:inset 0 0 0 1px var(--border)}
+.mo .split-t,.mo .split-b{position:absolute;inset:0;background:var(--surface)}
+.mo .split-t{clip-path:inset(0 0 50% 0);animation:dsUp 4s var(--ease-cut) infinite}
+.mo .split-b{clip-path:inset(50% 0 0 0);animation:dsDown 4s var(--ease-cut) infinite}
+.mo .ln{position:absolute;left:0;right:0;top:50%;height:1px;background:var(--accent-fill);animation:dsDraw 4s var(--ease-line) infinite}
+.mo .under{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--font-display);font-size:30px}
+.mo .fade{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--font-display);font-style:italic;font-size:30px;animation:dsFade 4s var(--ease-settle) infinite}
+/* components */
+.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.cmp .tpanel{display:flex;flex-direction:column;gap:22px}
+.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.lbl{font-family:var(--font-label);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--fg-muted);width:100%}
+.nl{position:relative;display:inline-block;padding-bottom:7px}
+.nl .h{position:absolute;bottom:0;left:50%;width:3px;height:6px;opacity:0;background:radial-gradient(circle at 50% 40%,#FFE6A8 0%,#F2B544 50%,#D98A2B 100%);transition:left 1.2s var(--ease-line),opacity .5s ease 1s}
+.nl .h.l{margin-left:-3px;border-radius:99px 0 0 99px}.nl .h.r{border-radius:0 99px 99px 0}
+.nl .u{position:absolute;left:0;right:0;bottom:2.5px;height:1px;background:#F2B544;transform:scaleX(0);transition:transform 1.2s var(--ease-line)}
+.lk{color:var(--fg);text-decoration:none;cursor:pointer;background:none;border:0;font:inherit;padding:0}
+.lk:hover{color:var(--accent)}
+.lk:hover .nl .h{opacity:1;transition:opacity .25s ease,left 1.2s var(--ease-line)}.lk:hover .nl .h.l{left:0}.lk:hover .nl .h.r{left:100%}
+.lk:hover .nl .u{transform:scaleX(1)}
+.lk:focus-visible,.btn:focus-visible,.seg button:focus-visible,.x:focus-visible{outline:2px solid #F2B544;outline-offset:3px}
+.pill{display:inline-flex;align-items:center;gap:10px;height:40px;padding:0 20px;border-radius:999px;background:var(--chip-bg);box-shadow:inset 0 0 0 1px var(--border);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-family:var(--font-label);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.pill .nl{padding-bottom:0}.pill .nl .h{bottom:-6px}.pill .nl .u{bottom:-3.5px}
+.btn{height:50px;padding:0 26px;border:0;border-radius:999px;background:var(--fg);color:var(--surface);cursor:pointer;font-family:var(--font-label);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;transition:background var(--dur-fast) ease,color var(--dur-fast) ease}
+.btn:hover{background:#F2B544;color:#16203A}
+.btn.ghost{background:transparent;color:var(--fg-muted);box-shadow:inset 0 0 0 1px var(--border);cursor:default}
+.seg{position:relative;display:inline-flex;gap:2px;padding:6px 8px;border-radius:28px}
+.seg button{height:44px;padding:2px 14px 0;border:0;border-radius:14px;background:transparent;color:var(--fg);cursor:pointer;font-family:var(--font-label);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.seg button.on{color:var(--accent)}
+.seg button.on .nl .h{opacity:1}.seg button.on .nl .h.l{left:0}.seg button.on .nl .h.r{left:100%}.seg button.on .nl .u{transform:scaleX(1)}
+.field{display:flex;align-items:center;height:46px;padding:4px 4px 4px 18px;border-radius:999px;background:var(--chip-bg);box-shadow:inset 0 0 0 1px var(--border);width:100%;max-width:380px}
+.field:focus-within{box-shadow:inset 0 0 0 1px rgba(242,181,68,.8)}
+.field input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--fg);font:inherit;font-size:15px}
+.field input::placeholder{color:var(--fg-muted)}
+.field button{height:38px;padding:0 18px;border:0;border-radius:999px;background:var(--fg);color:var(--surface);font-family:var(--font-label);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.field button:hover{background:#F2B544;color:#16203A}
+.tag{padding:5px 10px 4px;border-radius:999px;background:var(--chip-bg);box-shadow:inset 0 0 0 1px var(--border);font-family:var(--font-label);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.x{width:44px;height:44px;border:0;border-radius:50%;display:grid;place-items:center;background:var(--chip-bg);box-shadow:inset 0 0 0 1px var(--border);color:var(--fg);cursor:pointer}
+.x:hover{color:var(--accent)}
+.lrow{display:grid;grid-template-columns:70px minmax(0,1fr) 110px;gap:18px;padding:14px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);font-size:15px}
+.lrow .y{font-family:var(--font-label);font-size:11.5px;color:var(--accent)}.lrow .p{color:var(--fg-muted);text-align:right}
+.mini-md{position:relative;padding:26px 26px 22px;border-radius:var(--radius-panel);background:var(--surface);box-shadow:0 0 0 1px var(--border),0 30px 60px -30px rgba(22,32,58,.45)}
+.mini-md .gl{position:absolute;left:24px;right:24px;top:0;height:1px;background:#F2B544}
+.mini-md .x{position:absolute;right:14px;top:14px;width:36px;height:36px}
+.mini-md h4{margin:10px 0 6px;font-family:var(--font-display);font-weight:400;font-size:28px}
+.mini-md p{margin:0;font-size:14px;color:var(--fg-muted)}
+.mini-card{width:150px;height:192px;border-radius:18px;padding:8px;box-shadow:0 18px 30px -22px rgba(0,0,0,.45)}
+.mini-card .a{height:120px;border-radius:12px;background:linear-gradient(135deg,#d9c7a2,#8d7f6a)}
+.theme-dark .mini-card .a{background:linear-gradient(135deg,#6f6656,#3a3f52)}
+.mini-card b{display:block;margin:10px 4px 2px;font-family:var(--font-display);font-weight:400;font-size:18px}
+.mini-card span{display:block;margin:0 4px;font-family:var(--font-label);font-size:9.5px;letter-spacing:.1em;color:var(--fg-muted)}
+.foot{display:flex;justify-content:space-between;align-items:center}
+/* tokens table */
+.tok{width:100%;border-collapse:collapse;font-size:14px}
+.tok th{text-align:left;font-family:var(--font-label);font-weight:400;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--fg-muted);padding:10px 12px;border-bottom:1px solid var(--border)}
+.tok td{padding:11px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+.tok code{font-family:var(--font-label);font-size:12px}
+.tok td.m{color:var(--fg-muted)}
+.sites{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.site .dot{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:8px;vertical-align:-2px;box-shadow:inset 0 0 0 1px var(--border)}
+.tgl{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 18px;border:0;border-radius:999px;background:var(--chip-bg);box-shadow:inset 0 0 0 1px var(--border);color:var(--fg);cursor:pointer;font-family:var(--font-label);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.tgl:hover{color:var(--accent)}
+.tgl:focus-visible{outline:2px solid #F2B544;outline-offset:3px}
+@media (prefers-reduced-motion: reduce){.mo *{animation:none !important}.mo .split-t,.mo .split-b,.mo .ln{display:none}}
+
+/* ===== holographic work card: the real component CSS (from Works 7w) ===== */
+/* ===== 7w: holographic glass work cards (from 7v) ===== */
+.hc-stage{--ink:#16203A;--muted:rgba(22,32,58,.62);  --g-face:linear-gradient(160deg,rgba(255,255,255,.62) 0%,rgba(255,255,255,.34) 55%,rgba(255,255,255,.46) 100%);  --g-rim:rgba(255,255,255,.85);--g-rim2:rgba(22,32,58,.08);--g-edge:rgba(255,255,255,.35);--g-shadow:rgba(22,32,58,.28);  }
+.hc-stage.theme-dark{--ink:#F1EEE6;--muted:rgba(241,238,230,.66);  --g-face:linear-gradient(160deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,.05) 55%,rgba(255,255,255,.09) 100%);  --g-rim:rgba(255,255,255,.32);--g-rim2:rgba(0,0,0,.25);--g-edge:rgba(255,255,255,.12);--g-shadow:rgba(0,0,0,.55)}
+/* the plaque */
+.card{width:380px;height:540px;zoom:var(--z,1);perspective:1300px;outline:none;cursor:pointer}
+.pane{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.22,1,.36,1)}
+.card:hover .pane,.card:focus-visible .pane{transform:rotate3d(1,1,0,20deg)}
+/* thickness: blurred copies of the plaque, 2px proud of it, stacked behind */
+.edge{position:absolute;inset:-2px;border-radius:26px;overflow:hidden;pointer-events:none}
+.edge img{position:absolute;left:-10%;top:-6%;width:120%;height:78%;object-fit:cover;filter:blur(18px) saturate(1.35)}
+.edge::after{content:'';position:absolute;inset:0;background:var(--g-face);box-shadow:inset 0 0 0 1px var(--g-edge)}
+.edge.e1{transform:translateZ(-5px);opacity:.9}
+.edge.e2{transform:translateZ(-10px);opacity:.75}
+.edge.e3{transform:translateZ(-15px);opacity:.6;box-shadow:0 30px 50px -26px var(--g-shadow);transition:box-shadow .7s ease}
+.card:hover .edge.e3{box-shadow:26px 46px 50px -30px var(--g-shadow)}
+/* the face of the glass */
+.face{position:absolute;inset:0;border-radius:24px;background:var(--g-face);-webkit-backdrop-filter:blur(6px) saturate(1.2);backdrop-filter:blur(6px) saturate(1.2);box-shadow:inset 0 0 0 1px var(--g-rim),inset 0 1px 0 var(--g-rim),inset 0 -1px 0 var(--g-rim2);transform:translateZ(0)}
+/* what is printed on the glass */
+.art{position:absolute;left:18px;right:18px;top:18px;height:344px;border-radius:14px;overflow:hidden;transform:translateZ(1px);box-shadow:0 0 0 1px rgba(255,255,255,.25)}
+.art img{width:100%;height:100%;object-fit:cover;display:block}
+.txt{position:absolute;left:26px;right:26px;top:384px;transform:translateZ(1px);display:flex;flex-direction:column;gap:8px}
+.card:hover .refl::before,.card:focus-visible .refl::before{transform:translateX(55%);opacity:1}
+/* gold outline: one bead splits, draws both sides, and vanishes as the line closes */
+.line{position:absolute;left:0;top:0;width:380px;height:540px;overflow:visible;pointer-events:none;transform:translateZ(3px)}
+.line path{fill:none;stroke:#F2B544;stroke-width:1.5;stroke-dasharray:1 1;stroke-dashoffset:1;transition:stroke-dashoffset 1s cubic-bezier(.37,0,.63,1)}
+.card:hover .line path,.card:focus-visible .line path{stroke-dashoffset:0}
+.bead{position:absolute;left:0;top:0;width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;offset-rotate:0deg;offset-distance:0%;background:radial-gradient(circle at 50% 40%,#FFE6A8 0%,#F2B544 50%,#D98A2B 100%);box-shadow:0 0 5px 1px rgba(242,181,68,.5);opacity:0;transform:translateZ(3px);transition:offset-distance 1s cubic-bezier(.37,0,.63,1)}
+.card:hover .bead,.card:focus-visible .bead{offset-distance:100%;animation:bead 1s cubic-bezier(.37,0,.63,1) both}
+/* B: a shorter plaque whose foot sits close under the text */
+.card.b{height:486px}
+.card.b .line{height:486px}
+/* B: the thickness copies are cut to a thin ring, so nothing shows through the middle of the face */
+.card.b .edge{box-sizing:border-box;padding:7px;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.card.b .edge img{height:120%;top:-10%}
+/* B: one even tint across the face, by theme */
+.card.b .face{background:rgba(255,255,255,.42)}
+.hc-stage.theme-dark .card.b .face{background:rgba(255,255,255,.07)}
+.card.b .face{box-shadow:inset 0 0 0 1px var(--g-rim),inset 0 1px 0 var(--g-rim),inset 0 -1px 0 var(--g-rim2),0 30px 50px -26px var(--g-shadow);transition:box-shadow .7s ease}
+.card.b:hover .face{box-shadow:inset 0 0 0 1px var(--g-rim),inset 0 1px 0 var(--g-rim),inset 0 -1px 0 var(--g-rim2),26px 46px 50px -30px var(--g-shadow)}
+/* B: the gold line and its beads sit on the face, not above it */
+.card.b .line,.card.b .bead{transform:translateZ(.5px)}
+.card.b .line{transform:translateZ(.5px)}
+/* C: thickness without a frosted rim: plain glass layers tucked behind the face */
+.card.c .edge{inset:0;padding:0;-webkit-mask:none;mask:none;border-radius:24px}
+.card.c .edge::after{background:rgba(255,255,255,.35);box-shadow:inset 0 0 0 1px rgba(255,255,255,.55)}
+.hc-stage.theme-dark .card.c .edge::after{background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16)}
+.card.c .edge.e3{box-shadow:none}
+/* C: light theme keeps B's face; dark theme gets light-lit edges, the inverse of light's darker edges */
+.hc-stage.theme-dark .card.c .face{background:linear-gradient(160deg,rgba(255,255,255,.13) 0%,rgba(255,255,255,.04) 45%,rgba(255,255,255,.03) 60%,rgba(255,255,255,.09) 100%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.26),inset 0 1px 0 rgba(255,255,255,.38),inset 0 0 28px rgba(255,255,255,.09),0 30px 50px -26px var(--g-shadow)}
+.hc-stage.theme-dark .card.c:hover .face{box-shadow:inset 0 0 0 1px rgba(255,255,255,.26),inset 0 1px 0 rgba(255,255,255,.38),inset 0 0 28px rgba(255,255,255,.09),26px 46px 50px -30px var(--g-shadow)}
+/* C: the reflection is one soft, feathered band of light: no hard edges */
+.card.c .refl::before{top:-40%;bottom:-40%;left:-80%;width:90%;background:linear-gradient(105deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.05) 25%,rgba(255,255,255,.30) 45%,rgba(255,255,255,.12) 58%,rgba(255,255,255,.04) 75%,rgba(255,255,255,0) 100%);filter:blur(10px);transform:translateX(0);transition:transform 1.4s cubic-bezier(.22,1,.36,1),opacity .6s ease}
+.card.c:hover .refl::before,.card.c:focus-visible .refl::before{transform:translateX(150%);opacity:1}
+/* D: C, with B's frosted rim: blurred copies of the work, 2px proud, cut to a ring */
+.card.d .edge{inset:-2px;border-radius:26px;box-sizing:border-box;padding:7px;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.card.d .edge::after{background:var(--g-face);box-shadow:inset 0 0 0 1px var(--g-edge)}
+/* E: a frosted acrylic slab, the plaque's own size and 2px proud, sits behind the clear face; grain, not a copy of the image */
+.card.e .edge{inset:-2px;border-radius:26px;padding:0;-webkit-mask:none;mask:none;overflow:hidden}
+.card.e .edge::after{background:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='160'%20height='160'%3E%3Cfilter%20id='n'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='.85'%20numOctaves='2'%20stitchTiles='stitch'/%3E%3CfeColorMatrix%20values='0%200%200%200%201%20%200%200%200%200%201%20%200%200%200%200%201%20%200%200%200%20.55%200'/%3E%3C/filter%3E%3Crect%20width='100%25'%20height='100%25'%20filter='url(%23n)'/%3E%3C/svg%3E") repeat,linear-gradient(160deg,rgba(255,255,255,.88),rgba(244,243,238,.72) 50%,rgba(255,255,255,.82));background-size:160px 160px,100% 100%;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.9),inset 0 0 10px rgba(255,255,255,.55),inset 0 0 0 2px rgba(22,32,58,.05)}
+.hc-stage.theme-dark .card.e .edge::after{background:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='160'%20height='160'%3E%3Cfilter%20id='n'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='.85'%20numOctaves='2'%20stitchTiles='stitch'/%3E%3CfeColorMatrix%20values='0%200%200%200%201%20%200%200%200%200%201%20%200%200%200%200%201%20%200%200%200%20.22%200'/%3E%3C/filter%3E%3Crect%20width='100%25'%20height='100%25'%20filter='url(%23n)'/%3E%3C/svg%3E") repeat,linear-gradient(160deg,rgba(255,255,255,.11),rgba(255,255,255,.04) 50%,rgba(255,255,255,.08));background-size:160px 160px,100% 100%;box-shadow:inset 0 0 0 1px rgba(255,255,255,.34),inset 0 0 12px rgba(255,255,255,.12)}
+.card.e .edge.e1{transform:translateZ(-1px);opacity:1}
+.card.e .edge.e2{transform:translateZ(-7px);opacity:.75}
+.card.e .edge.e3{transform:translateZ(-13px);opacity:.55;box-shadow:0 30px 50px -26px var(--g-shadow)}
+.card.e:hover .edge.e3{box-shadow:26px 46px 50px -30px var(--g-shadow)}
+/* E: the face is clear and glossy over the frost, with the same highlight on every side */
+.card.e .face{background:linear-gradient(160deg,rgba(255,255,255,.18),rgba(255,255,255,0) 40%,rgba(255,255,255,0) 70%,rgba(255,255,255,.10));-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.75),inset 0 0 0 2px rgba(255,255,255,.18)}
+.hc-stage.theme-dark .card.e .face{background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,0) 40%,rgba(255,255,255,0) 70%,rgba(255,255,255,.06));box-shadow:inset 0 0 0 1px rgba(255,255,255,.30),inset 0 0 0 2px rgba(255,255,255,.06)}
+.card.e:hover .face,.hc-stage.theme-dark .card.e:hover .face{box-shadow:inset 0 0 0 1px rgba(255,255,255,.8),inset 0 0 0 2px rgba(255,255,255,.2)}
+.hc-stage.theme-dark .card.e:hover .face{box-shadow:inset 0 0 0 1px rgba(255,255,255,.36),inset 0 0 0 2px rgba(255,255,255,.08)}
+.hc-stage.theme-dark .card.e .edge.e2{opacity:.35}
+.hc-stage.theme-dark .card.e .edge.e3{opacity:.25}
+/* F, both themes: a clean frosted slab, the plaque's size and 5px proud, behind a clear glossy face; no image copy, so it works for any work */
+.card.f .edge{inset:-5px;border-radius:29px;padding:0;-webkit-mask:none;mask:none;overflow:hidden}
+.card.f .edge img{display:none}
+.card.f .edge::after{background:linear-gradient(160deg,rgba(255,255,255,.78),rgba(244,243,238,.58) 50%,rgba(255,255,255,.72));-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.95),inset 0 0 0 2px rgba(22,32,58,.06),inset 0 0 14px rgba(22,32,58,.07)}
+.card.f .edge.e1{transform:translateZ(-1px);opacity:1}
+.card.f .edge.e2{transform:translateZ(-7px);opacity:.5}
+.card.f .edge.e3{transform:translateZ(-13px);opacity:.35}
+.card.f .face{background:linear-gradient(160deg,rgba(255,255,255,.22),rgba(255,255,255,0) 40%,rgba(255,255,255,0) 70%,rgba(255,255,255,.12));-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.8),inset 0 0 0 2px rgba(255,255,255,.2),0 30px 50px -26px var(--g-shadow)}
+.card.f:hover .face{box-shadow:inset 0 0 0 1px rgba(255,255,255,.85),inset 0 0 0 2px rgba(255,255,255,.22),26px 46px 50px -30px var(--g-shadow)}
+/* F, dark: E's frosted slab behind the clear face, without grain */
+.hc-stage.theme-dark .card.f .edge{padding:0;-webkit-mask:none;mask:none;overflow:hidden}
+.hc-stage.theme-dark .card.f .edge img{display:none}
+.hc-stage.theme-dark .card.f .edge::after{background:linear-gradient(160deg,rgba(255,255,255,.11),rgba(255,255,255,.04) 50%,rgba(255,255,255,.08));-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.34),inset 0 0 12px rgba(255,255,255,.12)}
+.hc-stage.theme-dark .card.f .edge.e1{transform:translateZ(-1px);opacity:1}
+.hc-stage.theme-dark .card.f .edge.e2{transform:translateZ(-7px);opacity:.35}
+.hc-stage.theme-dark .card.f .edge.e3{transform:translateZ(-13px);opacity:.25}
+.hc-stage.theme-dark .card.f .face{background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,0) 40%,rgba(255,255,255,0) 70%,rgba(255,255,255,.06));-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.30),inset 0 0 0 2px rgba(255,255,255,.06),0 30px 50px -26px var(--g-shadow)}
+.hc-stage.theme-dark .card.f:hover .face{box-shadow:inset 0 0 0 1px rgba(255,255,255,.36),inset 0 0 0 2px rgba(255,255,255,.08),26px 46px 50px -30px var(--g-shadow)}
+/* round the frost itself: a backdrop blur is not clipped by a rounded parent inside a 3D card */
+.card.f .edge::after{border-radius:inherit}
+/* the frost only shows as the plaque tilts: at rest the slabs sit flush and unseen behind the face; on hover they step out 3px and fade in */
+.card.f .edge{inset:0;border-radius:24px;opacity:0 !important;transition:inset .6s cubic-bezier(.22,1,.36,1),border-radius .6s cubic-bezier(.22,1,.36,1),opacity .5s ease,box-shadow .7s ease}
+.card.f:hover .edge,.card.f:focus-visible .edge{inset:-3px;border-radius:27px}
+.card.f:hover .edge.e1,.card.f:focus-visible .edge.e1{opacity:1 !important}
+.card.f:hover .edge.e2,.card.f:focus-visible .edge.e2{opacity:.5 !important}
+.card.f:hover .edge.e3,.card.f:focus-visible .edge.e3{opacity:.35 !important}
+.hc-stage.theme-dark .card.f:hover .edge.e2{opacity:.35 !important}
+.hc-stage.theme-dark .card.f:hover .edge.e3{opacity:.25 !important}
+.card.f.o5:hover .edge,.card.f.o5:focus-visible .edge{inset:-5px;border-radius:29px}
+.card.f.o10:hover .edge,.card.f.o10:focus-visible .edge{inset:-10px;border-radius:34px}
+.card.f.o15:hover .edge,.card.f.o15:focus-visible .edge{inset:-15px;border-radius:39px}
+/* depth, not offset: the frost slabs are the face's own size, stacked back into the card; when it tilts,
+   perspective slides them out on the far side only, like the back of a thick block of glass */
+.card.f{--d:15px}
+.card.f.o5{--d:15px}
+.card.f.o10{--d:30px}
+.card.f.o15{--d:45px}
+.card.f .edge,.card.f:hover .edge,.card.f:focus-visible .edge,.card.f.o5:hover .edge,.card.f.o10:hover .edge,.card.f.o15:hover .edge{inset:0;border-radius:24px}
+.card.f .edge{transform:translateZ(-1px);transition:transform .7s cubic-bezier(.22,1,.36,1),opacity .5s ease}
+.card.f:hover .edge.e1,.card.f:focus-visible .edge.e1{transform:translateZ(calc(var(--d) * -1 / 6));opacity:.95 !important}
+.card.f:hover .edge.e2,.card.f:focus-visible .edge.e2{transform:translateZ(calc(var(--d) * -2 / 6));opacity:.8 !important}
+.card.f:hover .edge.e3,.card.f:focus-visible .edge.e3{transform:translateZ(calc(var(--d) * -3 / 6));opacity:.65 !important}
+.card.f:hover .edge.e4,.card.f:focus-visible .edge.e4{transform:translateZ(calc(var(--d) * -4 / 6));opacity:.5 !important}
+.card.f:hover .edge.e5,.card.f:focus-visible .edge.e5{transform:translateZ(calc(var(--d) * -5 / 6));opacity:.38 !important}
+.card.f:hover .edge.e6,.card.f:focus-visible .edge.e6{transform:translateZ(calc(var(--d) * -1));opacity:.28 !important;box-shadow:26px 46px 50px -30px var(--g-shadow)}
+.hc-stage.theme-dark .card.f:hover .edge.e2{opacity:.7 !important}
+.hc-stage.theme-dark .card.f:hover .edge.e3{opacity:.5 !important}
+.hc-stage.theme-dark .card.f:hover .edge.e4{opacity:.38 !important}
+.hc-stage.theme-dark .card.f:hover .edge.e5{opacity:.28 !important}
+.hc-stage.theme-dark .card.f:hover .edge.e6{opacity:.2 !important}
+/* three-layer version: e1–e3 spread across the full depth; e4–e6 are not drawn */
+.card.f.l3 .edge.e4,.card.f.l3 .edge.e5,.card.f.l3 .edge.e6{display:none}
+.card.f.l3:hover .edge.e1,.card.f.l3:focus-visible .edge.e1{transform:translateZ(calc(var(--d) * -1 / 3));opacity:.9 !important}
+.card.f.l3:hover .edge.e2,.card.f.l3:focus-visible .edge.e2{transform:translateZ(calc(var(--d) * -2 / 3));opacity:.6 !important}
+.card.f.l3:hover .edge.e3,.card.f.l3:focus-visible .edge.e3{transform:translateZ(calc(var(--d) * -1));opacity:.35 !important;box-shadow:26px 46px 50px -30px var(--g-shadow)}
+.hc-stage.theme-dark .card.f.l3:hover .edge.e2{opacity:.5 !important}
+.hc-stage.theme-dark .card.f.l3:hover .edge.e3{opacity:.28 !important}
+/* reflections, three ways; all much quieter than C/F */
+.card.r1 .refl::before,.card.r2 .refl::before,.card.r3 .refl::before{transition:none;opacity:0}
+/* R1: one soft band, half the strength, drifts in and rests low on the glass */
+.card.r1 .refl::before{top:-40%;bottom:-40%;left:-80%;width:90%;background:linear-gradient(105deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.03) 25%,rgba(255,255,255,.14) 45%,rgba(255,255,255,.06) 58%,rgba(255,255,255,0) 80%);filter:blur(14px);transform:translateX(0);transition:transform 1.6s cubic-bezier(.22,1,.36,1),opacity .8s ease}
+.card.r1:hover .refl::before,.card.r1:focus-visible .refl::before{transform:translateX(150%);opacity:1}
+/* R2: a quick, faint pass that crosses the whole plaque and is gone */
+.card.r2 .refl::before{top:-40%;bottom:-40%;left:-80%;width:70%;background:linear-gradient(105deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.18) 50%,rgba(255,255,255,0) 100%);filter:blur(12px);transform:translateX(0)}
+.card.r2:hover .refl::before,.card.r2:focus-visible .refl::before{animation:pass 1.5s cubic-bezier(.45,0,.25,1) .1s both}
+/* R3: no sweep; a faint glint fades in along the top-left edge as the glass turns to the light */
+.card.r3 .refl::before{top:0;left:0;right:0;bottom:0;width:auto;background:radial-gradient(70% 45% at 18% 0%,rgba(255,255,255,.22),rgba(255,255,255,0) 70%),linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,0) 35%);filter:none;transform:none;transition:opacity .8s ease}
+.card.r3:hover .refl::before,.card.r3:focus-visible .refl::before{opacity:1;transform:none}
+.card.holo{position:relative;--x:50%;--y:50%;--bg-x:50%;--bg-y:50%;--shx:0px;--shy:30px}
+.card.holo .pane{transition:none !important;will-change:transform}
+.card.holo.leaving .pane{transition:transform .7s cubic-bezier(.22,1,.36,1)}
+.card.holo .holo-shadow{position:absolute;left:26px;right:26px;top:40px;bottom:-6px;border-radius:30px;background:var(--g-shadow);filter:blur(28px);opacity:.55;transform:translate(var(--shx),var(--shy));transition:transform .14s ease-out,opacity .4s ease;pointer-events:none}
+.card.holo.leaving .holo-shadow{transition:transform .7s cubic-bezier(.22,1,.36,1),opacity .4s ease}
+.card.holo:hover .holo-shadow{opacity:.75}
+.card.holo .face{box-shadow:inset 0 0 0 1px rgba(255,255,255,.8),inset 0 0 0 2px rgba(255,255,255,.2),var(--shx) var(--shy) 50px -26px var(--g-shadow) !important;transition:none}
+.hc-stage.theme-dark .card.holo .face{box-shadow:inset 0 0 0 1px rgba(255,255,255,.30),inset 0 0 0 2px rgba(255,255,255,.06),var(--shx) var(--shy) 50px -26px var(--g-shadow) !important}
+.card.holo .edge.e3{box-shadow:none !important}
+.holo-glow{position:absolute;inset:0;border-radius:24px;overflow:hidden;pointer-events:none;transform:translateZ(2px);opacity:0;transition:opacity .4s ease}
+.card.holo:hover .holo-glow{opacity:1}
+.hg-light{position:absolute;inset:0;background:radial-gradient(circle at var(--x) var(--y),rgba(255,255,255,.30) 0%,rgba(255,255,255,.08) 22%,rgba(255,255,255,0) 45%)}
+.hg-iri{position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,120,200,0) 0%,rgba(120,210,255,.16) 25%,rgba(255,230,140,.12) 45%,rgba(190,140,255,.16) 65%,rgba(120,255,210,.10) 82%,rgba(255,120,200,0) 100%);background-size:220% 220%;background-position:var(--bg-x) var(--bg-y);mix-blend-mode:overlay;opacity:.9}
+.hc-stage.theme-dark .hg-iri{mix-blend-mode:screen;opacity:.55}
+/* edges you can read: each frost layer gets a crisp 1px rim; the frost fill stays faint */
+.card.holo .edge::after{box-shadow:inset 0 0 0 1px rgba(22,32,58,.42) !important}
+.hc-stage.theme-dark .card.holo .edge::after{box-shadow:inset 0 0 0 1px rgba(255,255,255,.42) !important}
+.card.holo:hover .edge.e1{opacity:1 !important}
+.card.holo:hover .edge.e2{opacity:.8 !important}
+.card.holo:hover .edge.e3{opacity:.6 !important}
+/* dark: lift the back layers so the depth reads */
+.hc-stage.theme-dark .card.holo .edge::after{background:linear-gradient(160deg,rgba(255,255,255,.38),rgba(255,255,255,.24) 50%,rgba(255,255,255,.32)) !important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.75) !important}
+.hc-stage.theme-dark .card.holo:hover .edge.e1{opacity:1 !important}
+.hc-stage.theme-dark .card.holo:hover .edge.e2{opacity:.8 !important}
+.hc-stage.theme-dark .card.holo:hover .edge.e3{opacity:.6 !important}
+.pane,.refl::before,.line path,.bead{transition:none;animation:none}
+.card:hover .pane{transform:none}
+.card.b{height:486px}
+.art .ph{position:absolute;inset:0;display:grid;place-items:center;font-family:'DM Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);background:linear-gradient(150deg,rgba(22,32,58,.06),rgba(22,32,58,.12))}
+.hc-stage.theme-dark .art .ph{background:linear-gradient(150deg,rgba(255,255,255,.06),rgba(255,255,255,.12))}
+.wk-tile.flash .face{box-shadow:inset 0 0 0 2px #F2B544 !important}
+/* dark: the face was see-through, so the bright depth layers behind it lit the whole card on hover.
+   Give the face a solid backing that matches its resting look; the layers now only show where they slide past the edge */
+.hc-stage.theme-dark .card.holo .face{background:linear-gradient(160deg,#384052 0%,#2B3344 42%,#2A3243 70%,#323A4B 100%) !important}
+/* the portrait on the work card: same glass, still (no tilt, no hover) */
+.card.pt{height:572px;--z:1;cursor:default}
+.card.pt .art{height:430px}
+.card.pt .txt{top:470px}
+.card.still .pane{transform:none !important}
+.card.still .edge,.card.still .holo-glow{display:none}
+.ab-card{--ink:#16203A;--muted:rgba(22,32,58,.62);--g-face:linear-gradient(160deg,rgba(255,255,255,.62) 0%,rgba(255,255,255,.34) 55%,rgba(255,255,255,.46) 100%);--g-rim:rgba(255,255,255,.85);--g-rim2:rgba(22,32,58,.08);--g-edge:rgba(255,255,255,.35);--g-shadow:rgba(22,32,58,.28)}
+.hc-stage.theme-dark .ab-card{--ink:#F1EEE6;--muted:rgba(241,238,230,.66);--g-face:linear-gradient(160deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,.05) 55%,rgba(255,255,255,.09) 100%);--g-rim:rgba(255,255,255,.32);--g-rim2:rgba(0,0,0,.25);--g-edge:rgba(255,255,255,.12);--g-shadow:rgba(0,0,0,.55)}
+.card .sold{position:absolute;left:14px;top:14px;z-index:2;padding:6px 11px 5px;border-radius:999px;background:rgba(22,32,58,.78);color:#F1EEE6;font-family:'DM Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.card.is-sold .art img{filter:grayscale(.55) brightness(.92)}
+.card .t-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.card .price{font-family:'DM Mono',ui-monospace,monospace;font-size:13px;letter-spacing:.06em;color:var(--ink);white-space:nowrap}
+.art .ph{position:absolute;inset:0;display:grid;place-items:center;font-family:'DM Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);background:linear-gradient(150deg,rgba(22,32,58,.06),rgba(22,32,58,.12))}
+/* ---- the holographic card, as a documented component ---- */
+.hc-wrap{display:block}
+.hc-stage{display:flex;flex-direction:column;gap:22px;padding:28px;border-radius:var(--radius-panel);background:var(--surface);color:var(--fg);box-shadow:inset 0 0 0 1px var(--border)}
+.hc-row{display:flex;gap:72px;justify-content:center;align-items:flex-start;padding:10px 0 18px;perspective:none}
+.hc-cell{display:flex;flex-direction:column;align-items:center;gap:14px}
+.hc-cell .lbl{width:auto;text-align:center}
+.hc-row .card{--z:.9}
+.hc-spec{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;margin-top:24px}
+.hc-layers{margin:14px 0 0;padding:0;list-style:none;counter-reset:l;display:flex;flex-direction:column;gap:0}
+.hc-layers li{counter-increment:l;display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid var(--border);font-size:14.5px;line-height:1.5}
+.hc-layers li::before{content:counter(l,decimal-leading-zero);font-family:var(--font-label);font-size:10.5px;color:var(--accent);padding-top:3px;width:auto;height:auto;margin:0;background:none;border-radius:0}
+.hc-layers li b{font-weight:500}
+.hc-layers li span{color:var(--fg-muted)}
+.hc-props{width:100%;border-collapse:collapse;margin-top:24px;font-size:14px}
+.hc-props th{text-align:left;font-family:var(--font-label);font-weight:400;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--fg-muted);padding:10px 12px;border-bottom:1px solid var(--border)}
+.hc-props td{padding:11px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+.hc-props code{font-family:var(--font-label);font-size:12px}
+.hc-props td.m{color:var(--fg-muted)}
+</style>
+</helmet>
+<div class="ds theme-{{theme}}" ref="{{rootRef}}">
+<div class="wrap">
+  <header class="top">
+    <div>
+      <span class="kick">Design system v2 · now with the holographic card · replaces Light Theme v1, Dark Theme Final and the checklist's colour pages</span>
+      <h1 class="h1">One system, three sites</h1>
+      <p class="intro">A shared core that every site uses as is, a site theme that gives each site its own look, and components built only from tokens. This board shows the core and the Art theme (amaykataria.com) in light and dark. Each section maps to a Storybook folder.</p>
+    </div>
+    <button type="button" class="tgl" onClick="{{toggle}}">Theme: {{themeName}} · switch to {{other}}</button>
+  </header>
+
+  <section class="sec">
+    <div class="sec-h"><span class="sec-no">01</span><h2 class="sec-t">How it is layered</h2><p class="sec-d">Components never use a raw colour or font. They read semantic tokens, so the same Button or Card renders as Art, Industry or Studio, light or dark, depending only on the theme class above it.</p></div>
+    <div class="layers">
+      <div class="box"><span class="tagS">Shared · all sites</span><h3>Core tokens</h3><p>Rules that make the three sites one family.</p><ul><li>Spacing scale, grid, text width</li><li>Radii, borders, elevation</li><li>Motion durations and curves, reduced-motion rule</li><li>Type roles (display, body, label) and the size scale</li><li>Glass recipe, focus ring, contrast rules</li></ul></div>
+      <div class="arrow">→</div>
+      <div class="box"><span class="tagS">Per site</span><h3>Site theme</h3><p>The personality. A file per site, each with a light and a dark mode.</p><ul><li>Palette: surface, ink, muted, accent</li><li>Fonts for each role</li><li>Glass tint and depth</li><li>Its signature moment (Art: the gold bead line and the split)</li></ul></div>
+      <div class="arrow">→</div>
+      <div class="box"><span class="tagS">Shared code</span><h3>Components</h3><p>Built once in Storybook, themed by tokens.</p><ul><li>Pill, link with gold line, segmented switch</li><li>Button, field, tag, close</li><li>Glass card, list row, modal, footer</li><li>Nav rail and bar, page transition</li></ul></div>
+    </div>
+    <div class="box" style="margin-top: 24px;"><span class="tagS">Storybook</span><p style="margin-top: 12px;">Folders: <b>Foundations</b> (core tokens) · <b>Themes</b> (Art, Industry, Studio) · <b>Components</b> · <b>Patterns</b> (footer, nav, modal, page transition) · <b>Pages</b>. Two toolbar switches: <b>Site</b> (Art | Industry | Studio) and <b>Mode</b> (Light | Dark). Every story is checked in all six combinations.</p></div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h"><span class="sec-no">02</span><h2 class="sec-t">Colour · Art theme</h2><p class="sec-d">Semantic names, one value per mode. Gold (#F2B544) is the fill for lines, beads and the stamp in both modes; as text it is only used in dark, light uses burnt saffron for contrast.</p></div>
+    <div class="themes">
+      <div class="tpanel theme-light"><span class="kick">Light · Gallery white</span>
+        <sc-for list="{{swL}}" as="c" hint-placeholder-count="10"><div class="sw"><i style="background: {{c.v}};"></i><div><b>{{c.n}}</b><span>{{c.use}}</span></div><code>{{c.v}}</code></div></sc-for>
+      </div>
+      <div class="tpanel theme-dark"><span class="kick">Dark · Slate night</span>
+        <sc-for list="{{swD}}" as="c" hint-placeholder-count="10"><div class="sw"><i style="background: {{c.v}};"></i><div><b>{{c.n}}</b><span>{{c.use}}</span></div><code>{{c.v}}</code></div></sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h"><span class="sec-no">03</span><h2 class="sec-t">Type roles</h2><p class="sec-d">Three roles. The role names are core; which font fills each role is part of the site theme.</p></div>
+    <div class="type-row"><span class="meta">Display · Cormorant Garamond 400<br>112 / 88 / 72 / 56 / 44</span><span style="font-family: var(--font-display); font-size: 88px; line-height: .95;">Saṃsāra</span><span class="meta">Work and page titles, line-height .92–1</span></div>
+    <div class="type-row"><span class="meta">Voice · Cormorant italic<br>34 / 30 / 21</span><span style="font-family: var(--font-display); font-style: italic; font-size: 34px; line-height: 1.3;">I make encounters, not answers.</span><span class="meta">Quotes, statements, the footer line</span></div>
+    <div class="type-row"><span class="meta">Lead · Instrument Sans<br>22 / 19</span><span style="font-size: 22px; line-height: 1.5; color: var(--fg-muted);">A monumental LED installation exploring the cycle of creation and dissolution.</span><span class="meta">Intro paragraph under a title</span></div>
+    <div class="type-row"><span class="meta">Body · Instrument Sans<br>17 / 15</span><span style="font-size: 17px; line-height: 1.65;">Reading text sits at about 65 characters per line, never wider than 640px.</span><span class="meta">Line-height 1.6–1.7</span></div>
+    <div class="type-row"><span class="meta">Label · DM Mono, caps<br>12 / 11 / 10, tracking .14em</span><span style="font-family: var(--font-label); font-size: 11px; letter-spacing: .14em; text-transform: uppercase;">2025 · Video installation · Chicago</span><span class="meta">Dates, kickers, buttons, tags</span></div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h"><span class="sec-no">04</span><h2 class="sec-t">Space, shape, depth</h2><p class="sec-d">Updated from the checklist: the glass work moved corners from 2px to soft radii, and media now carries a soft shadow.</p></div>
+    <div class="grid2">
+      <div class="box"><span class="kick">Spacing · core</span><div class="sp" style="margin-top: 20px;"><sc-for list="{{space}}" as="s" hint-placeholder-count="10"><div><i style="width: {{s.w}}; height: {{s.w}};"></i>{{s.n}}</div></sc-for></div><p style="margin-top: 18px;">Sections 112–128 apart; 12-column grid, 24 gutter; page max 1392 (Works) and 1240–1280 (reading pages).</p></div>
+      <div class="box"><span class="kick">Radius · core</span><div class="rad" style="margin-top: 20px;"><div><i style="border-radius: 10px;"></i>sm 10 · thumbs</div><div><i style="border-radius: 14px;"></i>ctl 14 · buttons in glass</div><div><i style="border-radius: 20px;"></i>media 20 · images</div><div><i style="border-radius: 28px;"></i>panel 28 · cards, modals</div><div><i style="border-radius: 999px; width: 120px; height: 44px;"></i>pill · chips, fields</div></div><p style="margin-top: 18px;">Lines are 1px hairlines in the border token. Elevation is one soft shadow for media and one for modals; glass uses inner edges, not drop shadows.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h"><span class="sec-no">05</span><h2 class="sec-t">Glass and the work card</h2><p class="sec-d">The recipe is core; the tint, face and edge strengths are per theme. The holographic card is a component with fixed settings.</p></div>
+    <div class="grid3">
+      <div class="box glass" style="background: transparent; box-shadow: none;"><span class="kick">Glass surface</span><h3>Pill, switch, nav</h3><p>Tint + a 150° highlight + a 0.75px light edge + blur 3–18px and saturate 1.2–1.35. Light: tint .36, face .35, edge .55. Dark: tint .58, face .10, edge .35.</p></div>
+      <div class="box"><span class="kick">Holographic work card · see 06</span><h3>Tilt, depth, line</h3><ul><li>380 × 486, scaled to the grid</li><li>Tilt up to 25°, eased with lerp .035</li><li>Depth 15px, three layers, shown only on hover</li><li>Gold outline draws from the top centre, beads fade after</li><li>Idle wiggle 6°, stops on hover</li></ul></div>
+      <div class="box"><span class="kick">In context</span><div class="row" style="margin-top: 16px;"><div class="mini-card glass"><div class="a"></div><b>Saṃsāra</b><span>2025 · INSTALLATION</span></div><div class="mini-card glass"><div class="a"></div><b>The Tug</b><span>2024 · SCULPTURE</span></div></div></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h"><span class="sec-no">06</span><h2 class="sec-t">Holographic work card</h2><p class="sec-d">The site's signature component. This is the real card from the Works page, with its tilt engine, not a picture of it. One component, a few switches; it reads the glass tokens of the theme it sits in.</p></div>
+    <div class="hc-wrap">
+      <div class="hc-stage theme-{{theme}}">
+        <span class="kick">Hover the first card · switch the theme at the top to see it in {{other}}</span>
+        <div class="hc-row">
+          <div class="hc-cell"><div class="card b c f l3 holo " tabindex="0" role="img" aria-label="Saṃsāra" onMouseMove="{{hmove}}" onMouseLeave="{{hleave}}">
+                <div class="pane">
+                  <div class="edge e3" aria-hidden="true"></div><div class="edge e2" aria-hidden="true"></div><div class="edge e1" aria-hidden="true"></div>
+                  <div class="face" aria-hidden="true"></div>
+                  <div class="art"><img src="/_blob/d24eac1171d0b68408747bf5a0c11aa1" alt=""></div>
+                  <div class="txt"><span class="t">Saṃsāra</span><span class="m">2025</span><span class="m">Video installation</span></div>
+                  <div class="holo-glow" aria-hidden="true"><i class="hg-light"></i><i class="hg-iri"></i></div>
+                  <svg class="line" viewBox="0 0 380 486" aria-hidden="true"><path pathLength="1" d="M190,0.75 H24 A23.25,23.25 0 0 0 0.75,24 V462 A23.25,23.25 0 0 0 24,485.25 H190"></path><path pathLength="1" d="M190,0.75 H356 A23.25,23.25 0 0 1 379.25,24 V462 A23.25,23.25 0 0 1 356,485.25 H190"></path></svg>
+                  <i class="bead" aria-hidden="true" style="offset-path: path('M190,0.75 H24 A23.25,23.25 0 0 0 0.75,24 V462 A23.25,23.25 0 0 0 24,485.25 H190');"></i>
+                  <i class="bead" aria-hidden="true" style="offset-path: path('M190,0.75 H356 A23.25,23.25 0 0 1 379.25,24 V462 A23.25,23.25 0 0 1 356,485.25 H190');"></i>
+                </div>
+              </div><span class="lbl">Interactive · Works, Shop, Recommended next</span></div>
+          <div class="hc-cell"><div class="card b c f l3 holo still is-sold" role="img" aria-label="Timegrapher">
+                <div class="pane">
+                  <div class="edge e3" aria-hidden="true"></div><div class="edge e2" aria-hidden="true"></div><div class="edge e1" aria-hidden="true"></div>
+                  <div class="face" aria-hidden="true"></div>
+                  <div class="art"><img src="/_blob/992622389ba29371c8b3ff2bfb7fb0b3" alt=""><span class="sold">Sold out</span></div>
+                  <div class="txt"><span class="t">Timegrapher</span><span class="m">$[Price]</span><span class="m">Edition of [N] · Sold out</span></div>
+                </div>
+              </div><span class="lbl">Still + sold · Shop, About portrait</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="hc-spec">
+      <div class="box"><span class="kick">Anatomy · back to front</span>
+        <ol class="hc-layers">
+          <li><span><b>Depth slabs</b> <span>e3, e2, e1: frosted copies of the plaque stacked 15px deep; hidden at rest, slide out on the far side as it tilts</span></span></li>
+          <li><span><b>Face</b> <span>the glass: theme tint, light rim, soft drop shadow that follows the tilt</span></span></li>
+          <li><span><b>Art</b> <span>the image, inset 18px, 344 × 344; placeholder when missing</span></span></li>
+          <li><span><b>Text</b> <span>title (display font) and two meta lines (label font)</span></span></li>
+          <li><span><b>Holo glow</b> <span>a light spot and an iridescent sheen that follow the cursor</span></span></li>
+          <li><span><b>Gold line + beads</b> <span>one bead splits at the top centre, both halves draw the outline, beads fade as it closes</span></span></li>
+        </ol>
+      </div>
+      <div class="box"><span class="kick">Behaviour</span>
+        <ul>
+          <li>Tilt follows the cursor up to 25° at the edges</li>
+          <li>Eased: each frame moves 3.5% of the way to the target (lerp .035)</li>
+          <li>Idle wiggle up to 6°, each card on its own slow rhythm; fades out while hovered</li>
+          <li>Shadow offset follows the tilt (x = −tiltY × 1.6, y = 30 + tiltX × 1.6)</li>
+          <li>Depth shows only while tilted; at rest it reads as a flat pane</li>
+          <li>One animation loop drives every card on the page</li>
+          <li>Reduced motion: no tilt, no wiggle; the gold line still shows on focus</li>
+        </ul>
+      </div>
+      <div class="box"><span class="kick">Theme tokens it reads</span>
+        <ul>
+          <li><code>--g-face</code> glass tint gradient</li>
+          <li><code>--g-rim</code>, <code>--g-rim2</code> light and dark rim</li>
+          <li><code>--g-edge</code> depth slab edge</li>
+          <li><code>--g-shadow</code> drop shadow colour</li>
+          <li><code>--ink</code>, <code>--muted</code> text on the glass</li>
+          <li><code>--accent-fill</code> gold line and beads</li>
+          <li>Motion: <code>card.tilt</code> 25, <code>card.ease</code> .035, <code>card.wiggle</code> 6, <code>card.depth</code> 15px (per theme; Industry could set wiggle 0)</li>
+        </ul>
+      </div>
+    </div>
+    <table class="hc-props">
+      <thead><tr><th>Prop</th><th>Values</th><th>Default</th><th>Used on</th></tr></thead>
+      <tbody>
+        <tr><td><code>interactive</code></td><td>true · false</td><td>true</td><td class="m">false on the About portrait: no tilt, glow or line</td></tr>
+        <tr><td><code>shape</code></td><td>work (380 × 486) · portrait (380 × 572)</td><td>work</td><td class="m">portrait on About</td></tr>
+        <tr><td><code>status</code></td><td>none · sold</td><td>none</td><td class="m">sold greys the image and adds the pill (Shop)</td></tr>
+        <tr><td><code>meta</code></td><td>two lines, or title + price row</td><td>two lines</td><td class="m">price row on Shop</td></tr>
+        <tr><td><code>size</code></td><td>scale factor (zoom), set by the grid</td><td>fits its column</td><td class="m">Works 3–4 columns, Shop 3, Recommended 1</td></tr>
+        <tr><td><code>onOpen</code></td><td>what a click does</td><td>none</td><td class="m">Works → work page (split), Shop → product modal</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h"><span class="sec-no">07</span><h2 class="sec-t">Motion</h2><p class="sec-d">Durations and curves are core. The split is the Art site's signature move: the intro and every page change use it.</p></div>
+    <div class="grid3">
+      <div class="box"><span class="kick">Speeds</span><ul><li>Fast .25s: hover colour</li><li>Medium .6s: things appearing</li><li>Slow 1.2s: the gold line drawing</li><li>Page 2.75s: the full split</li></ul><span class="kick" style="margin-top: 20px;">Curves</span><ul><li>Settle: cubic-bezier(.22, 1, .36, 1)</li><li>Line: cubic-bezier(.37, 0, .63, 1)</li><li>Cut: cubic-bezier(.65, 0, .35, 1)</li></ul></div>
+      <div class="box"><span class="kick">Split · page change</span><div class="mo" style="margin-top: 14px;"><div class="under">The next page</div><div class="split-t"></div><div class="split-b"></div><div class="ln"></div></div><p style="margin-top: 14px;">Dissolve to the surface, draw the gold line across, swap, then part the halves.</p></div>
+      <div class="box"><span class="kick">Blur-in · text appearing</span><div class="mo" style="margin-top: 14px;"><div class="fade">moments of noticing</div></div><p style="margin-top: 14px;">With reduced motion on, all of this is replaced by a plain fade or nothing.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h"><span class="sec-no">08</span><h2 class="sec-t">Components, both modes</h2><p class="sec-d">Live: hover the links and pills to see the gold line; the field takes focus.</p></div>
+    <div class="cmp">
+      <sc-for list="{{modes}}" as="md" hint-placeholder-count="2">
+        <div class="tpanel theme-{{md.id}}">
+          <span class="kick">{{md.label}}</span>
+          <div class="row"><span class="lbl">Link with gold line · nav, footer</span><a href="#" class="lk"><span class="nl">About<i class="h l"></i><i class="u"></i><i class="h r"></i></span></a><a href="#" class="lk"><span class="nl">studio@amaykataria.com<i class="h l"></i><i class="u"></i><i class="h r"></i></span></a></div>
+          <div class="row"><span class="lbl">Pill · secondary actions</span><a href="#" class="pill lk"><span class="nl">Read the longer bio →<i class="h l"></i><i class="u"></i><i class="h r"></i></span></a><span class="pill">Amay Kataria <span style="opacity: .6;">©2026</span></span></div>
+          <div class="row"><span class="lbl">Segmented switch · glass</span><div class="seg glass"><button type="button" class="lk on"><span class="nl">Works<i class="h l"></i><i class="u"></i><i class="h r"></i></span></button><button type="button" class="lk"><span class="nl">Exhibitions<i class="h l"></i><i class="u"></i><i class="h r"></i></span></button></div></div>
+          <div class="row"><span class="lbl">Button · primary and sold out</span><button type="button" class="btn">Buy · $[Price] ↗</button><span class="btn ghost" style="display: inline-flex; align-items: center;">Sold out</span></div>
+          <div class="row"><span class="lbl">Field · newsletter</span><form class="field" onSubmit="{{noop}}"><input type="email" placeholder="you@email.com" aria-label="Email address"><button type="submit">Subscribe</button></form></div>
+          <div class="row"><span class="lbl">Tag and close</span><span class="tag">Letter</span><span class="tag">Press</span><button type="button" class="x" aria-label="Close"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></button></div>
+          <div><span class="lbl" style="display: block; margin-bottom: 10px;">List row · CV, history, log</span><div class="lrow"><span class="y">2025</span><span>Center Program Biennial Exhibition</span><span class="p">Chicago, IL</span></div></div>
+          <div><span class="lbl" style="display: block; margin-bottom: 10px;">Modal panel</span><div class="mini-md"><i class="gl" aria-hidden="true"></i><button type="button" class="x" aria-label="Close"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></button><span class="tag">News</span><h4>Saṃsāra at Ignition Projects</h4><p>Gold line draws across the top as it opens; Esc or the scrim closes it.</p></div></div>
+          <div><span class="lbl" style="display: block; margin-bottom: 10px;">Footer bottom row</span><div class="foot"><span class="pill">Amay Kataria <span style="opacity: .6;">©2026</span></span><span class="pill" style="font-family: var(--font-body); letter-spacing: 0; text-transform: none; font-size: 13px; color: var(--fg-muted);">Made with <span style="color: #D9534F; margin: 0 5px;">♥</span> by The Second Shift Studio</span></div></div>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h"><span class="sec-no">09</span><h2 class="sec-t">Token names for code</h2><p class="sec-d">What Storybook and all three sites import. Core tokens have one value; theme tokens get a value per site and mode.</p></div>
+    <table class="tok">
+      <thead><tr><th>Token</th><th>Layer</th><th>Art · light</th><th>Art · dark</th><th>Used for</th></tr></thead>
+      <tbody>
+        <sc-for list="{{tokens}}" as="t" hint-placeholder-count="12"><tr><td><code>{{t.n}}</code></td><td class="m">{{t.l}}</td><td><code>{{t.a}}</code></td><td><code>{{t.b}}</code></td><td class="m">{{t.u}}</td></tr></sc-for>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h"><span class="sec-no">10</span><h2 class="sec-t">Three site themes</h2><p class="sec-d">Same core and components; each site fills the theme slots its own way. Only Art is decided; the others are placeholders to fill in.</p></div>
+    <div class="sites">
+      <div class="box site"><span class="tagS">Art · amaykataria.com</span><h3>Defined</h3><ul><li><span class="dot" style="background: #FAFAF7;"></span>Gallery white / slate night</li><li><span class="dot" style="background: #F2B544;"></span>Gold accent, burnt saffron text</li><li>Cormorant, Instrument Sans, DM Mono</li><li>Signature: gold bead line, stamp, split</li></ul></div>
+      <div class="box site"><span class="tagS">Industry · amaykataria.dev</span><h3>[To decide]</h3><ul><li><span class="dot" style="background: #45111D;"></span>Accent today: #45111D</li><li>[Surface and ink, light and dark]</li><li>[Fonts for display, body, label]</li><li>[Signature moment]</li></ul></div>
+      <div class="box site"><span class="tagS">Studio · The Second Shift Studio</span><h3>[To decide]</h3><ul><li>[Accent]</li><li>[Surface and ink, light and dark]</li><li>[Fonts for display, body, label]</li><li>[Signature moment]</li></ul></div>
+    </div>
+  </section>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":8400}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { theme: 'light' };
+    this.rootRef = (el) => { this.rootEl = el; };
+    this.hreduce = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // the same engine as the Works page: one loop, eased tilt toward the cursor plus a slow idle wiggle
+    this.htick = () => {
+      this.hraf = null;
+      const root = this.rootEl; if (!root || (typeof document !== 'undefined' && document.hidden)) { this.hraf = requestAnimationFrame(this.htick); return; }
+      const now = performance.now() / 1000, k = 0.035;
+      root.querySelectorAll('.card.holo:not(.still)').forEach((el) => {
+        if (!el._h) el._h = { t: { rx: 0, ry: 0, x: 50, y: 50 }, c: { rx: 0, ry: 0, x: 50, y: 50 } };
+        const h = el._h, c = h.c, t = h.t;
+        if (h.p1 === undefined) { h.p1 = Math.random() * 6.28; h.p2 = Math.random() * 6.28; h.s1 = 0.45 + Math.random() * 0.25; h.s2 = 0.35 + Math.random() * 0.25; }
+        c.rx += (t.rx - c.rx) * k; c.ry += (t.ry - c.ry) * k; c.x += (t.x - c.x) * k; c.y += (t.y - c.y) * k;
+        h.wf = (h.wf === undefined ? 1 : h.wf) + ((h.hover ? 0 : 1) - (h.wf === undefined ? 1 : h.wf)) * 0.04;
+        const amp = this.hreduce ? 0 : 6 * h.wf;
+        const rx = c.rx + Math.sin(now * h.s1 + h.p1) * amp, ry = c.ry + Math.sin(now * h.s2 + h.p2) * amp;
+        const pane = el.querySelector('.pane');
+        if (pane) pane.style.transform = 'rotateX(' + rx.toFixed(3) + 'deg) rotateY(' + ry.toFixed(3) + 'deg)';
+        el.style.setProperty('--x', c.x.toFixed(2) + '%'); el.style.setProperty('--y', c.y.toFixed(2) + '%');
+        el.style.setProperty('--bg-x', c.x.toFixed(2) + '%'); el.style.setProperty('--bg-y', c.y.toFixed(2) + '%');
+        el.style.setProperty('--shx', (-ry * 1.6).toFixed(1) + 'px'); el.style.setProperty('--shy', (30 + rx * 1.6).toFixed(1) + 'px');
+      });
+      if (this.hraf !== -1) this.hraf = requestAnimationFrame(this.htick);
+    };
+    this.hcard = (e) => { const t = e && e.currentTarget; if (t && !t._h) t._h = { t: { rx: 0, ry: 0, x: 50, y: 50 }, c: { rx: 0, ry: 0, x: 50, y: 50 } }; return t; };
+    this.hmove = (e) => { if (this.hreduce) return; const el = this.hcard(e); if (!el) return; const r = el.getBoundingClientRect(); const px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height; el._h.t = { rx: (py - 0.5) * 50, ry: (0.5 - px) * 50, x: px * 100, y: py * 100 }; el._h.hover = true; };
+    this.hleave = (e) => { const el = this.hcard(e); if (!el) return; el._h.t = { rx: 0, ry: 0, x: 50, y: 50 }; el._h.hover = false; };
+  }
+  componentDidMount() { if (!this.hraf) this.hraf = requestAnimationFrame(this.htick); }
+  componentWillUnmount() { if (this.hraf) cancelAnimationFrame(this.hraf); this.hraf = -1; }
+  renderVals() {
+    const L = [['Surface', '--surface', '#FAFAF7', 'Page ground'], ['Surface alt', '--surface-alt', '#F0EFEA', 'Image wells, placeholders'], ['Ink', '--fg', '#16203A', 'Text, primary button'], ['Soft ink', '--fg-soft', '#3A4170', 'Secondary text'], ['Muted', '--fg-muted', '#6A665E', 'Labels, captions'], ['Accent (text)', '--accent', '#A0511C', 'Active link, years'], ['Gold (fill)', '--accent-fill', '#F2B544', 'Lines, beads, stamp'], ['Border', '--border', 'rgba(22,32,58,.14)', 'Hairlines'], ['Chip', '--chip-bg', 'rgba(255,255,255,.55)', 'Pills, fields'], ['Glass tint', '--glass-tint', 'rgba(250,250,247,.36)', 'Nav, switch']];
+    const D = [['Surface', '--surface', '#232B3B', 'Page ground'], ['Surface alt', '--surface-alt', '#2D3648', 'Image wells, placeholders'], ['Ink', '--fg', '#F1EEE6', 'Text, primary button'], ['Soft ink', '--fg-soft', '#CBC9DE', 'Secondary text'], ['Muted', '--fg-muted', '#9E9CB8', 'Labels, captions'], ['Accent (text)', '--accent', '#F2B544', 'Active link, years'], ['Gold (fill)', '--accent-fill', '#F2B544', 'Lines, beads, stamp'], ['Border', '--border', 'rgba(241,238,230,.14)', 'Hairlines'], ['Chip', '--chip-bg', 'rgba(35,43,59,.35)', 'Pills, fields'], ['Glass tint', '--glass-tint', 'rgba(35,43,59,.58)', 'Nav, switch']];
+    const sw = (a) => a.map(([n, k, v, u]) => ({ n, v, use: k + ' · ' + u }));
+    const tokens = L.map(([n, k, v, u], i) => ({ n: '--color-' + k.slice(2), l: 'Theme', a: v, b: D[i][2], u }))
+      .concat([['--font-display', 'Theme', 'Cormorant Garamond', 'same', 'Titles, voice'], ['--font-body', 'Theme', 'Instrument Sans', 'same', 'Reading, UI'], ['--font-label', 'Theme', 'DM Mono', 'same', 'Labels, buttons'],
+        ['--space-1 … --space-10', 'Core', '4 8 12 16 24 32 48 64 96 128', 'same', 'All spacing'], ['--radius-sm / ctl / media / panel / pill', 'Core', '10 / 14 / 20 / 28 / 999', 'same', 'All corners'],
+        ['--dur-fast / med / slow / page', 'Core', '.25 / .6 / 1.2 / 2.75s', 'same', 'All motion'], ['--ease-settle / line / cut', 'Core', 'see Motion', 'same', 'All motion'], ['--glass-face / edge', 'Theme', '.35 / .55', '.10 / .35', 'Glass strength']]
+        .map(([n, l, a, b, u]) => ({ n, l, a, b, u })));
+    const theme = this.state.theme;
+    return {
+      rootRef: this.rootRef, hmove: this.hmove, hleave: this.hleave,
+      theme, themeName: theme === 'light' ? 'Light' : 'Dark', other: theme === 'light' ? 'dark' : 'light',
+      toggle: () => this.setState({ theme: theme === 'light' ? 'dark' : 'light' }),
+      swL: sw(L), swD: sw(D), tokens,
+      space: [4, 8, 12, 16, 24, 32, 48, 64, 96, 128].map((n, i) => ({ n: String(n), w: Math.max(4, Math.round(n * 0.62)) + 'px' })),
+      modes: [{ id: 'light', label: 'Light' }, { id: 'dark', label: 'Dark' }],
+      noop: (e) => { if (e && e.preventDefault) e.preventDefault(); },
+    };
+  }
+}
+</script>
+</body>
+</html>
