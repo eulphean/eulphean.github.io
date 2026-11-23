@@ -16,3 +16,7 @@ export const About: Story = {
 export const Email: Story = {
   args: { href: "mailto:studio@amaykataria.com", children: "studio@amaykataria.com" },
 };
+
+export const Exhibitions: Story = {
+  args: { href: "#cv", children: "Exhibitions", count: "[n]" },
+};

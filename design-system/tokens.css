@@ -50,7 +50,7 @@ html.theme-art {
   --color-fg-soft: #3A4170;
   --color-fg-muted: #6A665E;
   --color-accent: #A0511C;        /* accent as text */
-  --color-accent-fill: #F2B544;   /* gold: lines, beads, stamp */
+  --color-accent-fill: #F2B544;   /* gold: lines and beads */
   --color-on-accent: #16203A;
   --color-border: rgba(22, 32, 58, .14);
   --color-chip-bg: rgba(255, 255, 255, .55);

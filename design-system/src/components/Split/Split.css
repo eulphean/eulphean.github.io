@@ -1,0 +1,68 @@
+.split-stage {
+  position: relative;
+  min-height: 420px;
+  overflow: hidden;
+  border-radius: var(--radius-panel);
+  background: var(--color-surface-alt);
+}
+
+.tx {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  display: none;
+}
+.tx.on { display: block; pointer-events: auto; }
+.tx-h { position: absolute; inset: 0; background: var(--color-surface); }
+.tx-h.t { clip-path: inset(0 0 50% 0); }
+.tx-h.b { clip-path: inset(50% 0 0 0); }
+.tx.in .tx-h { animation: tx-fade 0.65s ease both; }
+.tx.out .tx-h.t { animation: tx-up 1.3s var(--ease-cut) both; }
+.tx.out .tx-h.b { animation: tx-down 1.3s var(--ease-cut) both; }
+.tx-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  margin-top: -0.5px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: 50% 50%;
+}
+.tx.in .tx-line { animation: tx-draw 0.85s var(--ease-line) 0.45s both; }
+.tx.out .tx-line { transform: scaleX(1); animation: tx-out 0.45s ease both; }
+.tx-c {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 9px;
+  height: 18px;
+  margin-top: -9px;
+  opacity: 0;
+  background: radial-gradient(circle at 50% 40%, var(--gold-hi) 0%, var(--gold) 50%, var(--gold-deep) 100%);
+  box-shadow: 0 0 6px 1px color-mix(in srgb, var(--gold) 45%, transparent);
+}
+.tx-c.l { margin-left: -9px; border-radius: 99px 0 0 99px; }
+.tx-c.r { border-radius: 0 99px 99px 0; }
+.tx.in .tx-c { opacity: 1; }
+.tx.in .tx-c.l { animation: tx-fade 0.2s ease 0.4s both, tx-l 0.85s var(--ease-line) 0.45s both; }
+.tx.in .tx-c.r { animation: tx-fade 0.2s ease 0.4s both, tx-r 0.85s var(--ease-line) 0.45s both; }
+.tx.out .tx-c { opacity: 1; animation: tx-out 0.35s ease both; }
+.tx.out .tx-c.l { left: 9px; }
+.tx.out .tx-c.r { left: calc(100% - 9px); }
+
+@keyframes tx-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes tx-out { from { opacity: 1; } to { opacity: 0; } }
+@keyframes tx-draw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes tx-up { from { transform: none; } to { transform: translateY(-51%); } }
+@keyframes tx-down { from { transform: none; } to { transform: translateY(51%); } }
+@keyframes tx-l { from { left: 50%; } to { left: 9px; } }
+@keyframes tx-r { from { left: 50%; } to { left: calc(100% - 9px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .tx.in .tx-h { animation: tx-fade 0.3s ease both; }
+  .tx.out .tx-h { animation: tx-out 0.3s ease both !important; }
+  .tx-line, .tx-c { display: none; }
+}

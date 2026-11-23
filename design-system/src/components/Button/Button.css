@@ -16,8 +16,8 @@
 }
 
 .btn:hover:not(:disabled) {
-  background: var(--gold);
-  color: var(--color-ink-on-gold);
+  background: var(--color-accent);
+  color: var(--color-surface);
 }
 
 .btn--sold {

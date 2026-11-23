@@ -55,6 +55,29 @@
   color: var(--color-accent);
 }
 
+.lk--count {
+  font-family: var(--font-label);
+  font-size: 11.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-fg-muted);
+}
+
+.lk--count:hover,
+.lk--count:focus-visible {
+  color: var(--color-fg);
+}
+
+.lk--count.is-selected {
+  color: var(--color-accent);
+}
+
+.lk__count {
+  font-size: 9px;
+  margin-left: 4px;
+  opacity: 0.7;
+}
+
 .lk:hover .gold-line__bead,
 .lk:focus-visible .gold-line__bead,
 .is-selected .gold-line__bead {

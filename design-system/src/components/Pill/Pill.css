@@ -17,6 +17,46 @@
   text-decoration: none;
 }
 
-.pill__detail {
-  opacity: 0.6;
+.pill--name {
+  justify-content: center;
+  width: 190px;
+  height: 34px;
+  padding: 0;
+  gap: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 15px;
+  letter-spacing: 0.06em;
+  text-transform: none;
+}
+
+.pill--name.is-vertical {
+  width: 34px;
+  height: 190px;
+}
+
+.pill__name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.pill--name.is-vertical .pill__name {
+  writing-mode: vertical-rl;
+  text-orientation: sideways;
+  transform: rotate(180deg);
+}
+
+.pill--name .pill__detail {
+  opacity: 1;
+  font-family: "Reenie Beanie", cursive;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--color-accent);
 }

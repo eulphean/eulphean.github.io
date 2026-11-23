@@ -41,10 +41,4 @@
   letter-spacing: 0.14em;
   text-transform: uppercase;
   cursor: pointer;
-  transition: background var(--dur-fast) ease, color var(--dur-fast) ease;
-}
-
-.field__submit:hover {
-  background: var(--gold);
-  color: var(--color-ink-on-gold);
 }

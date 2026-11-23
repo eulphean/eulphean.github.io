@@ -1,0 +1,284 @@
+/* Production plaque: b + c + f + l3 + holo, from Site-10.
+   .theme-dark in the prototype is .mode-dark here. */
+
+.card {
+  --d: 15px;
+  --x: 50%;
+  --y: 50%;
+  --bg-x: 50%;
+  --bg-y: 50%;
+  --shx: 0px;
+  --shy: 30px;
+  --g-face: var(--card-face);
+  --g-rim: var(--card-rim);
+  --g-rim2: var(--card-rim2);
+  --g-edge: var(--card-edge);
+  --g-shadow: var(--card-shadow);
+  --ink: var(--card-ink);
+  --muted: var(--card-muted);
+  position: relative;
+  width: 380px;
+  height: 486px;
+  zoom: var(--z, 1);
+  perspective: 1300px;
+  outline: none;
+  cursor: pointer;
+}
+
+.card.pt { height: 572px; cursor: default; }
+
+.card .pane {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.7s var(--ease-settle);
+}
+
+.card.holo .pane { transition: none; will-change: transform; }
+.card.still { cursor: default; }
+.card.still .pane { transform: none !important; }
+.card.still .edge,
+.card.still .holo-glow,
+.card.still .line { display: none; }
+
+.card .edge {
+  position: absolute;
+  inset: 0;
+  border-radius: 24px;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0;
+}
+
+.card .edge::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.78), rgba(244, 243, 238, 0.58) 50%, rgba(255, 255, 255, 0.72));
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.95),
+    inset 0 0 0 2px rgba(22, 32, 58, 0.06),
+    inset 0 0 14px rgba(22, 32, 58, 0.07);
+}
+
+.mode-dark .card .edge::after {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.04) 50%, rgba(255, 255, 255, 0.08));
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.34), inset 0 0 12px rgba(255, 255, 255, 0.12);
+}
+
+.card.f .edge { transform: translateZ(-1px); transition: transform 0.7s var(--ease-settle), opacity 0.5s ease; }
+.card.f.l3:hover .edge.e1,
+.card.f.l3:focus-visible .edge.e1 { transform: translateZ(calc(var(--d) * -1 / 3)); opacity: 0.9; }
+.card.f.l3:hover .edge.e2,
+.card.f.l3:focus-visible .edge.e2 { transform: translateZ(calc(var(--d) * -2 / 3)); opacity: 0.6; }
+.card.f.l3:hover .edge.e3,
+.card.f.l3:focus-visible .edge.e3 { transform: translateZ(calc(var(--d) * -1)); opacity: 0.35; }
+.mode-dark .card.f.l3:hover .edge.e2 { opacity: 0.5; }
+.mode-dark .card.f.l3:hover .edge.e3 { opacity: 0.28; }
+
+.card.holo .edge::after { box-shadow: inset 0 0 0 1px rgba(22, 32, 58, 0.42) !important; }
+.mode-dark .card.holo .edge::after {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.38), rgba(255, 255, 255, 0.24) 50%, rgba(255, 255, 255, 0.32)) !important;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.75) !important;
+}
+.card.holo:hover .edge.e1 { opacity: 1 !important; }
+.card.holo:hover .edge.e2 { opacity: 0.8 !important; }
+.card.holo:hover .edge.e3 { opacity: 0.6 !important; }
+.card.holo .edge.e3 { box-shadow: none !important; }
+
+.card .face {
+  position: absolute;
+  inset: 0;
+  border-radius: 24px;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0) 40%, rgba(255, 255, 255, 0) 70%, rgba(255, 255, 255, 0.12));
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.8),
+    inset 0 0 0 2px rgba(255, 255, 255, 0.2),
+    var(--shx) var(--shy) 50px -26px var(--g-shadow);
+  transform: translateZ(0);
+}
+
+.mode-dark .card.holo .face {
+  background: linear-gradient(160deg, #384052 0%, #2b3344 42%, #2a3243 70%, #323a4b 100%);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.3),
+    inset 0 0 0 2px rgba(255, 255, 255, 0.06),
+    var(--shx) var(--shy) 50px -26px var(--g-shadow);
+}
+
+.card .art {
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  top: 18px;
+  height: 344px;
+  border-radius: 14px;
+  overflow: hidden;
+  transform: translateZ(1px);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.25);
+  background: transparent;
+}
+
+.card.pt .art { height: 430px; }
+.card .art img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.card .ph {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-label);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: linear-gradient(150deg, rgba(22, 32, 58, 0.06), rgba(22, 32, 58, 0.12));
+}
+.mode-dark .card .ph { background: linear-gradient(150deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.12)); }
+
+.card .txt {
+  position: absolute;
+  left: 26px;
+  right: 26px;
+  top: 384px;
+  transform: translateZ(1px);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.card.pt .txt { top: 470px; }
+.card .t {
+  font-family: var(--font-display);
+  font-size: 34px;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--ink);
+}
+.card .m {
+  font-family: var(--font-label);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.card .t-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.card .price {
+  font-family: var(--font-label);
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.card .line {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 380px;
+  height: 486px;
+  overflow: visible;
+  pointer-events: none;
+  transform: translateZ(0.5px);
+}
+.card.pt .line { height: 572px; }
+.card .line path {
+  fill: none;
+  stroke: var(--gold);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-dasharray: 1 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 1s var(--ease-line);
+}
+.card:hover .line path,
+.card:focus-visible .line path { stroke-dashoffset: 0; }
+
+.card .bead {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 7px;
+  height: 7px;
+  margin: -3.5px 0 0 -3.5px;
+  border-radius: 50%;
+  offset-rotate: 0deg;
+  offset-distance: 0%;
+  background: radial-gradient(circle at 50% 40%, var(--gold-hi) 0%, var(--gold) 50%, var(--gold-deep) 100%);
+  box-shadow: 0 0 5px 1px color-mix(in srgb, var(--gold) 50%, transparent);
+  opacity: 0;
+  transform: translateZ(0.5px);
+  pointer-events: none;
+  transition: offset-distance 1s var(--ease-line);
+}
+.card:hover .bead,
+.card:focus-visible .bead {
+  offset-distance: 100%;
+  animation: card-bead 1s var(--ease-line) both;
+}
+@keyframes card-bead {
+  0% { opacity: 0; }
+  8% { opacity: 1; }
+  85% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+.card .holo-glow {
+  position: absolute;
+  inset: 0;
+  border-radius: 24px;
+  overflow: hidden;
+  pointer-events: none;
+  transform: translateZ(2px);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.card.holo:hover .holo-glow,
+.card.holo:focus-visible .holo-glow { opacity: 1; }
+.card .hg-light,
+.card .hg-iri { position: absolute; inset: 0; }
+.card .hg-light {
+  background: radial-gradient(circle at var(--x) var(--y), rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0.08) 22%, rgba(255, 255, 255, 0) 45%);
+}
+.card .hg-iri {
+  background: linear-gradient(115deg, rgba(255, 120, 200, 0) 0%, rgba(120, 210, 255, 0.16) 25%, rgba(255, 230, 140, 0.12) 45%, rgba(190, 140, 255, 0.16) 65%, rgba(120, 255, 210, 0.1) 82%, rgba(255, 120, 200, 0) 100%);
+  background-size: 220% 220%;
+  background-position: var(--bg-x) var(--bg-y);
+  mix-blend-mode: overlay;
+  opacity: 0.9;
+}
+.mode-dark .card .hg-iri { mix-blend-mode: screen; opacity: 0.55; }
+
+.card .sold {
+  position: absolute;
+  left: 14px;
+  top: 14px;
+  z-index: 2;
+  padding: 6px 11px 5px;
+  border-radius: 999px;
+  background: rgba(22, 32, 58, 0.78);
+  color: #f1eee6;
+  font-family: var(--font-label);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+.card.is-sold .art img { filter: grayscale(0.55) brightness(0.92); }
+
+.card:focus-visible { outline: var(--focus-ring); outline-offset: 4px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .card .pane,
+  .card .line path,
+  .card .bead,
+  .card .edge { transition: none; animation: none; }
+  .card:hover .pane,
+  .card:focus-visible .pane { transform: none; }
+  .card .bead { opacity: 0; }
+  .card:hover .line path,
+  .card:focus-visible .line path { stroke-dashoffset: 0; }
+}

@@ -1,0 +1,21 @@
+.stamp { width: 44px; height: 44px; display: block; color: var(--color-accent); }
+.stamp circle,
+.stamp path {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.stamp circle { stroke-width: 3.2; }
+.stamp path { stroke-width: 41; }
+.stamp.is-pressed { animation: stamp-in 0.55s cubic-bezier(0.22, 1, 0.36, 1); }
+
+@keyframes stamp-in {
+  0% { transform: scale(0.86) rotate(-8deg); opacity: 0.4; }
+  60% { transform: scale(1.06) rotate(2deg); opacity: 1; }
+  100% { transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stamp.is-pressed { animation: none; }
+}

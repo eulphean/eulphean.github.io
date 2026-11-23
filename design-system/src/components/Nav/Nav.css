@@ -1,0 +1,107 @@
+.nav {
+  --nav-hover: rgba(242, 181, 68, 0.2);
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  width: max-content;
+  padding: 6px;
+  border-radius: 28px;
+  color: var(--color-fg);
+}
+
+.mode-dark .nav { --nav-hover: rgba(242, 181, 68, 0.16); }
+
+.nav.is-bar {
+  flex-direction: row;
+}
+
+.nav__stamp,
+.nav__link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 14px;
+  background: transparent;
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  transition: height 0.5s var(--ease-cut), opacity 0.3s ease, background var(--dur-fast) ease;
+}
+
+.nav__stamp { border-radius: 50%; color: var(--color-accent); }
+.nav__stamp:hover,
+.nav:not(.is-bar) .nav__link:hover { background: var(--nav-hover); }
+.nav__stamp:focus-visible,
+.nav__link:focus-visible { outline: var(--focus-ring); outline-offset: -2px; }
+
+.nav .stamp { width: 40px; height: 40px; }
+
+.nav.is-closed .nav__link {
+  height: 0;
+  margin-top: -2px;
+  opacity: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.nav__icon {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+}
+
+.nav__link.is-current { color: var(--color-accent); }
+
+.nav.is-bar .lk {
+  display: flex;
+  align-items: center;
+  height: 44px;
+  padding: 0 14px;
+  background: transparent;
+  font-family: var(--font-label);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.nav.is-bar .lk:hover,
+.nav.is-bar .lk.is-current {
+  background: transparent;
+}
+
+.nav.is-bar .lk.is-current {
+  color: var(--color-accent);
+}
+
+.nav__tip {
+  position: absolute;
+  left: calc(100% + 14px);
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: var(--color-surface);
+  color: var(--color-fg);
+  font-family: var(--font-body);
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+.nav__stamp:hover .nav__tip,
+.nav__stamp:focus-visible .nav__tip,
+.nav__link:hover .nav__tip,
+.nav__link:focus-visible .nav__tip { opacity: 1; }
+
+.nav.is-closed .nav__link .nav__tip { display: none; }

@@ -6,3 +6,7 @@
 - 2026-11-22 — Storybook’s Industry and Studio switches use the Art theme until those themes exist.
 - 2026-11-22 — The gold bead uses core tokens `--gold`, `--gold-hi`, and `--gold-deep`, taken from the prototype, so components do not hardcode those colours.
 - 2026-11-22 — Fonts are self-hosted with fontsource: Cormorant Garamond, Instrument Sans, and DM Mono.
+- 2026-11-22 — The name pill is the glass capsule: Cormorant for the name, Reenie Beanie in the accent colour for the copyright.
+- 2026-11-22 — The stamp takes the accent colour: burnt saffron in light mode, gold in dark mode.
+- 2026-11-22 — The holographic card ships as the prototype’s `b c f l3 holo` work card. Portrait cards add `still pt`. Prototype `.theme-dark` maps to `.mode-dark`.
+- 2026-11-22 — Page controls (Cover, theme, CHI log) and the log peek are their own patterns. Subscribe is the primary button, so its hover stays with Buy and Join: accent fill, surface text.

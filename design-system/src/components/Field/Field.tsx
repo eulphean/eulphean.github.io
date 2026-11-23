@@ -1,5 +1,6 @@
 import type { FormEvent } from "react";
 import { useState } from "react";
+import { Button } from "../Button/Button";
 import "./Field.css";
 
 type FieldProps = {
@@ -33,9 +34,9 @@ export function Field({
         value={email}
         onChange={(event) => setEmail(event.target.value)}
       />
-      <button className="field__submit" type="submit">
+      <Button className="field__submit" type="submit">
         {buttonLabel}
-      </button>
+      </Button>
     </form>
   );
 }

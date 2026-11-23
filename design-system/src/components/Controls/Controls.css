@@ -1,0 +1,96 @@
+.controls {
+  --ctl-hover: rgba(242, 181, 68, 0.2);
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  width: max-content;
+  padding: 6px;
+  border-radius: 28px;
+  color: var(--color-fg);
+}
+
+.mode-dark .controls { --ctl-hover: rgba(242, 181, 68, 0.16); }
+
+.controls.is-bar { flex-direction: row; }
+
+.ctl__btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 14px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+}
+
+.controls:not(.is-bar) .ctl__btn:hover,
+.controls:not(.is-bar) .ctl__btn.is-on { background: var(--ctl-hover); }
+
+.ctl__btn:focus-visible { outline: var(--focus-ring); outline-offset: -2px; }
+
+.ctl__icon {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.controls.is-bar .ctl__btn {
+  width: auto;
+  padding: 0 14px;
+}
+
+.controls.is-bar .ctl__icon { display: none; }
+
+.controls.is-bar .ctl__btn,
+.controls.is-bar .ctl__btn:hover,
+.controls.is-bar .ctl__btn.is-on {
+  background: transparent;
+  color: var(--color-fg);
+  font-family: var(--font-label);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.controls.is-bar .ctl__btn.is-on .gold-line__bead,
+.controls.is-bar .ctl__btn.is-on .gold-line__line {
+  opacity: 1;
+}
+
+.controls.is-bar .ctl__btn.is-on .gold-line__bead--l { left: 0; }
+.controls.is-bar .ctl__btn.is-on .gold-line__bead--r { left: 100%; }
+.controls.is-bar .ctl__btn.is-on .gold-line__line { transform: scaleX(1); }
+
+.ctl__tip {
+  position: absolute;
+  left: calc(100% + 14px);
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: var(--color-surface);
+  color: var(--color-fg);
+  font-family: var(--font-body);
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+.controls:not(.is-bar) .ctl__btn:hover .ctl__tip,
+.controls:not(.is-bar) .ctl__btn:focus-visible .ctl__tip { opacity: 1; }
