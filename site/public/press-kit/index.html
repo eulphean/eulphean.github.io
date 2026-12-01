@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Press Kit — Amay Kataria</title>
+<style>
+  :root {
+    --fg: #161e2e;
+    --muted: #5c6578;
+    --line: #d8d6cf;
+    --bg: #fafaf7;
+  }
+  @page { margin: 18mm; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    color: var(--fg);
+    background: var(--bg);
+    line-height: 1.45;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 48px 28px 80px; }
+  h1,h2,h3 { font-weight: 500; letter-spacing: -0.01em; }
+  h1 { font-size: 42px; margin: 0 0 8px; }
+  h2 { font-size: 22px; margin: 40px 0 14px; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+  h3 { font-size: 16px; margin: 24px 0 8px; text-transform: uppercase; letter-spacing: 0.08em; font-family: system-ui, sans-serif; }
+  .kick { font-family: system-ui, sans-serif; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+  .cover {
+    min-height: 70vh; display: flex; flex-direction: column; justify-content: flex-end;
+    border-bottom: 1px solid var(--line); padding-bottom: 36px; margin-bottom: 36px;
+  }
+  .cover .meta { font-family: system-ui, sans-serif; font-size: 13px; color: var(--muted); }
+  .portrait {
+    width: 160px; height: 200px; object-fit: cover; border-radius: 8px;
+    float: right; margin: 0 0 16px 24px; box-shadow: 0 8px 24px rgba(0,0,0,.12);
+  }
+  p { margin: 0 0 12px; }
+  .soft { color: var(--muted); }
+  .quote { font-size: 20px; font-style: italic; margin: 0 0 16px; }
+  .work { break-inside: avoid; margin: 0 0 28px; }
+  .work img { width: 100%; height: auto; display: block; border-radius: 6px; background: #ddd; }
+  .work figcaption { font-family: system-ui, sans-serif; font-size: 13px; margin-top: 10px; }
+  table.cv { width: 100%; border-collapse: collapse; font-family: system-ui, sans-serif; font-size: 12.5px; }
+  table.cv td { vertical-align: top; padding: 6px 8px 6px 0; border-bottom: 1px solid var(--line); }
+  table.cv .y { width: 52px; color: var(--muted); white-space: nowrap; }
+  table.cv .p { width: 28%; color: var(--muted); }
+  .contact a { color: inherit; }
+  .missing { background: #fff6e8; border: 1px solid #ead7b3; padding: 14px 16px; border-radius: 8px; font-family: system-ui, sans-serif; font-size: 13px; }
+  .missing li { margin: 4px 0; }
+  .cta {
+    display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;
+    margin: 14px 0 0; font-family: system-ui, sans-serif; font-size: 12px;
+  }
+  .cta-label {
+    display: inline-flex; align-items: center; height: 34px; padding: 0 16px;
+    border-radius: 999px; background: #efece4; box-shadow: inset 0 0 0 1px var(--line);
+    letter-spacing: 0.12em; text-transform: uppercase; color: var(--fg);
+  }
+  .cta-desc { color: var(--muted); }
+  @media print {
+    body { background: white; }
+    .wrap { padding: 0; max-width: none; }
+    .cover { min-height: auto; page-break-after: always; }
+    .work { page-break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="cover">
+    <div class="kick">Press kit</div>
+    <h1>Amay Kataria</h1>
+    <p class="meta">New media artist · Chicago, IL<br>
+    Compiled from amaykataria.com site content · December 2026</p>
+  </header>
+
+  <section>
+    <h2>Biography</h2>
+    <img class="portrait" src="images/headshot.jpg" alt="Portrait of Amay Kataria">
+    <p>Amay Kataria (b. 1990) is a Chicago-based new media artist who uses video, sculpture, installation, and custom software to explore the tension between human existence and our fast-paced digital world. His work examines aspects of contemporary life—isolation versus connection, the impact of digital tools on human relationships, and a search for the present moment in an accelerating culture. Through his practice, he invites audiences to slow down and reflect on their own experiences of time, memory, and social bonds.</p>
+    <p class="soft">He holds an MFA in Art &amp; Technology Studies from the School of the Art Institute of Chicago. His work has been shown at Hyde Park Art Center, Mana Contemporary, MU Gallery, Stasjon K (Norway) and the Athens Digital Arts Festival, with residencies at Art Center Nabi (Seoul), Mana Contemporary and Stasjon K.</p>
+    <p class="soft">Born 1990, New Delhi · Lives and works in Chicago, USA</p>
+    <p class="cta">
+      <span class="cta-label">Read the longer bio →</span><span class="cta-desc">[TODO]</span>
+      <span class="cta-label">Press kit ↓</span><span class="cta-desc">[TODO]</span>
+    </p>
+  </section>
+
+  <section>
+    <h2>Artist statement</h2>
+    <p class="quote">“I don&#x27;t seek to moralize technology. Instead, I want to repurpose these digital mediums into encounters for human connection.”</p>
+    <p>My creative practice investigates the widening chasm between technological acceleration and human evolution. While technology progresses exponentially, our biological and psychological evolution maintains its natural pace. Doesn&#x27;t this misalignment manifest in our lives through digital fatigue, social alienation, and cognitive overload? Perhaps, these new advancements have put an unprecedented pressure on humanity to adapt at an unnatural speed, while forcing an evolution that stands in stark contrast to the gradual process Darwin observed in his studies. Therefore, through my art practice, I&#x27;m exploring alternative paths that critique this divide, which is gradually corroding our human condition.</p>
+    <p>As a new-media artist working with industrial tools like 3D printing, computer graphics, and software engineering, I don&#x27;t seek to moralize technology. Instead, I want to repurpose these digital mediums into encounters for human connection and self-discovery. My creative interventions attempt to create contemplative spaces where audiences can step back from the deluge, reconnect with their essential humanity, and discover meaningful connections with others. Within these works, participants may glimpse deeper truths about themselves and their place in our rapidly evolving world.</p>
+    <p class="cta"><span class="cta-label">Read the full statement →</span><span class="cta-desc">[TODO]</span></p>
+  </section>
+
+  <section>
+    <h2>Selected works</h2>
+    <p class="soft" style="font-family:system-ui,sans-serif;font-size:13px">Images below are cover stills from the website asset library (web resolution). Captions use title, year, medium, and dimensions when present on the site.</p>
+    
+  <article class="work">
+    <img src="images/samsara-cover.jpg" alt="Saṃsāra">
+    <figcaption>
+      <strong>Saṃsāra</strong> (2025)<br>
+      digital video, public art<br>
+      Dimensions: 54 feet wide<br>
+      <span class="soft">Nine-channel generative video installation. Commissioned by Hyde Park Art Center.</span>
+    </figcaption>
+  </article>
+  <article class="work">
+    <img src="images/shadowsoftime-cover.jpg" alt="Shadows of Time">
+    <figcaption>
+      <strong>Shadows of Time</strong> (2024)<br>
+      digital video<br>
+      Dimensions: 1920 × 1080<br>
+      <span class="soft">This work is an evolution of my video work from the past called Janus Study (2020). For this work, the Timegrapher (2024) sculpture is repositioned in a meticulously crafted, hyper-realistic virtual world.…</span>
+    </figcaption>
+  </article>
+  <article class="work">
+    <img src="images/timegrapher-cover.jpg" alt="Timegrapher">
+    <figcaption>
+      <strong>Timegrapher</strong> (2024)<br>
+      Sculpture<br>
+      Dimensions: [Dimensions not listed on site]<br>
+      <span class="soft">This work was originally conceived as a 3D model during my collaboration with Phillip Mulliken for Janus Study (2020), where we reimagined the Janus heads by pulling them apart and intertwining them using computational t…</span>
+    </figcaption>
+  </article>
+  <article class="work">
+    <img src="images/tug-cover.jpg" alt="The Tug">
+    <figcaption>
+      <strong>The Tug</strong> (2024)<br>
+      Sculpture, net art<br>
+      Dimensions: [Dimensions not listed on site]<br>
+      <span class="soft">The Tug is an artistic intervention that reinterprets the iconic lions at the Art Instituteof Chicago. Instead of being segregated in two corners of North &amp; South, the sculpture confronts them together on a broken cross-…</span>
+    </figcaption>
+  </article>
+  <article class="work">
+    <img src="images/andthehungrywerefed-cover.jpg" alt="And The Hungry Were Fed">
+    <figcaption>
+      <strong>And The Hungry Were Fed</strong> (2022)<br>
+      Interactive, Net Art, Sound, Exhibitions<br>
+      Dimensions: [Dimensions not listed on site]<br>
+      <span class="soft">Departing from folklore, mathematics, and art, And The Hungry Were Fed…</span>
+    </figcaption>
+  </article>
+  <article class="work">
+    <img src="images/lostpassage-cover.jpg" alt="The Lost Passage">
+    <figcaption>
+      <strong>The Lost Passage</strong> (2021)<br>
+      Interactive, Net Art, Sound, Extended Reality, Artificial Life<br>
+      Dimensions: [Dimensions not listed on site]<br>
+      <span class="soft">In 1914, the passenger pigeon succumbed to the pressures of a rapidly industrialising world and faced extinction. The Lost Passage puts us in contact with a new virtual ‘habitat’ where pigeons populate a digital landscap…</span>
+    </figcaption>
+  </article>
+  <article class="work">
+    <img src="images/supersynthesis-cover.jpg" alt="Supersynthesis">
+    <figcaption>
+      <strong>Supersynthesis</strong> (2022)<br>
+      Interactive, Net Art, Sound, Exhibitions<br>
+      Dimensions: [Dimensions not listed on site]<br>
+      <span class="soft">Supersynthesis is an interactive audio-visual art installation that invites people to create a space for collective expression and participation. Accompanied with a physical installation, it utilizes the medium of light …</span>
+    </figcaption>
+  </article>
+  <article class="work">
+    <img src="images/momimsafe-cover.jpg" alt="MOMIMSAFE">
+    <figcaption>
+      <strong>MOMIMSAFE</strong> (2020)<br>
+      Interactive, Net Art<br>
+      Dimensions: [Dimensions not listed on site]<br>
+      <span class="soft">momimsafe.live is an interactive website that ran as an active live-stream of my home studio space in Chicago from April - August, 2020, where I spent the majority of my time during the Coronavirus pandemic. It was intia…</span>
+    </figcaption>
+  </article>
+  </section>
+
+  <section>
+    <h2>Solo exhibitions</h2>
+    <table class="cv">
+<tr><td class="y">2028</td><td class="t">Samsara, Mana Highlights Feature (upcoming)</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2027</td><td class="t">The Strip, Arts Club of Chicago (upcoming)</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2026</td><td class="t">The Secondaries, Ignition Projects</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2022</td><td class="t">And The Hungry Were Fed, Stasjon K</td><td class="p">Sandnes, Norway</td></tr>
+<tr><td class="y">2022</td><td class="t">World That Awaits, MU Gallery (lead curator)</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2022</td><td class="t">Supersynthesis, MU Gallery</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2020</td><td class="t">Moment of Enigma, Mana Contemporary</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2020</td><td class="t">Moment of Enigma, CADAF Booth</td><td class="p">Online</td></tr>
+</table>
+  </section>
+
+  <section>
+    <h2>Group exhibitions</h2>
+    <table class="cv">
+<tr><td class="y">2026</td><td class="t">Shadows of Time — Simulacra and Simulation</td><td class="p">Bogota, Columbia</td></tr>
+<tr><td class="y">2025</td><td class="t">Samsara, Mutuality — Center Program Biennial Exhibition, Hyde Park Art Center</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2024</td><td class="t">MOMIMSAFE, Shadows of Time — What is Seen and Unseen: Mapping South Asian American Art in Chicago</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2023</td><td class="t">The Lost Passage — Aberrant Creativity</td><td class="p">College Station, TX</td></tr>
+<tr><td class="y">2023</td><td class="t">Metagems — Mana Contemporary Open House</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2023</td><td class="t">Supersynthesis II — Continuous Span, Hyde Park Art Center</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2023</td><td class="t">The Lost Passage — Future Fantastic Festival</td><td class="p">Bangalore, India</td></tr>
+<tr><td class="y">2022</td><td class="t">The Lost Passage — Samsung Tech Art Teaser</td><td class="p">Bangalore, India</td></tr>
+<tr><td class="y">2022</td><td class="t">The Lost Passage — FutuRetro, Athens Digital Arts Festival</td><td class="p">Online</td></tr>
+<tr><td class="y">2022</td><td class="t">Kid Games — Responsive Eye, Onyx Studios</td><td class="p">New York City</td></tr>
+<tr><td class="y">2022</td><td class="t">The Lost Passage — Can Tech Save the World and Art Heal it?, Singapore Sustainable Gallery</td><td class="p">Singapore</td></tr>
+<tr><td class="y">2022</td><td class="t">MOMIMSAFE — Going Home, Wilsonville Arts &amp; Culture Council</td><td class="p">Online</td></tr>
+<tr><td class="y">2022</td><td class="t">Holons &amp; Holarchy, MOMIMSAFE — ARTExchange, C33 Gallery, Columbia College</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2022</td><td class="t">Liarbirds &amp; Janus Study — MetaMeta</td><td class="p">Online</td></tr>
+<tr><td class="y">2021</td><td class="t">The Lost Passage — In Good Company, Mana Contemporary</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2021</td><td class="t">The Lost Passage — BeFantastic Residency Showcase</td><td class="p">Online</td></tr>
+<tr><td class="y">2021</td><td class="t">Holons &amp; Holarchy — Reboot Me Softly, Piksel Festival</td><td class="p">Bergen, Norway</td></tr>
+<tr><td class="y">2021</td><td class="t">Janus Study — Terrain Offline, Bikaner House</td><td class="p">Delhi, India</td></tr>
+<tr><td class="y">2021</td><td class="t">MOMIMSAFE — Tracked &amp; Traced, Science Gallery</td><td class="p">East Lansing, MI</td></tr>
+<tr><td class="y">2021</td><td class="t">Timekeepers — AMAZE Berlin 10th International Games Festival</td><td class="p">Online</td></tr>
+<tr><td class="y">2021</td><td class="t">Liarbirds — CURRENTS New Media Festival</td><td class="p">Online</td></tr>
+<tr><td class="y">2021</td><td class="t">MOMIMSAFE — Monira Foundation, CADAF</td><td class="p">Online</td></tr>
+<tr><td class="y">2021</td><td class="t">Center of (Varying) Gravity — Is it a Good Time?, Mana Contemporary</td><td class="p">Online</td></tr>
+<tr><td class="y">2021</td><td class="t">Center of (Varying) Gravity — Streetlight, Roman Susan</td><td class="p">Online</td></tr>
+<tr><td class="y">2021</td><td class="t">Kid Games — Responsive Eye, Telematic Media Arts</td><td class="p">San Francisco, CA</td></tr>
+<tr><td class="y">2020</td><td class="t">Liarbirds — CADAF Digital Art Month</td><td class="p">Miami, FL</td></tr>
+<tr><td class="y">2020</td><td class="t">Janus Study — MoCA Lights Festival</td><td class="p">Patchogue, New York</td></tr>
+<tr><td class="y">2020</td><td class="t">Liarbirds — Hyde Park Art Center Interactive Gala</td><td class="p">Online</td></tr>
+<tr><td class="y">2020</td><td class="t">Center of (Varying) Gravity — Generative Art 2020 Conference</td><td class="p">Online</td></tr>
+<tr><td class="y">2020</td><td class="t">MOMIMSAFE — PIKSEL20 Festival</td><td class="p">Bergen, Norway</td></tr>
+<tr><td class="y">2020</td><td class="t">MOMIMSAFE — DeConfine Festival</td><td class="p">Online</td></tr>
+<tr><td class="y">2020</td><td class="t">Moment of Enigma — Renaissance 2.0 2.0</td><td class="p">Rome, Italy</td></tr>
+<tr><td class="y">2020</td><td class="t">Timekeepers — Burning Man VR</td><td class="p">Online</td></tr>
+<tr><td class="y">2020</td><td class="t">Figments of Desire — ALife 2020</td><td class="p">Online</td></tr>
+<tr><td class="y">2020</td><td class="t">MOMIMSAFE — Online is the New IRL, Vector Festival</td><td class="p">Online</td></tr>
+<tr><td class="y">2020</td><td class="t">Holons &amp; Holarchy — ZEROONE</td><td class="p">Online</td></tr>
+<tr><td class="y">2020</td><td class="t">Center of (Varying) Gravity — LOCUS IV, The Martin Gallery</td><td class="p">Online</td></tr>
+<tr><td class="y">2020</td><td class="t">Babble — (Gen)erations, CityArts Gallery</td><td class="p">Online</td></tr>
+<tr><td class="y">2020</td><td class="t">Silent City — Internet Art Slot Machine, The Neu Lithium</td><td class="p">Online</td></tr>
+<tr><td class="y">2020</td><td class="t">Babble — also tubes, Unrequited Leisure</td><td class="p">Nashville, TN</td></tr>
+<tr><td class="y">2020</td><td class="t">Two Degree Window — Fixity Equals Death, Space P11</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2020</td><td class="t">Figments of Attention — The Virtual is (Always) Virtual, Bronx Art Space</td><td class="p">New York City</td></tr>
+<tr><td class="y">2020</td><td class="t">Babble — Learning Machines, Electromuseum</td><td class="p">Moscow, Russia</td></tr>
+<tr><td class="y">2019</td><td class="t">Nest — CYBERIA: New Media Playground, TIFA Studios</td><td class="p">Pune, India</td></tr>
+<tr><td class="y">2019</td><td class="t">Encryption Archive — Boundless Encounters, HangZhou Triennial of Fiber Art</td><td class="p">HangZhou, China</td></tr>
+<tr><td class="y">2019</td><td class="t">Nest — Always Already Alien, Ars Electronica</td><td class="p">Linz, Austria</td></tr>
+<tr><td class="y">2019</td><td class="t">Figments of Attention &amp; Babble — Future is Here: Art &amp; Technology in Millennial Age, Bajaj Bhawan</td><td class="p">Mumbai, India</td></tr>
+<tr><td class="y">2018</td><td class="t">Groove Body — Nabi Artist Residency 2018 Exhibition</td><td class="p">Seoul, SK</td></tr>
+</table>
+  </section>
+
+  <section>
+    <h2>Residencies, awards &amp; grants</h2>
+    <table class="cv">
+<tr><td class="y">2027</td><td class="t">Visiting Artist, Art Intensive Berlin, All About Curating (upcoming)</td><td class="p">Berlin</td></tr>
+<tr><td class="y">2026</td><td class="t">Special Mention for Artistic Quality (Samsara), CREA Venice</td><td class="p">Venice, Italy</td></tr>
+<tr><td class="y">2026</td><td class="t">Creative Projects Award, Illinois Arts Council</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2025</td><td class="t">Visiting Artist, Center Program, Hyde Park Art Center</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2023</td><td class="t">1st Prize, Featured Artists &amp; Creatives, ETH Chicago Hackathon</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2023</td><td class="t">Visiting Artist, Bridge Program, Hyde Park Art Center</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2022</td><td class="t">Artist in Residence, Stasjon K</td><td class="p">Sandnes, Norway</td></tr>
+<tr><td class="y">2021</td><td class="t">Art &amp; Technology Fellow for Climate Action, BeFantastic</td><td class="p">Online</td></tr>
+<tr><td class="y">2021</td><td class="t">Visiting Artist, The Untranslatable seminar, eflux</td><td class="p">Online</td></tr>
+<tr><td class="y">2020</td><td class="t">People’s Choice Award, ALIFE 2020 conference</td><td class="p">Online</td></tr>
+<tr><td class="y">2020</td><td class="t">New Media Resident, Mana Contemporary</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2020</td><td class="t">Artist in Residence, BRAHMAN AI</td><td class="p">Los Angeles, CA</td></tr>
+<tr><td class="y">2019</td><td class="t">Visiting Artist, Magma &amp; Memory seminar, Raqs Media Collective</td><td class="p">Manilla, PH</td></tr>
+<tr><td class="y">2018</td><td class="t">New Media Resident, Art Center Nabi</td><td class="p">Seoul, SK</td></tr>
+<tr><td class="y">2018</td><td class="t">Art-A-Hack Resident, Thoughtworks</td><td class="p">New York City</td></tr>
+<tr><td class="y">2018</td><td class="t">Shapiro Research Grant, School of the Art Institute of Chicago</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2018</td><td class="t">Creative Grant, Ethereal Summit</td><td class="p">New York City</td></tr>
+</table>
+  </section>
+
+  <section>
+    <h2>Talks</h2>
+    <table class="cv">
+<tr><td class="y">2026</td><td class="t">Copy of a copy of a copy, Ignition Projects (artist talk, upcoming)</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2026</td><td class="t">Coding Symphonies, Chicago Art &amp; Technology (CHICAT)</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2026</td><td class="t">Mutuality, MLK Day, Hyde Park Art Center (artist talk)</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2025</td><td class="t">Samsara, Hyde Park Art Center (artist talk)</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2024</td><td class="t">Chicago Narratives, South Asia Institute (artist talk)</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2024</td><td class="t">Poetics of Code, Missouri State University (artist talk)</td><td class="p">Springfield, MO</td></tr>
+<tr><td class="y">2024</td><td class="t">Supersynthesis Case Study, Missouri State University (lecture)</td><td class="p">Springfield, MO</td></tr>
+<tr><td class="y">2024</td><td class="t">Scripting Symphonies, Northeastern Illinois University (artist talk)</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2024</td><td class="t">Supersynthesis Case Study, Northeastern Illinois University (artist talk)</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2023</td><td class="t">Poetics of Immersion, Chatham University (artist talk)</td><td class="p">Pittsburgh, PA</td></tr>
+<tr><td class="y">2022</td><td class="t">Dots, Lines &amp; Folklore, Sølberget (workshop)</td><td class="p">Stavanger, Norway</td></tr>
+<tr><td class="y">2022</td><td class="t">Ten Lessons for an Autodidact, Stavanger Art School (artist talk)</td><td class="p">Stavanger, Norway</td></tr>
+<tr><td class="y">2022</td><td class="t">A Symbiotic Passage, iDMAa Festival (artist talk)</td><td class="p">Online</td></tr>
+<tr><td class="y">2022</td><td class="t">A Collective Synthesis, Movement &amp; Computing Conference</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2022</td><td class="t">Tracked &amp; Traced: Sousveillance and the price of virality, WDET 101.9 FM (podcast interview)</td><td class="p">Online</td></tr>
+<tr><td class="y">2022</td><td class="t">Language of Light, MU Gallery (artist talk)</td><td class="p">Online</td></tr>
+<tr><td class="y">2022</td><td class="t">Tango with AI, ARTExchange (workshop)</td><td class="p">Online</td></tr>
+<tr><td class="y">2021</td><td class="t">Sincere Understanding, OFCourse (artist talk)</td><td class="p">Online</td></tr>
+<tr><td class="y">2021</td><td class="t">Pictures of Nothing, Shanti Sadan (artist talk)</td><td class="p">Online</td></tr>
+<tr><td class="y">2021</td><td class="t">Discontinuum, Timekeepers, Burning Man VR</td><td class="p">Online</td></tr>
+<tr><td class="y">2021</td><td class="t">Game of Life, Timekeepers, Burning Man VR (artist talk)</td><td class="p">Online</td></tr>
+<tr><td class="y">2021</td><td class="t">Simulation Hypothesis, Timekeepers, Burning Man VR (artist talk)</td><td class="p">Online</td></tr>
+<tr><td class="y">2021</td><td class="t">Yearning For Intimacy, SPARKS by ACMSIGGRAPH (artist talk)</td><td class="p">Online</td></tr>
+<tr><td class="y">2021</td><td class="t">Fluid Flows, Timekeepers, Burning Man VR</td><td class="p">Online</td></tr>
+<tr><td class="y">2021</td><td class="t">Quantum of Time, Timekeepers, Burning Man VR (artist talk)</td><td class="p">Online</td></tr>
+<tr><td class="y">2020</td><td class="t">Fourth Dimension, DeConfine Festival (seminar)</td><td class="p">Online</td></tr>
+<tr><td class="y">2020</td><td class="t">Searching for Empathy, DeConfine Festival (artist talk)</td><td class="p">Online</td></tr>
+<tr><td class="y">2020</td><td class="t">Figments of Desire, ALIFE 2020 (artist talk)</td><td class="p">Online</td></tr>
+<tr><td class="y">2020</td><td class="t">Deconstructing Time, Mana Contemporary (artist talk)</td><td class="p">Online</td></tr>
+<tr><td class="y">2020</td><td class="t">Keeping Time, Timekeepers, Burning Man VR</td><td class="p">Online</td></tr>
+<tr><td class="y">2020</td><td class="t">Times of Transition, Timekeepers, Burning Man VR (artist talk)</td><td class="p">Online</td></tr>
+<tr><td class="y">2020</td><td class="t">Moment of Enigma: Virtual Walkthrough, CADAF (artist talk)</td><td class="p">Online</td></tr>
+<tr><td class="y">2020</td><td class="t">Demystifying Janus, Mana Contemporary (artist talk)</td><td class="p">Online</td></tr>
+<tr><td class="y">2020</td><td class="t">Create your own Crypto, Commiserate Art Festival (workshop)</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2020</td><td class="t">Nest: From Concept to Execution, New Media Caucus (artist talk)</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2020</td><td class="t">BRAHMAN: A Summary, BRAHMAN AI</td><td class="p">Los Angeles, CA</td></tr>
+<tr><td class="y">2019</td><td class="t">Autopoeisis, School of the Art Institute of Chicago (artist talk)</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2018</td><td class="t">Art x Body x Blockchain, Art Center Nabi (artist talk)</td><td class="p">Seoul, SK</td></tr>
+</table>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <table class="cv">
+<tr><td class="y">2019</td><td class="t">MFA, Art &amp; Technology Studies, School of the Art Institute of Chicago</td><td class="p">Chicago, IL</td></tr>
+<tr><td class="y">2012</td><td class="t">B.S., Computer Engineering (Summa Cum Laude), Virginia Tech</td><td class="p">Blacksburg, VA</td></tr>
+</table>
+  </section>
+
+  <section class="contact">
+    <h2>Contact</h2>
+    <p>
+      <strong>Studio</strong><br>
+      Email: <a href="mailto:studio@amaykataria.com">studio@amaykataria.com</a><br>
+      Web: <a href="https://www.amaykataria.com">www.amaykataria.com</a><br>
+      Instagram: <a href="https://www.instagram.com/amay.kataria">@amay.kataria</a><br>
+      GitHub: <a href="https://github.com/eulphean">github.com/eulphean</a><br>
+      LinkedIn: <a href="https://linkedin.com/in/amaykataria">linkedin.com/in/amaykataria</a>
+    </p>
+    <p class="soft">Full CV (PDF): <a href="../cv/Amay-Kataria-CV.pdf">/cv/Amay-Kataria-CV.pdf</a></p>
+  </section>
+
+  <section>
+    <h2>Notes — missing or incomplete on the site</h2>
+    <div class="missing">
+      <ul>
+        <li>High-resolution print-ready TIFFs / CMYK files (site hosts web JPEG/WebP covers only)</li><li>Dedicated press contact phone number on the public contact page (contact page is still a placeholder; phone appears on the CV PDF: +1-646-761-5173)</li><li>Complete dimensions for most works (only Saṃsāra has a filled dimensions field in work-pages; others are placeholders or absent)</li><li>Vimeo footer link is still a placeholder (#vimeo) on the site</li><li>Full exhibition installation shots with credit lines for every selected work (press kit uses cover images from the site asset folders)</li><li>Press / publications list (present on CV PDF but not in the website about CV tabs)</li>
+      </ul>
+    </div>
+  </section>
+</div>
+</body>
+</html>
