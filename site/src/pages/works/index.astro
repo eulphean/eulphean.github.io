@@ -1,0 +1,11 @@
+---
+import Base from "../../layouts/Base.astro";
+import { WorksView } from "../../components/WorksView";
+import { exhibitionTiles, workTiles } from "../../lib/media";
+---
+
+<Base title="Works · Amay Kataria" current="works">
+  <main class="page">
+    <WorksView client:load works={workTiles()} exhibitions={exhibitionTiles()} />
+  </main>
+</Base>

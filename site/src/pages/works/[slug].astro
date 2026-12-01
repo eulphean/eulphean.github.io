@@ -1,0 +1,423 @@
+---
+import { ListRow, Pill } from "@amay/design-system";
+import { LinkCard } from "../../components/LinkCard";
+import { WorkHoverVideo } from "../../components/WorkHoverVideo";
+import { WorkLightbox } from "../../components/WorkLightbox";
+import Base from "../../layouts/Base.astro";
+import { workPages, type BodyBlock, type WorkLink } from "../../data/work-pages";
+import workLayouts from "../../data/work-layouts.json";
+import { media, workBySlug, workMedium, workTitle, works, type Work } from "../../lib/media";
+
+type LayoutRow = { kind: string; files: string[] };
+const layouts = workLayouts as Record<string, LayoutRow[]>;
+
+const pages = works.filter(
+  (work) => !work.external && !(work.medium.length === 1 && work.medium[0] === "Exhibition" && !workPages[work.slug]?.medium),
+);
+
+export function getStaticPaths() {
+  return works
+    .filter((work) => !work.external)
+    .map((work) => ({ params: { slug: work.slug } }));
+}
+
+const slug = Astro.params.slug ?? "";
+const work = workBySlug(slug);
+if (!work) return Astro.redirect("/works");
+
+const page = workPages[slug];
+const title = workTitle(work);
+const medium = workMedium(work);
+const at = pages.findIndex((item) => item.slug === slug);
+const start = Math.max(at, 0) + 1;
+const recommendCount = Math.min(3, Math.max(pages.length - 1, 0));
+const recommended = Array.from({ length: recommendCount }, (_, i) => {
+  const item = pages[(start + i) % pages.length];
+  return {
+    work: item,
+    title: workTitle(item),
+    medium: workMedium(item),
+    cover: media(item.slug, item.cover),
+  };
+});
+
+const creditLine = /^(photos?|photography|collaborators?|credits?|sound|music|curated|curator|installation|3d modeling|concept (?:and|&) direction|unreal engine programming)\b/i;
+
+/** Bare title lines that repeat the page heading inside About (e.g. "Shadows of Time (2024)"). */
+function isTitleEcho(text: string, workTitle: string, year: string) {
+  const trimmed = text.trim().replace(/\.$/, "");
+  const variants = [workTitle, `${workTitle} (${year})`, `${workTitle} ${year}`, `${workTitle}, ${year}`];
+  return variants.some((variant) => trimmed.toLowerCase() === variant.toLowerCase());
+}
+
+function vimeoId(src: string) {
+  const match = src.match(/vimeo\.com\/(?:video\/)?(\d+)/);
+  return match?.[1] ?? "";
+}
+
+/** Only return a URL when the file exists in this work's asset folder. */
+function asset(file: string) {
+  return media(slug, file);
+}
+
+function frame(src: string) {
+  const params = new URLSearchParams(src.split("?")[1] ?? "");
+  const width = Number(params.get("origWidth"));
+  const height = Number(params.get("origHeight"));
+  return { width: width || undefined, height: height || undefined };
+}
+
+function fallbackBlocks(item: Work): BodyBlock[] {
+  const blocks: BodyBlock[] = [];
+  const copy = item.paragraphs.filter(
+    (text) => !creditLine.test(text) && !isTitleEcho(text, workTitle(item), item.year),
+  );
+  // Lead already uses the first paragraph; body starts with the rest.
+  const bodyCopy = copy.slice(1);
+  if (bodyCopy.length) {
+    blocks.push({ type: "text", title: "About the work", paragraphs: bodyCopy });
+  }
+
+  // Prefer the original Website image rows (side-by-side pairs, triples, singles).
+  const rows = layouts[item.slug];
+  if (rows?.length) {
+    for (const row of rows) {
+      const files = row.files.filter((file) => Boolean(media(item.slug, file)));
+      if (!files.length) continue;
+      if (files.length === 1) {
+        blocks.push({ type: "img", file: files[0], alt: "", cap: "[Caption]" });
+      } else if (files.length === 2) {
+        blocks.push({
+          type: "pair",
+          files: [files[0], files[1]],
+          alts: ["", ""],
+          cap: "[Caption]",
+        });
+      } else {
+        blocks.push({ type: "row", files, cap: "[Caption]" });
+      }
+    }
+  } else {
+    for (const file of item.gallery) {
+      if (!media(item.slug, file)) continue;
+      blocks.push({ type: "img", file, alt: "", cap: "[Caption]" });
+    }
+  }
+
+  for (const video of item.videos) {
+    const id = vimeoId(video);
+    if (!id) continue;
+    const poster = item.cover;
+    if (!media(item.slug, poster)) continue;
+    blocks.push({
+      type: "vid",
+      vimeo: id,
+      poster,
+      title,
+      duration: "[Duration]",
+      cap: title,
+      hoverPlay: true,
+    });
+  }
+  return blocks;
+}
+
+function fallbackCredits(item: Work) {
+  const fromCopy = item.paragraphs.filter((text) => creditLine.test(text)).join("\n");
+  return fromCopy || "[Credits]";
+}
+
+function fallbackLead(item: Work) {
+  const first = item.paragraphs.find((text) => !creditLine.test(text));
+  return first ?? "[One-line description of the work.]";
+}
+
+function fallbackLinks(item: Work): WorkLink[] {
+  const links: WorkLink[] = [];
+  if (item.url) links.push({ label: "Visit the project ↗", href: item.url });
+  links.push({
+    label: "inquire",
+    href: `mailto:studio@amaykataria.com?subject=${encodeURIComponent(title)}`,
+  });
+  return links;
+}
+
+const coverFile = page?.cover ?? "cover.jpg";
+const coverSrc = asset(coverFile) || asset("hero.jpg") || asset(work.cover);
+const coverAlt = page?.coverAlt ?? title;
+
+const lead = page?.lead ?? fallbackLead(work);
+const credits = page?.credits ?? fallbackCredits(work);
+const specBase = (page?.spec ?? [
+  ["Year", work.year],
+  ["Medium", work.medium.join(", ")],
+]).filter(([key]) => {
+  const k = key.toLowerCase();
+  return k !== "location" && k !== "tools";
+});
+const links = page?.links ?? fallbackLinks(work);
+const history = page?.history ?? [["[Year]", "[Exhibition], [Venue]", "[City]"]];
+const rawBlocks = page?.blocks ?? fallbackBlocks(work);
+/** Drop any block whose referenced files are missing for this slug. */
+const blocks = rawBlocks.filter((block) => {
+  if (block.type === "img") return Boolean(asset(block.file));
+  if (block.type === "pair") return block.files.every((file) => Boolean(asset(file)));
+  if (block.type === "row") return block.files.every((file) => Boolean(asset(file)));
+  if (block.type === "vid") return Boolean(asset(block.poster));
+  if (block.type === "nine") return block.items.every((item) => Boolean(asset(item.file)));
+  return true;
+});
+
+---
+
+<Base title={`${title} · Amay Kataria`} current="works">
+  <main class="page page--work">
+    <header class="wp-cover">
+      {coverSrc ? (
+        <img src={coverSrc} alt={coverAlt} {...frame(coverSrc)} />
+      ) : (
+        <span class="ph">[Cover image]</span>
+      )}
+      <div class="wp-cover-t">
+        <span class="pg-kick">{work.year} · {medium}</span>
+        <h1>{title}</h1>
+      </div>
+    </header>
+
+    <article class="wp">
+      <div class="wp-top">
+        <a class="wp-back" href="/works">← All works</a>
+      </div>
+
+      <section class="wp-head" aria-labelledby="wp-t">
+        <p class="wp-lead" id="wp-t">{lead}</p>
+        <dl class="pd-spec">
+          {specBase.map(([key, value]) => (
+            <div>
+              <dt>{key}</dt>
+              <dd>{value}</dd>
+            </div>
+          ))}
+          <div class="wp-credits">
+            <dt>Credits</dt>
+            <dd>
+              {credits.split(/\n+/).map((line) => (
+                <span class="wp-credit-line">{line}</span>
+              ))}
+            </dd>
+          </div>
+          <div class="wp-lkrow">
+            <dt>Links</dt>
+            <dd>
+              <span class="wp-links">
+                {links.map((link) =>
+                  link.href.startsWith("mailto:") || link.href === "#" ? (
+                    <a class="ab-chip" href={link.href}>{link.label}</a>
+                  ) : (
+                    <Pill href={link.href}>{link.label}</Pill>
+                  )
+                )}
+              </span>
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <div class="wp-body">
+        {blocks.map((block) => {
+          if (block.type === "text") {
+            return (
+              <section class="wp-txt">
+                <span class="pg-kick">{block.title}</span>
+                <div class="col">
+                  {block.paragraphs.map((text) => <p>{text}</p>)}
+                </div>
+              </section>
+            );
+          }
+          if (block.type === "line") {
+            return (
+              <section class="wp-txt">
+                <span class="pg-kick">{block.title}</span>
+                <div class="col">
+                  <p class="wp-seq">
+                    {block.items.flatMap((item, i) =>
+                      i < block.items.length - 1
+                        ? [<span>{item}</span>, <span class="ar" aria-hidden="true">→</span>]
+                        : [<span>{item}</span>],
+                    )}
+                  </p>
+                </div>
+              </section>
+            );
+          }
+          if (block.type === "img") {
+            const src = asset(block.file);
+            const size = frame(src);
+            return (
+              <figure class="wp-im">
+                <button
+                  type="button"
+                  class="wp-zoom"
+                  data-lb
+                  data-src={src}
+                  data-cap={block.cap ?? ""}
+                  aria-label={`View full screen${block.cap ? `: ${block.cap}` : ""}`}
+                >
+                  <img src={src} alt={block.alt} width={size.width} height={size.height} loading="lazy" />
+                </button>
+                {block.cap ? <figcaption class="wp-cap">{block.cap}</figcaption> : null}
+              </figure>
+            );
+          }
+          if (block.type === "pair") {
+            const srcA = asset(block.files[0]);
+            const srcB = asset(block.files[1]);
+            const sizeA = frame(srcA);
+            const sizeB = frame(srcB);
+            const altA = block.alts?.[0] ?? "";
+            const altB = block.alts?.[1] ?? "";
+            return (
+              <figure class="wp-im">
+                <div class="wp-pair">
+                  <button
+                    type="button"
+                    class="wp-zoom"
+                    data-lb
+                    data-src={srcA}
+                    data-cap={block.cap ?? ""}
+                    aria-label={`View full screen: ${altA || block.cap || "image"}`}
+                  >
+                    <img src={srcA} alt={altA} width={sizeA.width} height={sizeA.height} loading="lazy" />
+                  </button>
+                  <button
+                    type="button"
+                    class="wp-zoom"
+                    data-lb
+                    data-src={srcB}
+                    data-cap={block.cap ?? ""}
+                    aria-label={`View full screen: ${altB || block.cap || "image"}`}
+                  >
+                    <img src={srcB} alt={altB} width={sizeB.width} height={sizeB.height} loading="lazy" />
+                  </button>
+                </div>
+                {block.cap ? <figcaption class="wp-cap">{block.cap}</figcaption> : null}
+              </figure>
+            );
+          }
+          if (block.type === "row") {
+            const cols = Math.min(3, Math.max(1, block.files.length));
+            return (
+              <figure class="wp-im">
+                <div class={`wp-row wp-row--${cols}`}>
+                  {block.files.map((file, i) => {
+                    const src = asset(file);
+                    const size = frame(src);
+                    const alt = block.alts?.[i] ?? "";
+                    return (
+                      <button
+                        type="button"
+                        class="wp-zoom"
+                        data-lb
+                        data-src={src}
+                        data-cap={block.cap ?? ""}
+                        aria-label={`View full screen: ${alt || block.cap || "image"}`}
+                      >
+                        <img src={src} alt={alt} width={size.width} height={size.height} loading="lazy" />
+                      </button>
+                    );
+                  })}
+                </div>
+                {block.cap ? <figcaption class="wp-cap">{block.cap}</figcaption> : null}
+              </figure>
+            );
+          }
+          if (block.type === "vid") {
+            const poster = asset(block.poster);
+            // All work-page videos use the Saṃsāra hover-to-play component.
+            return (
+              <WorkHoverVideo
+                client:visible
+                vimeo={block.vimeo}
+                poster={poster}
+                title={block.title}
+                duration={block.duration}
+                cap={block.cap}
+              />
+            );
+          }
+          if (block.type === "nine") {
+            return (
+              <div class="wp-nine">
+                {block.items.map((item) => {
+                  const poster = asset(item.file);
+                  const embed = `https://player.vimeo.com/video/${item.vimeo}?background=1&autopause=0&dnt=1`;
+                  return (
+                    <figure>
+                      <button
+                        type="button"
+                        class="wp-zoom wp-nine-panel"
+                        data-lb
+                        data-vimeo={item.vimeo}
+                        data-src={poster}
+                        data-cap={`${item.n} · ${item.label}`}
+                        aria-label={`View ${item.label} full screen`}
+                      >
+                        <span class="wp-nine-frame" aria-hidden="true">
+                          <iframe
+                            src={embed}
+                            title=""
+                            loading="lazy"
+                            allow="autoplay; fullscreen; picture-in-picture"
+                            allowfullscreen
+                            tabindex="-1"
+                          />
+                        </span>
+                      </button>
+                      <figcaption><i>{item.n}</i>{item.label}</figcaption>
+                    </figure>
+                  );
+                })}
+              </div>
+            );
+          }
+          return null;
+        })}
+      </div>
+
+      <section class="wp-sec" aria-labelledby="wp-h">
+        <h2 class="wp-h2" id="wp-h">Exhibition history</h2>
+        <div class="rows">
+          {history.map(([year, text, place]) => <ListRow year={year} title={text} detail={place} />)}
+        </div>
+      </section>
+
+      <div class="wp-plumb" aria-hidden="true"><i></i></div>
+
+      <section class="wp-nextwrap" aria-labelledby="wp-n">
+        <div class="wp-next-head">
+          <span class="wp-next-k" id="wp-n">Recommended next</span>
+          <Pill href="/works">All works</Pill>
+        </div>
+        {recommended.length ? (
+          <div class="wp-next">
+            {recommended.map((item) => (
+              <div class="wp-next-card">
+                <LinkCard
+                  client:visible
+                  href={item.work.href}
+                  size={1}
+                  title={item.title}
+                  lines={[item.work.year, item.medium]}
+                  image={item.cover || undefined}
+                  imageAlt={item.title}
+                />
+              </div>
+            ))}
+          </div>
+        ) : null}
+      </section>
+    </article>
+  </main>
+  <WorkLightbox client:load />
+</Base>

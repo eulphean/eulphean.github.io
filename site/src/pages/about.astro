@@ -1,0 +1,10 @@
+---
+import { AboutView } from "../components/AboutView";
+import Base from "../layouts/Base.astro";
+---
+
+<Base title="About · Amay Kataria" current="about">
+  <main class="page">
+    <AboutView client:load />
+  </main>
+</Base>

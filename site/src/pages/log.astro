@@ -1,0 +1,10 @@
+---
+import { LogView } from "../components/LogView";
+import Base from "../layouts/Base.astro";
+---
+
+<Base title="Log · Amay Kataria" current="log">
+  <main class="page">
+    <LogView client:load />
+  </main>
+</Base>

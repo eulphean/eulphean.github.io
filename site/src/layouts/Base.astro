@@ -1,0 +1,74 @@
+---
+import { Footer } from "@amay/design-system";
+import { PageBar } from "../components/PageBar";
+import "../styles/site.css";
+import "@amay/design-system/tokens.css";
+import "@amay/design-system/fonts.css";
+
+type Props = {
+  title: string;
+  current?: string;
+  cover?: boolean;
+  footer?: boolean;
+};
+
+const { title, current, cover = false, footer = true } = Astro.props;
+const footerLinks = [
+  { label: "Cover", href: "/" },
+  { label: "Works", href: "/works" },
+  { label: "Shop", href: "/shop" },
+  { label: "About", href: "/about" },
+  { label: "Contact", href: "/contact" },
+];
+---
+
+<html lang="en" class:list={["theme-art", "mode-light", cover ? "is-cover" : "is-page"]}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>{title}</title>
+    <script is:inline>
+      try {
+        if (localStorage.getItem("amay-theme") === "dark") {
+          document.documentElement.classList.replace("mode-light", "mode-dark");
+        }
+      } catch (error) {}
+      try {
+        if (sessionStorage.getItem("amay-tx")) document.documentElement.classList.add("is-tx-out");
+      } catch (error) {}
+    </script>
+    <style is:inline>
+      html.is-tx-out .page-tx { display: block; position: fixed; inset: 0; z-index: 80; background: transparent; }
+      html.is-tx-out .page-tx .tx-h { position: absolute; inset: 0; background: #fafaf7; }
+      html.is-tx-out .page-tx .tx-h.t { clip-path: inset(0 0 50% 0); }
+      html.is-tx-out .page-tx .tx-h.b { clip-path: inset(50% 0 0 0); }
+      html.mode-dark.is-tx-out .page-tx .tx-h { background: #232b3b; }
+      .cover-video { visibility: hidden; }
+      html.is-video-on .cover-video { visibility: visible; }
+      .intro-hold { position: fixed; inset: 0; z-index: 19; background: #fafaf7; }
+      html.mode-dark .intro-hold { background: #232b3b; }
+    </style>
+    {cover && (
+      <script is:inline>
+        document.documentElement.classList.add("is-intro");
+      </script>
+    )}
+  </head>
+  <body>
+    <div class="page-tx" aria-hidden="true">
+      <div class="tx-h t"></div>
+      <div class="tx-h b"></div>
+      <div class="tx-line"></div>
+      <i class="tx-c l"></i>
+      <i class="tx-c r"></i>
+    </div>
+    <script>
+      import { boot } from "../lib/navigate";
+      boot();
+    </script>
+    {cover ? null : <PageBar client:load current={current} />}
+    <slot />
+    {cover || !footer ? null : <Footer client:visible homeHref="/" links={footerLinks} />}
+  </body>
+</html>

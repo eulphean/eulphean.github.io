@@ -1,0 +1,233 @@
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.intro__top,
+.intro__bottom {
+  position: absolute;
+  inset: 0;
+  background: var(--color-surface);
+  color: var(--color-fg);
+}
+
+.intro__top { clip-path: inset(0 0 50% 0); }
+.intro__bottom { clip-path: inset(50% 0 0 0); }
+
+.intro.is-split .intro__top { animation: intro-up 1.3s var(--ease-cut) both; }
+.intro.is-split .intro__bottom { animation: intro-down 1.3s var(--ease-cut) both; }
+.intro.is-split .intro__top::after,
+.intro.is-split .intro__bottom::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(50% - 0.5px);
+  height: 1px;
+  background: var(--gold);
+  pointer-events: none;
+}
+
+.intro canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.intro.is-go canvas { animation: intro-atmo 0.65s ease forwards; }
+
+.intro blockquote {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(50% + 10px);
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.intro blockquote p {
+  margin: 0;
+  max-width: 900px;
+  padding: 0 48px 0 calc(48px + 0.25em);
+  box-sizing: border-box;
+  text-align: center;
+  text-wrap: balance;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(26px, 2.5vw, 38px);
+  line-height: 1.18;
+  letter-spacing: -0.005em;
+}
+
+.intro__word {
+  display: inline-block;
+  margin-right: 0.25em;
+  animation: intro-word 1.4s cubic-bezier(0.22, 0.9, 0.3, 1) both;
+}
+
+.intro__mark { color: var(--color-accent); }
+.intro__mark.is-open { display: inline-block; width: 0.42em; margin-left: -0.42em; }
+
+.intro__name {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(50% - 31px);
+}
+
+.intro__seal {
+  position: absolute;
+  left: 32px;
+  top: 16px;
+  width: 60px;
+  height: 60px;
+  color: var(--color-accent);
+  z-index: 2;
+  animation: intro-stamp 0.55s cubic-bezier(0.25, 0.8, 0.35, 1) 0.2s both;
+  transition: left 1.6s cubic-bezier(0.55, 0, 0.25, 1), top 1.6s cubic-bezier(0.55, 0, 0.25, 1), width 1.6s cubic-bezier(0.55, 0, 0.25, 1), height 1.6s cubic-bezier(0.55, 0, 0.25, 1);
+}
+
+/* Drop the stamp-in keyframes once finished so opacity/transform fill-mode
+   cannot flash when the later top/size transition and roll begin. */
+.intro__seal.is-planted {
+  animation: none;
+  opacity: 1;
+  transform: none;
+}
+
+.intro__seal .stamp { width: 100%; height: 100%; }
+.intro__seal.is-home { left: 32px; top: calc(50% - 20px); width: 40px; height: 40px; }
+.intro__seal.is-home .stamp { animation: intro-roll 1.6s cubic-bezier(0.55, 0, 0.25, 1) both; }
+
+.intro__plumb {
+  position: absolute;
+  left: 50%;
+  top: calc(50% + 170px);
+  width: 1px;
+  height: 56px;
+  margin-left: -0.5px;
+  background: linear-gradient(to bottom, rgba(242, 181, 68, 0), rgba(242, 181, 68, 0.95));
+  animation: intro-plumb 1.6s cubic-bezier(0.45, 0, 0.2, 1) 0.3s both;
+}
+
+.intro__plumb i {
+  position: absolute;
+  left: 50%;
+  bottom: -4px;
+  width: 8px;
+  height: 8px;
+  margin-left: -4px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 40%, #ffe6a8 0%, #f2b544 50%, #d98a2b 100%);
+  box-shadow: 0 0 6px 1px rgba(242, 181, 68, 0.45);
+}
+
+.intro__plumb.is-hot i { box-shadow: 0 0 12px 4px rgba(242, 181, 68, 0.75); }
+
+.intro__enter {
+  pointer-events: auto;
+  position: absolute;
+  left: 50%;
+  top: calc(50% + 236px);
+  transform: translateX(-50%);
+  padding: 14px 22px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  color: var(--color-fg);
+}
+
+.intro__enter .label--flap.is-skip { color: var(--color-fg-muted); font-size: 12px; }
+.intro__enter:hover { color: var(--color-accent); }
+.intro__enter:focus-visible { outline: var(--focus-ring); outline-offset: 4px; }
+
+.intro__hair,
+.intro__bead {
+  position: absolute;
+  top: 50%;
+  z-index: 4;
+}
+
+.intro__hair {
+  left: 0;
+  right: 0;
+  height: 1px;
+  margin-top: -0.5px;
+  background: var(--color-accent-fill);
+  transform: scaleX(0);
+  transform-origin: 50% 50%;
+}
+
+.intro.is-go .intro__hair { animation: intro-draw 0.85s var(--ease-line) 0.45s both; }
+.intro.is-split .intro__hair {
+  transform: scaleX(1);
+  animation: intro-line-out 0.45s ease both;
+}
+
+.intro__bead {
+  left: 50%;
+  width: 9px;
+  height: 18px;
+  margin-top: -9px;
+  background: radial-gradient(circle at 50% 40%, var(--gold-hi) 0%, var(--gold) 50%, var(--gold-deep) 100%);
+  box-shadow: 0 0 6px 1px color-mix(in srgb, var(--gold) 45%, transparent);
+  animation: intro-bead 0.85s var(--ease-line) 0.45s both;
+}
+
+.intro__bead.is-l { margin-left: -9px; border-radius: 99px 0 0 99px; }
+.intro__bead.is-r { border-radius: 0 99px 99px 0; }
+.intro.is-go .intro__bead.is-r { animation: intro-bead-r 0.85s var(--ease-line) 0.45s both; }
+.intro.is-split .intro__bead.is-l,
+.intro.is-split .intro__bead.is-r { animation: intro-line-out 0.45s ease both; }
+.intro.is-split .intro__bead.is-l { left: 9px; }
+.intro.is-split .intro__bead.is-r { left: calc(100% - 9px); }
+
+.cover-video {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: #111;
+  visibility: hidden;
+}
+
+html.is-video-on .cover-video { visibility: visible; }
+
+.intro-hold {
+  position: fixed;
+  inset: 0;
+  z-index: 19;
+  background: var(--color-surface);
+}
+
+@keyframes intro-word { from { opacity: 0; filter: blur(10px); transform: translateY(6px); } to { opacity: 1; filter: none; transform: none; } }
+@keyframes intro-atmo { to { opacity: 0; } }
+@keyframes intro-up { from { transform: none; } to { transform: translateY(-51%); } }
+@keyframes intro-down { from { transform: none; } to { transform: translateY(51%); } }
+@keyframes intro-draw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes intro-line-out { from { opacity: 1; } to { opacity: 0; } }
+@keyframes intro-bead { from { left: 50%; } to { left: 9px; } }
+@keyframes intro-bead-r { from { left: 50%; } to { left: calc(100% - 9px); } }
+@keyframes intro-plumb { from { height: 0; } to { height: 56px; } }
+@keyframes intro-stamp { 0% { opacity: 0; transform: scale(1.7); } 55% { opacity: 1; transform: scale(0.95); } 100% { opacity: 1; transform: none; } }
+@keyframes intro-roll { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .intro__word,
+  .intro__seal,
+  .intro__plumb { animation: none; }
+  .intro__hair,
+  .intro__bead { display: none; }
+  .intro.is-go canvas { animation-duration: 0.2s; }
+  .intro.is-split .intro__top,
+  .intro.is-split .intro__bottom { animation: intro-fade 0.3s ease both; }
+}
+
+@keyframes intro-fade { to { opacity: 0; } }
