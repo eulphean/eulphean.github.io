@@ -26,6 +26,7 @@ type NavProps = {
   items?: NavItem[];
   onOpenChange?: (open: boolean) => void;
   onNavigate?: (id: string) => void;
+  homeHref?: string;
 };
 
 export function Nav({
@@ -36,6 +37,7 @@ export function Nav({
   items = navItems,
   onOpenChange,
   onNavigate,
+  homeHref = "/",
 }: NavProps) {
   const [internalOpen, setInternalOpen] = useState(defaultOpen);
   const isOpen = open ?? internalOpen;
@@ -48,18 +50,25 @@ export function Nav({
     onOpenChange?.(bar ? false : next);
   }
 
-  const stampLabel = bar ? "Back to the cover" : isOpen ? "Fold the index" : "Open the index";
-  const stampTip = bar ? "Cover" : isOpen ? "Fold" : "Open";
+  const stampLabel = bar ? "Home" : isOpen ? "Fold the index" : "Open the index";
+  const stampTip = bar ? "Home" : isOpen ? "Fold" : "Open";
 
   return (
     <nav
       className={`nav glass${bar ? " is-bar" : ""}${collapsed ? " is-closed" : ""}`}
       aria-label="Site index"
     >
-      <button type="button" className="nav__stamp" onClick={toggle} aria-label={stampLabel}>
-        <Stamp pressed={isOpen && !bar} />
-        <span className="nav__tip">{stampTip}</span>
-      </button>
+      {bar ? (
+        <a className="nav__stamp" href={homeHref} aria-label={stampLabel}>
+          <Stamp />
+          <span className="nav__tip">{stampTip}</span>
+        </a>
+      ) : (
+        <button type="button" className="nav__stamp" onClick={toggle} aria-label={stampLabel}>
+          <Stamp pressed={isOpen} />
+          <span className="nav__tip">{stampTip}</span>
+        </button>
+      )}
       {items.map((item) =>
         bar ? (
           <Link

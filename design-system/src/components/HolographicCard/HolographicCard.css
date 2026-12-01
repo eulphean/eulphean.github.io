@@ -25,7 +25,7 @@
   cursor: pointer;
 }
 
-.card.pt { height: 572px; cursor: default; }
+.card.pt { --z: 1; height: 572px; cursor: default; }
 
 .card .pane {
   position: relative;
@@ -36,7 +36,8 @@
 }
 
 .card.holo .pane { transition: none; will-change: transform; }
-.card.still { cursor: default; }
+.card.still,
+.card[role="img"] { cursor: default; }
 .card.still .pane { transform: none !important; }
 .card.still .edge,
 .card.still .holo-glow,
@@ -154,8 +155,14 @@
   font-family: var(--font-display);
   font-size: 34px;
   font-weight: 500;
-  line-height: 1;
+  /* Display face glyphs overhang a tight em box; 1.0 + overflow:hidden clips letters like G. */
+  line-height: 1.22;
+  padding-block: 0.06em;
   color: var(--ink);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 .card .m {
   font-family: var(--font-label);

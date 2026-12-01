@@ -25,3 +25,9 @@
 .seg__btn.is-selected {
   color: var(--color-accent);
 }
+
+.seg__count {
+  font-size: 9px;
+  margin-left: 4px;
+  opacity: 0.7;
+}

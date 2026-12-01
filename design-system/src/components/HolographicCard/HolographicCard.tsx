@@ -14,6 +14,7 @@ type HolographicCardProps = {
   status?: "available" | "sold";
   interactive?: boolean;
   size?: number;
+  placeholder?: string;
   onOpen?: () => void;
 };
 
@@ -26,11 +27,13 @@ export function HolographicCard({
   shape = "work",
   status = "available",
   interactive = true,
-  size = 1,
+  size,
+  placeholder = "[Image]",
   onOpen,
 }: HolographicCardProps) {
   const ref = useRef<HTMLDivElement>(null);
   const still = !interactive || shape === "portrait";
+  const linked = !still && Boolean(onOpen);
 
   useEffect(() => {
     const el = ref.current;
@@ -56,15 +59,19 @@ export function HolographicCard({
     <div
       ref={ref}
       className={classes}
-      style={{ ["--z" as string]: String(size) }}
-      tabIndex={interactive ? 0 : undefined}
-      role={interactive ? "link" : "img"}
-      aria-label={price ? `${title}, ${price}` : `${title}, ${lines.join(", ")}`}
+      style={size === undefined ? undefined : { ["--z" as string]: String(size) }}
+      tabIndex={linked ? 0 : undefined}
+      role={linked ? "link" : "img"}
+      aria-label={
+        price
+          ? [title, lines[0], status === "sold" ? "sold out" : price].filter(Boolean).join(", ")
+          : [title, ...lines].join(", ")
+      }
       onMouseMove={still ? undefined : (event) => ref.current && pointCard(ref.current, event.clientX, event.clientY)}
       onMouseLeave={still ? undefined : () => ref.current && releaseCard(ref.current)}
-      onClick={interactive ? onOpen : undefined}
+      onClick={linked ? onOpen : undefined}
       onKeyDown={
-        interactive
+        linked
           ? (event) => {
               if (event.key === "Enter" || event.key === " ") {
                 event.preventDefault();
@@ -81,7 +88,7 @@ export function HolographicCard({
         <div className="face" aria-hidden="true" />
         <div className="art">
           {status === "sold" ? <span className="sold">Sold out</span> : null}
-          {image ? <img src={image} alt={imageAlt} /> : <span className="ph">[Image]</span>}
+          {image ? <img src={image} alt={imageAlt} loading="lazy" /> : <span className="ph">{placeholder}</span>}
         </div>
         <div className="txt">
           {price ? (

@@ -9,6 +9,7 @@ export type { SwitchOption } from "./components/Switch/Switch";
 export { Button } from "./components/Button/Button";
 export { Field } from "./components/Field/Field";
 export { Tag } from "./components/Tag/Tag";
+export { Label } from "./components/Label/Label";
 export { ListRow } from "./components/ListRow/ListRow";
 export { HolographicCard } from "./components/HolographicCard/HolographicCard";
 export type { CardShape } from "./components/HolographicCard/HolographicCard";

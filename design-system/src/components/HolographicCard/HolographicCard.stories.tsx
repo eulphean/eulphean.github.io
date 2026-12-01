@@ -4,6 +4,7 @@ import { HolographicCard } from "./HolographicCard";
 const meta = {
   title: "Components/Holographic card",
   component: HolographicCard,
+  args: { title: "[Work]", onOpen: () => {} },
 } satisfies Meta<typeof HolographicCard>;
 
 export default meta;

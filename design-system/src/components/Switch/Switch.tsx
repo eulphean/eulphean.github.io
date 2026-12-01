@@ -7,6 +7,7 @@ import "./Switch.css";
 export type SwitchOption = {
   value: string;
   label: string;
+  count?: string;
 };
 
 type SwitchProps = {
@@ -60,7 +61,10 @@ export function Switch({ options, label, value, defaultValue, onChange }: Switch
             data-value={option.value}
             onClick={() => select(option.value)}
           >
-            <GoldLine>{option.label}</GoldLine>
+            <GoldLine>
+              {option.label}
+              {option.count ? <sup className="seg__count">{option.count}</sup> : null}
+            </GoldLine>
           </button>
         );
       })}

@@ -20,6 +20,18 @@
 .tx.in .tx-h { animation: tx-fade 0.65s ease both; }
 .tx.out .tx-h.t { animation: tx-up 1.3s var(--ease-cut) both; }
 .tx.out .tx-h.b { animation: tx-down 1.3s var(--ease-cut) both; }
+/* Gold edge rides the cut so the parting halves stay readable. */
+.tx.out .tx-h.t::after,
+.tx.out .tx-h.b::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(50% - 0.5px);
+  height: 1px;
+  background: var(--gold);
+  pointer-events: none;
+}
 .tx-line {
   position: absolute;
   left: 0;

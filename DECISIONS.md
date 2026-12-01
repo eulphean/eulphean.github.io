@@ -10,3 +10,19 @@
 - 2026-11-22 — The stamp takes the accent colour: burnt saffron in light mode, gold in dark mode.
 - 2026-11-22 — The holographic card ships as the prototype’s `b c f l3 holo` work card. Portrait cards add `still pt`. Prototype `.theme-dark` maps to `.mode-dark`.
 - 2026-11-22 — Page controls (Cover, theme, CHI log) and the log peek are their own patterns. Subscribe is the primary button, so its hover stays with Buy and Join: accent fill, surface text.
+- 2026-11-22 — Art-site pages take their works, exhibitions, and images from `Website/`. The images a page uses are copied into `site/src/assets`.
+- 2026-11-23 — The cover is the showreel `3.0/public/videos/teaser.mp4`. The first visit plays the handoff intro: the sculpture maps and texture, the quote, then the split into that video. About and the statement use the text from `3.0`.
+- 2026-11-23 — The cover is a full-screen stage with no footer. The seal presses in at the top left and rolls to the centre of the left edge. The signature is the vertical name pill, and it appears with the controls only when the rail is open.
+- 2026-11-23 — `/` is the works landing. The showreel lives at `/cover`. The index stamp returns to the landing. About actions are the capsule pills from the reference.
+- 2026-11-23 — Pages follow the reference layout: the nav bar at the top left, labelled controls (Cover, theme, CHI clock and log) at the top right, the log peek under them. The theme choice is saved in the browser.
+- 2026-11-23 — Works shows every work except the entries that are only an exhibition. Metapets and Are Shadow Bodies Electric? appear under Exhibitions with the solo and curatorial shows from `Website/`, using the matching work image. Saṃsāra stays a work, titled and described as in the reference.
+- 2026-11-23 — The CV keeps only real entries. The prototype’s mock filler rows are left out.
+- 2026-11-23 — Log entries and shop editions open in the page, as in the reference, instead of a modal. Their content is the reference’s, placeholders included.
+- 2026-11-23 — Work pages follow Work-10a. Saṃsāra, Shadows of Time, Timegrapher and The Tug use the reference’s facts. Other works use their `Website/` text and images with placeholders for the rest. Links without a known address (ArtStation, GitHub) are left out. The Watch button appears only when a video is known.
+- 2026-11-23 — Card titles stay on one line and end with an ellipsis, so long real titles do not run past the card.
+- 2026-11-23 — Contact is the reference placeholder and has no footer.
+- 2026-11-23 — The site opens at the intro: `/` plays the intro, then splits into the showreel cover. It plays on every visit to `/`, and Cover replays it. Works lives at `/works`, and `/cover` redirects to `/`. This replaces the earlier works landing at `/`.
+- 2026-12-01 — Saṃsāra’s about text is the full statement from the original site, set entirely in the large display face. The two panel images sit side by side at their real proportions, so the crop no longer hides a panel.
+- 2026-12-01 — Every internal navigation uses the same split: the surface covers the page, the gold line draws, the next page loads underneath, then the halves part. The cover video stays hidden until that cover is up and the intro itself splits.
+- 2026-12-01 — Page changes and the intro enter use the Storybook split clock. The white screen fades in, the gold line draws, and the halves part only after that line has opened.
+- 2026-11-23 — The name under the quote is plain text. It arrives after the quote and leaves with the lower half; the quote leaves with the upper half. The nav signature chip stays off the intro and appears with the rail. Enter and Skip flap their characters on hover, the way the reference does.

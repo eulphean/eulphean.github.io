@@ -35,7 +35,7 @@
   transition: height 0.5s var(--ease-cut), opacity 0.3s ease, background var(--dur-fast) ease;
 }
 
-.nav__stamp { border-radius: 50%; color: var(--color-accent); }
+.nav__stamp { border-radius: 50%; color: var(--color-accent); text-decoration: none; }
 .nav__stamp:hover,
 .nav:not(.is-bar) .nav__link:hover { background: var(--nav-hover); }
 .nav__stamp:focus-visible,

@@ -80,26 +80,30 @@
 
 .lk:hover .gold-line__bead,
 .lk:focus-visible .gold-line__bead,
-.is-selected .gold-line__bead {
+.is-selected .gold-line__bead,
+.lk.is-current .gold-line__bead {
   opacity: 1;
   transition: opacity var(--dur-fast) ease, left var(--dur-slow) var(--ease-line);
 }
 
 .lk:hover .gold-line__bead--l,
 .lk:focus-visible .gold-line__bead--l,
-.is-selected .gold-line__bead--l {
+.is-selected .gold-line__bead--l,
+.lk.is-current .gold-line__bead--l {
   left: 0;
 }
 
 .lk:hover .gold-line__bead--r,
 .lk:focus-visible .gold-line__bead--r,
-.is-selected .gold-line__bead--r {
+.is-selected .gold-line__bead--r,
+.lk.is-current .gold-line__bead--r {
   left: 100%;
 }
 
 .lk:hover .gold-line__line,
 .lk:focus-visible .gold-line__line,
-.is-selected .gold-line__line {
+.is-selected .gold-line__line,
+.lk.is-current .gold-line__line {
   transform: scaleX(1);
 }
 
