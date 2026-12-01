@@ -1,7 +1,7 @@
 # Decisions
 
 - 2026-11-22 — The art site is Astro (static) and the shared components are React in `@amay/design-system`. The site is mostly static, and Storybook and the site need one implementation of each component.
-- 2026-11-22 — `design-system/` and `site/` are npm workspaces in this repo. `Website/` and `3.0/` stay as the content sources. Industry content moves to its own repo later and will depend on this design system.
+- 2026-11-22 — `design-system/` and `art-website/` are npm workspaces in this repo. `Website/` and `3.0/` stay as the content sources. Industry content moves to its own repo later and will depend on this design system.
 - 2026-11-22 — Nothing is published to GitHub Pages during development. `works.amaykataria.com` stays the built site on `master`. The art site and the industry site publish when both are ready.
 - 2026-11-22 — Storybook’s Industry and Studio switches use the Art theme until those themes exist.
 - 2026-11-22 — The gold bead uses core tokens `--gold`, `--gold-hi`, and `--gold-deep`, taken from the prototype, so components do not hardcode those colours.
@@ -10,7 +10,7 @@
 - 2026-11-22 — The stamp takes the accent colour: burnt saffron in light mode, gold in dark mode.
 - 2026-11-22 — The holographic card ships as the prototype’s `b c f l3 holo` work card. Portrait cards add `still pt`. Prototype `.theme-dark` maps to `.mode-dark`.
 - 2026-11-22 — Page controls (Cover, theme, CHI log) and the log peek are their own patterns. Subscribe is the primary button, so its hover stays with Buy and Join: accent fill, surface text.
-- 2026-11-22 — Art-site pages take their works, exhibitions, and images from `Website/`. The images a page uses are copied into `site/src/assets`.
+- 2026-11-22 — Art-site pages take their works, exhibitions, and images from `Website/`. The images a page uses are copied into `art-website/src/assets`.
 - 2026-11-23 — The cover is the showreel `3.0/public/videos/teaser.mp4`. The first visit plays the handoff intro: the sculpture maps and texture, the quote, then the split into that video. About and the statement use the text from `3.0`.
 - 2026-11-23 — The cover is a full-screen stage with no footer. The seal presses in at the top left and rolls to the centre of the left edge. The signature is the vertical name pill, and it appears with the controls only when the rail is open.
 - 2026-11-23 — `/` is the works landing. The showreel lives at `/cover`. The index stamp returns to the landing. About actions are the capsule pills from the reference.
