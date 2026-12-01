@@ -1,0 +1,99 @@
+---
+title: "Sculptural Foundation"
+subtitle: "3D Modelling & Procedural Materials"
+order: 1
+objective: "Model and paint five core architectural assets for the installation's environment"
+technicalDecisions: "Blender for 3D modeling; Unreal Engine 5.5 for procedural materials using custom shaders; single mesh with face-painted materials for efficient instantiation."
+keyInnovation: "Aesthetic fusion of Rococo architecture with industrial computer hardware"
+outcome: "Reusable asset library ready to import into Unreal Engine"
+technologies: ["Blender", "Unreal Engine 5.5"]
+---
+
+
+<ImageCard 
+    src="/projects/samsara/build/sculpture/allassets.jpg"
+    aspect="auto"
+    fit="contain"
+    title="Top Block, Bottom Block, Side Block, Video Frame, and Column." 
+    subtitle="FIVE CORE 3D MODELS (BLENDER)"
+    centered
+/>
+
+<ImageGrid columns={2}>
+    <VimeoPlayer 
+    autoplay={true}
+    loop={true}
+    controls={false}
+    src="https://player.vimeo.com/video/1166122293?h=ac93b78473" 
+    title="Left (Blender), Center (Unreal), Right (Unreal)"
+    subtitle="COLUMN WITH PROCEDURAL MATERIALS"
+    centered
+    />
+    
+    <VimeoPlayer 
+    autoplay={true}
+    loop={true}
+    controls={false}
+    src="https://player.vimeo.com/video/1166122146?h=cf53d3b341" 
+    title="Left (Blender), Right (Unreal)"
+    subtitle="VIDEO FRAME WITH PROCEDURAL MATERIALS"
+    centered
+    />
+</ImageGrid>  
+
+<ImageCarousel
+  title="Procedural Materials" 
+  subtitle="COLUMN MATERIALS (UNREAL)"
+  captions={["Column Preview", "LED Rotate Material: Shader to control the LED movements on the column", "Fresnel Body Material: Custom fresnel material using vector dot products to control fresnel on column objects", "Fan Material: Vertex shader to rotate fan vertices using world position offset", "Flicker Grid Material: Fragment shader to uniquely animate a visual grid for each column instance"]}
+>
+
+  <VimeoPlayer 
+    autoplay={true}
+    loop={true}
+    controls={false}
+    src="https://player.vimeo.com/video/1166108354?h=6c351b08d2" 
+    inline
+    aspect="manual"
+    width={1200}
+    height={2400}
+  />
+  
+  <VimeoPlayer 
+    autoplay={true}
+    loop={true}
+    controls={false}
+    src="https://player.vimeo.com/video/1166069117" 
+    inline
+    aspect="manual"
+    width={1920}
+    height={700}
+  />
+  
+  <ImageCard 
+    src="/projects/samsara/build/sculpture/m_fresnel_body.png"
+    aspect="auto"
+    fit="contain"
+  />
+  
+   <VimeoPlayer 
+    autoplay={true}
+    loop={true}
+    controls={false}
+    src="https://player.vimeo.com/video/1166068622" 
+    inline
+    aspect="manual"
+    width={1920}
+    height={700}
+  />
+  
+  <VimeoPlayer 
+    autoplay={true}
+    loop={true}
+    controls={false}
+    src="https://player.vimeo.com/video/1166068733" 
+    inline
+    aspect="manual"
+    width={1920}
+    height={700}
+  />
+</ImageCarousel>

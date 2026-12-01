@@ -1,0 +1,147 @@
+---
+title: "Production Development"
+subtitle: "Scaling from prototype to production application"
+order: 3
+objective: "Scale from prototype to robust application"
+technicalDecisions: "Vite → Next.js with integrated API routes. Claude Code for iterative screen-by-screen development"
+keyInnovation: "Intelligent caching, limited rerolls, preference constraints to prevent result staleness"
+outcome: "Production-ready application with optimized performance and user experience"
+technologies: ["Claude Code", "Next.js", "Vercel"]
+---
+
+<ImageGrid columns={1}>
+  <ImageCard 
+    src="/projects/cinefives/build/production/overview.jpg" 
+    title="Next.js Web App" 
+    subtitle="DETAILED ARCHITECTURE"
+    aspect="auto"
+    fit="contain"
+    centered
+  />
+</ImageGrid>
+
+<ImageCarousel
+  title="Pick your Vibe (moodConstants.ts)" 
+  subtitle="MOOD CONFIGURATION"
+>
+  <ImageCard 
+    src="/projects/cinefives/build/production/mood/0.jpg" 
+    aspect="auto"
+    fit="contain"
+    centered
+  />
+
+  <ImageCard 
+    src="/projects/cinefives/build/production/mood/1.jpg"
+    aspect="auto"
+    fit="contain"
+    centered
+  />
+  
+  <ImageCard 
+    src="/projects/cinefives/build/production/mood/2.jpg" 
+    aspect="auto"
+    fit="contain"
+    centered
+  />
+  
+  <ImageCard 
+    src="/projects/cinefives/build/production/mood/3.jpg" 
+    aspect="auto"
+    fit="contain"
+    centered
+  />
+</ImageCarousel>
+
+<ImageCarousel
+  title="Ranking API Setup (groq.ts)" 
+  subtitle="LLM PROMPTS"
+>
+  
+  <ImageCard 
+    src="/projects/cinefives/build/production/ai/0.jpg" 
+    aspect="auto"
+    fit="contain"
+    centered
+  />
+  
+  <ImageCard 
+    src="/projects/cinefives/build/production/ai/3.jpg" 
+    aspect="auto"
+    fit="contain"
+    centered
+  />
+  
+  <ImageCard 
+    src="/projects/cinefives/build/production/ai/1.jpg"
+    aspect="auto"
+    fit="contain"
+    centered
+  />
+  
+  <ImageCard 
+    src="/projects/cinefives/build/production/ai/2.jpg" 
+    aspect="auto"
+    fit="contain"
+    centered
+  />
+  
+  <ImageCard 
+    src="/projects/cinefives/build/production/ai/4.jpg" 
+    aspect="auto"
+    fit="contain"
+    centered
+  />
+</ImageCarousel>
+
+<ImageCarousel
+  title="Results.tsx / useTMDBCacheStore.ts" 
+  subtitle="CACHE & REROLL MANAGEMENT"
+>
+
+  <VimeoPlayer 
+    autoplay={true}
+    loop={true}
+    controls={false}
+    src="https://player.vimeo.com/video/1165545439" 
+    inline
+    aspect="manual"
+    width={550}
+    height={1036}
+  />
+  
+  <ImageCard 
+    src="/projects/cinefives/build/production/reroll/1.jpg"
+    aspect="auto"
+    fit="contain"
+    centered
+  />
+  
+  <ImageCard 
+    src="/projects/cinefives/build/production/reroll/2.jpg" 
+    aspect="auto"
+    fit="contain"
+    centered
+  />
+  
+  <ImageCard 
+    src="/projects/cinefives/build/production/reroll/3.jpg" 
+    aspect="auto"
+    fit="contain"
+    centered
+  />
+  
+    <ImageCard 
+    src="/projects/cinefives/build/production/reroll/4.jpg" 
+    aspect="auto"
+    fit="contain"
+    centered
+  />
+  
+  <ImageCard 
+    src="/projects/cinefives/build/production/reroll/5.jpg" 
+    aspect="auto"
+    fit="contain"
+    centered
+  />
+</ImageCarousel>

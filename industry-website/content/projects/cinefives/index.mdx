@@ -1,0 +1,97 @@
+---
+title: "Cine Fives"
+subtitle: "An AI-powered movie recommendation engine that curates personalized top-five lists through conversational interaction."
+heroImage: "/projects/cinefives/project/overview.png"
+client: "Personal Project"
+role: "Full-Stack AI Engineer"
+location: "Chicago"
+date: "2026"
+tags: ["AI", "Recommendation Engine", "Web App", "LLM"]
+nextProject:
+  slug: "samsara"
+  title: "Samsara"
+---
+
+<Overview>
+
+<VimeoPlayer 
+  autoplay={true}
+  loop={true}
+  controls={false}
+  src="https://player.vimeo.com/video/1165415767" 
+/>
+
+The system was architected around a conversational AI pipeline that combines LLM reasoning with structured film metadata. The backend processes user prompts through a multi-stage pipeline: intent classification, preference extraction, candidate retrieval from the film database, and final ranking with explanation generation.
+
+<ButtonGroup>
+  <Button href="https://cinefives.com" icon="external">View Live App</Button>
+</ButtonGroup>
+
+</Overview>
+
+<Challenge>
+
+<ImageCard 
+  src="/projects/cinefives/project/challenge.jpg" 
+  title="Cine Fives Pipeline" 
+  subtitle="FROM PREFERENCES TO CURATED TOP-5"
+  aspect="auto"
+  fit="contain"
+  centered
+/>
+
+</Challenge>
+
+<Build>
+
+<TechStack items={[
+  { name: "Claude Code", icon: "claudecode" },
+  { name: "Gemini", icon: "gemini" },
+  { name: "Next.js", icon: "nextjs" },
+  { name: "OpenAI", icon: "openai" },
+  { name: "Vercel", icon: "vercel" },
+  { name: "Tailwind", icon: "tailwindcss" },
+  { name: "Figma", icon: "figma" }
+]} />
+
+<ImageGrid columns={3}>
+  <ImageCard 
+    src="/projects/cinefives/build/playground/ptile.jpg" 
+    aspect="square"
+    title="Playground" 
+    subtitle="PROOF OF CONCEPT"
+    href="/projects/cinefives/build/playground"
+  />
+  <ImageCard 
+    src="/projects/cinefives/build/ux/utile.jpg" 
+    aspect="square"
+    title="User Experience" 
+    subtitle="INTERFACE DESIGN"
+    href="/projects/cinefives/build/user-experience"
+  />
+  <ImageCard 
+    src="/projects/cinefives/build/production/ptile.jpg" 
+    title="Production Development" 
+    subtitle="WEB APP"
+    aspect="square"
+    href="/projects/cinefives/build/production-development"
+  />
+</ImageGrid>
+
+</Build>
+
+
+<Result>
+
+<VimeoPlayer 
+  autoplay={true}
+  loop={true}
+  controls={true}
+  src="https://player.vimeo.com/video/1165507181" 
+  title="Experience (Desktop vs Mobile)"
+  subtitle="INTERACTIVE ONBOARDING"
+  centered
+/>
+
+
+</Result>
