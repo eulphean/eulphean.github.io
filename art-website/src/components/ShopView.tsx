@@ -20,7 +20,7 @@ type Product = {
   spec: [string, string][];
 };
 
-// Editions from reference/Site-10-Handoff.dc.html. Work titles are real; prices, editions and specs are placeholders.
+// Work titles are real; prices, editions and specs are placeholders.
 const products: Product[] = [
   { id: "s1", cat: "print", work: { title: "Saṃsāra", href: "/works/samsara" }, title: "Saṃsāra", kind: "Archival print", price: "$[Price]", edition: "Edition of [N] · [n] left", image: samsara.src, description: "[One or two lines on the image: which moment of the work it comes from.]", spec: [["Size", "[W × H in]"], ["Paper", "[Paper, weight]"], ["Signed", "[Signed and numbered, front or back]"], ["Ships", "[Ships from, time to ship]"]] },
   { id: "s2", cat: "print", work: { title: "Shadows of Time", href: "/works/shadowsoftime" }, title: "Shadows of Time", kind: "Archival print", price: "$[Price]", edition: "Edition of [N] · [n] left", image: shadows.src, description: "[One or two lines on the image.]", spec: [["Size", "[W × H in]"], ["Paper", "[Paper, weight]"], ["Signed", "[Signed and numbered]"], ["Ships", "[Ships from, time to ship]"]] },

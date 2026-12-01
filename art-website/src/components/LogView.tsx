@@ -20,7 +20,7 @@ type Entry = {
   image?: string;
 };
 
-// Entries from reference/Site-10-Handoff.dc.html. Bracketed values are placeholders.
+// Bracketed values are placeholders.
 const entries: Entry[] = [
   { id: "l1", type: "letter", date: "[Date]", title: "[Letter title]", excerpt: "[First line of the letter]", also: "Sent to subscribers", sent: "Sent to subscribers · [Date]", body: ["[The letter, copied over from Kit automatically: text and images.]", "[Second paragraph.]", "[Third paragraph.]"], acts: ["Also on Medium ↗"] },
   { id: "n1", type: "news", date: "2026 · [Date]", title: "Saṃsāra at Ignition Projects", excerpt: "Solo exhibition, Chicago. [Dates and opening details]", image: samsara.src, body: ["[Announcement: dates, venue address, opening night, hours.]", "[A few lines on the work.]"], acts: ["Plan a visit ↗", "See the work →"] },

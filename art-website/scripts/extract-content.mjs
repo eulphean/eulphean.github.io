@@ -4,8 +4,8 @@ import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "../..");
 const website = join(root, "Website/src");
-const assets = join(root, "site/src/assets/works");
-const dataDir = join(root, "site/src/data");
+const assets = join(root, "art-website/src/assets/works");
+const dataDir = join(root, "art-website/src/data");
 
 const grid = readFileSync(join(website, "components/Grid.js"), "utf8");
 const imports = new Map();

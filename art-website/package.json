@@ -1,5 +1,5 @@
 {
-  "name": "site",
+  "name": "art-website",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -9,7 +9,7 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@amay/design-system": "*",
+    "@amay/design-system": "file:../design-system",
     "@astrojs/react": "^4.3.0",
     "astro": "^5.13.2",
     "react": "^18.3.1",
