@@ -6,8 +6,8 @@
 /out-tsc
 /build
 storybook-static/
-site/dist/
-site/.astro/
+art-website/dist/
+art-website/.astro/
 
 # ignore newsletter folder completely
 /Newsletter

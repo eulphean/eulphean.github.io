@@ -1,5 +1,5 @@
 import { useEffect, useRef, type ReactNode } from "react";
-import figure from "../../../../assets/embedded/footer-gold-figure.webp";
+import figure from "../../../assets/embedded/footer-gold-figure.webp";
 import { Field } from "../Field/Field";
 import { Link } from "../Link/Link";
 import { Pill } from "../Pill/Pill";
