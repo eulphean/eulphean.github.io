@@ -1,0 +1,50 @@
+{
+  "slug": "groovebody",
+  "title": "Groove",
+  "year": "2018",
+  "medium": "Blockchain",
+  "cover": "cover.jpg",
+  "href": "/works/groovebody",
+  "group": "works",
+  "external": false,
+  "lead": "Groove Body is a virtual body that embodies all crypto-capitalists who have been hell-bent on tokenizing our society. Its made up of a unique cryptocurrency called Groove Coin, which is based on the Ethereum Blockchain. A limited set of 30 trillion Groove tokens exist on the blockchain, which identify the owners of this digital body. Groove Body is also ascribed several moves and forms to instill life into it. The work was developed during my residency at Art Center Nabi in Seoul, South Korea.",
+  "spec": [
+    [
+      "Year",
+      "2018"
+    ],
+    [
+      "Medium",
+      "Blockchain"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Groove"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "pair",
+      "files": [
+        "gallery-01.jpg",
+        "gallery-02.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "order": 23
+}

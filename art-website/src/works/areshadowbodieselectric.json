@@ -1,0 +1,92 @@
+{
+  "slug": "areshadowbodieselectric",
+  "title": "Are Shadow Bodies Electric?",
+  "year": "2024",
+  "medium": "Exhibition",
+  "cover": "cover.jpg",
+  "href": "/works/areshadowbodieselectric",
+  "group": "works",
+  "external": false,
+  "lead": "It comprises of two parallel exhibitions: Shadows Dance Within the Archive",
+  "spec": [
+    [
+      "Year",
+      "2024"
+    ],
+    [
+      "Medium",
+      "Exhibition"
+    ]
+  ],
+  "credits": "Curated by Shelly Bahl, this show is the contemporary counterpart of What Is Seen and Unseen - a groundbreaking exhibition that ambitiously attempts to present a comprehensive map of South Asian artists and their art production in Chicago's art history.\nPhotos: Jonathan Michael Castillo and Pratyush Swarup",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Are%20Shadow%20Bodies%20Electric%3F"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "img",
+      "file": "gallery-01.jpg",
+      "alt": "",
+      "cap": "[Caption]"
+    },
+    {
+      "type": "pair",
+      "files": [
+        "gallery-02.jpg",
+        "gallery-03.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "img",
+      "file": "gallery-04.jpg",
+      "alt": "",
+      "cap": "[Caption]"
+    },
+    {
+      "type": "img",
+      "file": "gallery-05.jpg",
+      "alt": "",
+      "cap": "[Caption]"
+    },
+    {
+      "type": "pair",
+      "files": [
+        "gallery-06.jpg",
+        "gallery-07.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "img",
+      "file": "gallery-08.jpg",
+      "alt": "",
+      "cap": "[Caption]"
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "about": {
+    "title": "About the work",
+    "paragraphs": [
+      "Some of my new and previous works like Momimsafe (2020), Tend Towards Infinity (2020), Shadows of Time (2024), and Timegrapher (2024) are presented as installations in this exhibition. What Is Seen and Unseen"
+    ]
+  },
+  "order": 2
+}

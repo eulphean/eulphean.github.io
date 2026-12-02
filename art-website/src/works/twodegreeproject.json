@@ -1,0 +1,42 @@
+{
+  "slug": "twodegreeproject",
+  "title": "Two Degree Project",
+  "year": "2020",
+  "medium": "Ecology, Interactive, Net Art",
+  "cover": "cover.jpg",
+  "href": "/works/twodegreeproject",
+  "group": "archive",
+  "external": false,
+  "lead": "[One-line description of the work.]",
+  "spec": [
+    [
+      "Year",
+      "2020"
+    ],
+    [
+      "Medium",
+      "Ecology, Interactive, Net Art"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Visit the project ↗",
+      "href": "https://amaykataria.com/Two-Degree-Window-Online/"
+    },
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Two%20Degree%20Project"
+    }
+  ],
+  "blocks": [],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "url": "https://amaykataria.com/Two-Degree-Window-Online/",
+  "order": 32
+}

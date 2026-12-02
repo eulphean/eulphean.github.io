@@ -1,0 +1,138 @@
+{
+  "slug": "andthehungrywerefed",
+  "title": "And The Hungry Were Fed",
+  "year": "2022",
+  "medium": "Interactive, Net Art, Sound, Exhibitions",
+  "cover": "cover.jpg",
+  "href": "/works/andthehungrywerefed",
+  "group": "works",
+  "external": false,
+  "lead": "Departing from folklore, mathematics, and art, And The Hungry Were Fed",
+  "spec": [
+    [
+      "Year",
+      "2022"
+    ],
+    [
+      "Medium",
+      "Interactive, Net Art, Sound, Exhibitions"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20And%20The%20Hungry%20Were%20Fed"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "pair",
+      "files": [
+        "gallery-01.jpg",
+        "gallery-02.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "pair",
+      "files": [
+        "gallery-03.jpg",
+        "gallery-04.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "pair",
+      "files": [
+        "gallery-05.jpg",
+        "gallery-06.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "pair",
+      "files": [
+        "gallery-07.jpg",
+        "gallery-08.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "pair",
+      "files": [
+        "gallery-09.jpg",
+        "gallery-10.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "pair",
+      "files": [
+        "gallery-11.jpg",
+        "gallery-12.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "pair",
+      "files": [
+        "gallery-13.jpg",
+        "gallery-14.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "vid",
+      "vimeo": "809202728",
+      "poster": "cover.jpg",
+      "title": "And The Hungry Were Fed",
+      "duration": "[Duration]",
+      "cap": "And The Hungry Were Fed",
+      "hoverPlay": true
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "about": {
+    "title": "About the work",
+    "paragraphs": [
+      "Performance by Caris Dempster & Clarence Garcia De Presno",
+      "Concept, graphics, and sound by Amay Kataria"
+    ]
+  },
+  "order": 9
+}

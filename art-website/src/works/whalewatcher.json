@@ -1,0 +1,77 @@
+{
+  "slug": "whalewatcher",
+  "title": "Whale Watcher",
+  "year": "2023",
+  "medium": "Interactive, Net Art",
+  "cover": "cover.jpg",
+  "href": "/works/whalewatcher",
+  "group": "works",
+  "external": false,
+  "lead": "Whale Watcher is an interactive data visualization project developed during the ETHChicago 2023 Hackathon. It won the first prize in the Featured Artists and Creatives category. Whale Watcher provides NFT creators with a bird's eye view of every collector who has ever owned their collection. Through this tool, creators can see their legacy through the lens of their community, in real time. Currently, Whale Watcher is in further development for a production release.",
+  "spec": [
+    [
+      "Year",
+      "2023"
+    ],
+    [
+      "Medium",
+      "Interactive, Net Art"
+    ]
+  ],
+  "credits": "Collaborators: Max Knivets, Blair McKee",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Whale%20Watcher"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "pair",
+      "files": [
+        "gallery-02.jpg",
+        "gallery-03.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "pair",
+      "files": [
+        "gallery-04.jpg",
+        "gallery-05.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "vid",
+      "vimeo": "872193906",
+      "poster": "cover.jpg",
+      "title": "Whale Watcher",
+      "duration": "[Duration]",
+      "cap": "Whale Watcher",
+      "hoverPlay": true
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "about": {
+    "title": "About the work",
+    "paragraphs": [
+      "In Whale Watcher, each whale represents a wallet address that holds an asset in the collection. The size of the whale is relative to the number of NFTs they possess. This allows users to quickly identify loyal hodlers and the biggest collectors."
+    ]
+  },
+  "order": 7
+}

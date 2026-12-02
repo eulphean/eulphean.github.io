@@ -1,0 +1,86 @@
+{
+  "slug": "metagems",
+  "title": "Metagems",
+  "year": "2023",
+  "medium": "Interactive, Net Art",
+  "cover": "cover.jpg",
+  "href": "/works/metagems",
+  "group": "works",
+  "external": false,
+  "lead": "Metagems is a new sculpture series that explores the captivating world of Chicago’s hidden gems. Inspired by the endangered flora and fauna of the city, the flower sculptures in this collection pay homage to the delicate beauty that surrounds us. Additionally, the lion sculpture is a tribute to the iconic historical lions that symbolize the resilience and grandeur of Chicago's past. These meticulously crafted handheld sculptures are a precursor for the large-scale sculptures that await in this series. Brace yourself for the intricate beauty of Metagems, where artistry and the essence of the city will intertwine.",
+  "spec": [
+    [
+      "Year",
+      "2023"
+    ],
+    [
+      "Medium",
+      "Interactive, Net Art"
+    ]
+  ],
+  "credits": "Collaborator: Braxton Myles",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Metagems"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "row",
+      "files": [
+        "gallery-01.jpg",
+        "gallery-02.jpg",
+        "gallery-03.jpg"
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "row",
+      "files": [
+        "gallery-05.jpg",
+        "gallery-06.jpg",
+        "gallery-04.jpg"
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "row",
+      "files": [
+        "gallery-07.jpg",
+        "gallery-08.jpg",
+        "gallery-09.jpg"
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "pair",
+      "files": [
+        "gallery-10.jpg",
+        "gallery-11.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "row",
+      "files": [
+        "gallery-12.jpg",
+        "gallery-13.jpg",
+        "gallery-14.jpg"
+      ],
+      "cap": "[Caption]"
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "order": 6
+}

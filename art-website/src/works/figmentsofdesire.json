@@ -1,0 +1,59 @@
+{
+  "slug": "figmentsofdesire",
+  "title": "Figments of Desire",
+  "year": "2019",
+  "medium": "Artificial Life, Sound",
+  "cover": "cover.jpg",
+  "href": "/works/figmentsofdesire",
+  "group": "works",
+  "external": false,
+  "lead": "Figments of Desire is an audio-visual installation examining the poetics of attraction through two synthetic agents that are choreographed to a musical score. The sonic composition activates the agents to unwind a generative narrative of behaviors of attraction, repulsion, and entanglement. This synthetic couple explores its states of desires in this artificial life system.",
+  "spec": [
+    [
+      "Year",
+      "2019"
+    ],
+    [
+      "Medium",
+      "Artificial Life, Sound"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Figments%20of%20Desire"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "pair",
+      "files": [
+        "gallery-01.jpg",
+        "gallery-02.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "vid",
+      "vimeo": "339162844",
+      "poster": "cover.jpg",
+      "title": "Figments of Desire",
+      "duration": "[Duration]",
+      "cap": "Figments of Desire",
+      "hoverPlay": true
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "order": 21
+}

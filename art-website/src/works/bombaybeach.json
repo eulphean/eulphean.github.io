@@ -1,0 +1,96 @@
+{
+  "slug": "bombaybeach",
+  "title": "Silent City",
+  "year": "2020",
+  "medium": "Ecology, Extended Reality",
+  "cover": "cover.jpg",
+  "href": "/works/bombaybeach",
+  "group": "archive",
+  "external": false,
+  "lead": "Silent City is a 5 minute long silent film that documents my day to day excursions at Bombay Beach, CA. I was invited there for the",
+  "spec": [
+    [
+      "Year",
+      "2020"
+    ],
+    [
+      "Medium",
+      "Ecology, Extended Reality"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Silent%20City"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "img",
+      "file": "gallery-01.jpg",
+      "alt": "",
+      "cap": "[Caption]"
+    },
+    {
+      "type": "img",
+      "file": "gallery-02.jpg",
+      "alt": "",
+      "cap": "[Caption]"
+    },
+    {
+      "type": "img",
+      "file": "gallery-03.jpg",
+      "alt": "",
+      "cap": "[Caption]"
+    },
+    {
+      "type": "img",
+      "file": "gallery-04.jpg",
+      "alt": "",
+      "cap": "[Caption]"
+    },
+    {
+      "type": "img",
+      "file": "gallery-05.jpg",
+      "alt": "",
+      "cap": "[Caption]"
+    },
+    {
+      "type": "img",
+      "file": "gallery-06.jpg",
+      "alt": "",
+      "cap": "[Caption]"
+    },
+    {
+      "type": "img",
+      "file": "gallery-07.jpg",
+      "alt": "",
+      "cap": "[Caption]"
+    },
+    {
+      "type": "vid",
+      "vimeo": "405719705",
+      "poster": "cover.jpg",
+      "title": "Silent City",
+      "duration": "[Duration]",
+      "cap": "Silent City",
+      "hoverPlay": true
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "about": {
+    "title": "About the work",
+    "paragraphs": [
+      "by",
+      ". It is a deserted city next to an ecologically damaged lake called Salton Sea. There, I joined a group of artists to develop new aesthetic infrastructure and to bring the spirit of arts in this lost community. During this residency, I created land art, designed a stage for multimedia performances using 17' pallet racks, gave a workshop and artist talk, and documented aerial views of the prevailing emptiness in this city using a drone. Silent City was shown as a 4-channel video installation on my last day there."
+    ]
+  },
+  "order": 33
+}

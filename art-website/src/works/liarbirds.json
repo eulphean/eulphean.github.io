@@ -1,0 +1,59 @@
+{
+  "slug": "liarbirds",
+  "title": "Liarbirds",
+  "year": "2020",
+  "medium": "Interactive, Extended Reality, Net Art, Silkcube, Sound, Artificial Life, Commissions, Ecology",
+  "cover": "cover.jpg",
+  "href": "/works/liarbirds",
+  "group": "works",
+  "external": false,
+  "lead": "Liarbirds is an augmented encounter developed within the ecosystem of Instagram to respond to online communities manifested around fringe ideas like conspiracy theories that permeate our everyday culture. It's a play on this cultural phenomenon that makes fake birds real again by superimposing a swarm of digital creatures on one’s physical space through the mediation of Augmented Reality.",
+  "spec": [
+    [
+      "Year",
+      "2020"
+    ],
+    [
+      "Medium",
+      "Interactive, Extended Reality, Net Art, Silkcube, Sound, Artificial Life, Commissions, Ecology"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Liarbirds"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "pair",
+      "files": [
+        "gallery-01.jpg",
+        "gallery-02.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "vid",
+      "vimeo": "655211501",
+      "poster": "cover.jpg",
+      "title": "Liarbirds",
+      "duration": "[Duration]",
+      "cap": "Liarbirds",
+      "hoverPlay": true
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "order": 14
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "figmentsofattention",
+  "title": "Figments of Attention",
+  "year": "2019",
+  "medium": "Artificial Life, Sound",
+  "cover": "cover.jpg",
+  "href": "/works/figmentsofattention",
+  "group": "works",
+  "external": false,
+  "lead": "Figments of Attention is a metaphorical system of a swarm of synthetic agents called 'figments'. Collectively, their flock moves like a stream of human attention; however, by encountering apps along the way, they get distracted and break away from the swarm. Everytime the swarm starts disintegrating, a cacophony of the sound of addiction breaks out. Due to the constant rate of notifications we are fed, Figments of Attention responds to our fragile ability to focus on everyday tasks.",
+  "spec": [
+    [
+      "Year",
+      "2019"
+    ],
+    [
+      "Medium",
+      "Artificial Life, Sound"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Figments%20of%20Attention"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "row",
+      "files": [
+        "gallery-01.jpg",
+        "gallery-02.jpg",
+        "gallery-03.jpg",
+        "gallery-04.jpg"
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "vid",
+      "vimeo": "314178755",
+      "poster": "cover.jpg",
+      "title": "Figments of Attention",
+      "duration": "[Duration]",
+      "cap": "Figments of Attention",
+      "hoverPlay": true
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "order": 22
+}

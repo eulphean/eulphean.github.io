@@ -1,0 +1,89 @@
+{
+  "slug": "tug",
+  "title": "The Tug",
+  "year": "2024",
+  "medium": "Sculpture, net art",
+  "cover": "cover.jpg",
+  "href": "/works/tug",
+  "group": "works",
+  "external": false,
+  "lead": "The Tug is an artistic intervention that reinterprets the iconic lions at the Art Instituteof Chicago. Instead of being segregated in two corners of North & South, the sculpture confronts them together on a broken cross-section of a street bringing a new perspective to the symbolism.",
+  "spec": [
+    [
+      "Year",
+      "2024"
+    ],
+    [
+      "Medium",
+      "Sculpture, net art"
+    ],
+    [
+      "Dimensions",
+      "[Dimensions]"
+    ],
+    [
+      "Materials",
+      "[Materials]"
+    ]
+  ],
+  "credits": "Collaborator: Braxton Myles",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20The%20Tug"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "img",
+      "file": "gallery-01.jpg",
+      "alt": "",
+      "cap": "[Caption]"
+    },
+    {
+      "type": "img",
+      "file": "gallery-02.jpg",
+      "alt": "",
+      "cap": "[Caption]"
+    },
+    {
+      "type": "pair",
+      "files": [
+        "gallery-03.jpg",
+        "gallery-04.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "pair",
+      "files": [
+        "gallery-05.jpg",
+        "gallery-06.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "about": {
+    "title": "About the work",
+    "paragraphs": [
+      "The piece captures a powerful moment of tension between the two lions. While one is in an aggressive pose, the other equally if not strong, is seen defending its position. This Tug represents a metaphorical dialogue between the segregated voices of Chicago, aiming to foster an atmosphere of mutual understanding.",
+      "The Tug is currently being fabricated at the studio."
+    ]
+  },
+  "order": 5
+}

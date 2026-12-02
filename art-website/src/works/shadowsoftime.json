@@ -1,0 +1,110 @@
+{
+  "slug": "shadowsoftime",
+  "title": "Shadows of Time",
+  "year": "2024",
+  "medium": "digital video",
+  "cover": "cover.jpg",
+  "href": "/works/shadowsoftime",
+  "lead": "The two-headed sculpture, inspired by the historic figure of Janus, now sits in a hyper-realistic virtual world. There, time and the body keep one another's measure.",
+  "spec": [
+    [
+      "Year",
+      "2024"
+    ],
+    [
+      "Medium",
+      "digital video"
+    ],
+    [
+      "Dimensions",
+      "1920 × 1080"
+    ],
+    [
+      "Commissioned by",
+      "South Asia Institute"
+    ],
+    [
+      "Duration",
+      "3 minutes 18 seconds"
+    ]
+  ],
+  "credits": "Installation: Sydney Barofsky\nPhotography: Jonathan Michael Castillo\nConcept & Direction: Amay Kataria\nUnreal Engine Programming: Amay Kataria",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Shadows%20of%20Time"
+    }
+  ],
+  "about": {
+    "title": "About the work",
+    "paragraphs": [
+      "In the first scene, a majestic sculpture stands atop a water stream with its heads resting on cliffs, overlooked by snow-capped mountains, trees, and birds. In contrast, a mystical hourglass is positioned within the aura of a cave, marking the passage of time with its luminescent sand. The video dances through the day in three movements: morning, afternoon, and evening, while oscillating between these two scenes."
+    ]
+  },
+  "blocks": [
+    {
+      "type": "img",
+      "file": "gallery-01.jpg",
+      "alt": "Shadows of Time installation view",
+      "cap": "Shadows of Time installation view"
+    },
+    {
+      "type": "vid",
+      "vimeo": "972425893",
+      "poster": "cover.jpg",
+      "title": "Shadows of Time",
+      "duration": "3:18",
+      "hoverPlay": true
+    },
+    {
+      "type": "pair",
+      "files": [
+        "gallery-02.gif",
+        "gallery-03.gif"
+      ],
+      "alts": [
+        "External World versus Internal World",
+        "External World versus Internal World"
+      ],
+      "cap": "External World versus Internal World"
+    },
+    {
+      "type": "img",
+      "file": "gallery-04.jpg",
+      "alt": "Daytime view",
+      "cap": "Daytime view"
+    },
+    {
+      "type": "img",
+      "file": "gallery-05.jpg",
+      "alt": "Afternoon view",
+      "cap": "Afternoon view"
+    },
+    {
+      "type": "img",
+      "file": "gallery-06.jpg",
+      "alt": "Evening view",
+      "cap": "Evening view"
+    }
+  ],
+  "history": [
+    [
+      "2026",
+      "Simulacra and Simulation",
+      "Bogota, Columbia"
+    ],
+    [
+      "2025",
+      "Noise Festival",
+      "Istanbul, Turkey"
+    ],
+    [
+      "2024",
+      "What is Seen and Unseen: Mapping South Asian American Art in Chicago",
+      "Chicago, IL"
+    ]
+  ],
+  "order": 3,
+  "group": "works",
+  "external": false
+}

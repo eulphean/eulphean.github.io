@@ -1,0 +1,56 @@
+{
+  "slug": "breathfoliage",
+  "title": "Breath Foliage",
+  "year": "2018",
+  "medium": "Ecology, Interactive",
+  "cover": "cover.jpg",
+  "href": "/works/breathfoliage",
+  "group": "archive",
+  "external": false,
+  "lead": "Breath Foliage is an interactive work that reflects on the symbiotic relationship between humans and their surroundings through the metaphor of breath. Participants exhale into a gas station, which collects their breath and converts it into the branches of a virtual tree. With every breath, the foliage grows a litte, eventually turning into a fully grown tree.",
+  "spec": [
+    [
+      "Year",
+      "2018"
+    ],
+    [
+      "Medium",
+      "Ecology, Interactive"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Breath%20Foliage"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "row",
+      "files": [
+        "gallery-01.jpg",
+        "gallery-02.jpg",
+        "gallery-03.jpg"
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "vid",
+      "vimeo": "268388094",
+      "poster": "cover.jpg",
+      "title": "Breath Foliage",
+      "duration": "[Duration]",
+      "cap": "Breath Foliage",
+      "hoverPlay": true
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "order": 36
+}

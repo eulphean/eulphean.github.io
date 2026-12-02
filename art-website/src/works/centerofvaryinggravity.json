@@ -1,0 +1,56 @@
+{
+  "slug": "centerofvaryinggravity",
+  "title": "Center of (Varying) Gravity",
+  "year": "2020",
+  "medium": "Net Art",
+  "cover": "cover.jpg",
+  "href": "/works/centerofvaryinggravity",
+  "group": "works",
+  "external": false,
+  "lead": "Center of (Varying) Gravity is a Timescape",
+  "spec": [
+    [
+      "Year",
+      "2020"
+    ],
+    [
+      "Medium",
+      "Net Art"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Center%20of%20(Varying)%20Gravity"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "row",
+      "files": [
+        "gallery-01.jpg",
+        "gallery-02.jpg",
+        "gallery-03.jpg"
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "vid",
+      "vimeo": "523963986",
+      "poster": "cover.jpg",
+      "title": "Center of (Varying) Gravity",
+      "duration": "[Duration]",
+      "cap": "Center of (Varying) Gravity",
+      "hoverPlay": true
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "order": 17
+}

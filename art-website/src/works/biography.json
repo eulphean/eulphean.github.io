@@ -1,0 +1,56 @@
+{
+  "slug": "biography",
+  "title": "Biography of a Portrait",
+  "year": "2020",
+  "medium": "Interactive, Net Art, Sound, Commissions",
+  "cover": "cover.jpg",
+  "href": "/works/biography",
+  "group": "commissions",
+  "external": false,
+  "lead": "Biography of a Portrait is a net art commission for Chicago-based interdisciplinary artist Jennifer Traina-Dorge to develop an interactive web experience in response to the grief and loss she experienced due to the pandemic. The work is divided into three phases: Today - Tomorrow - Yesterday. Every day of the week is represented by a video snippet that she recorded during quarantine and is a marker in the seven stages of grief. The work culminates in a virtual aesthetic that one can experience intimately through the comfort of their devices.",
+  "spec": [
+    [
+      "Year",
+      "2020"
+    ],
+    [
+      "Medium",
+      "Interactive, Net Art, Sound, Commissions"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Biography%20of%20a%20Portrait"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "row",
+      "files": [
+        "gallery-04.jpg",
+        "gallery-02.jpg",
+        "gallery-03.jpg"
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "row",
+      "files": [
+        "gallery-06.jpg",
+        "gallery-05.jpg",
+        "gallery-01.jpg"
+      ],
+      "cap": "[Caption]"
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "order": 26
+}

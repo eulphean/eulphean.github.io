@@ -1,0 +1,65 @@
+{
+  "slug": "momimsafe",
+  "title": "MOMIMSAFE",
+  "year": "2020",
+  "medium": "Interactive, Net Art",
+  "cover": "cover.jpg",
+  "href": "/works/momimsafe",
+  "group": "works",
+  "external": false,
+  "lead": "momimsafe.live is an interactive website that ran as an active live-stream of my home studio space in Chicago from April - August, 2020, where I spent the majority of my time during the Coronavirus pandemic. It was intially developed in response to the COVID-19 lockdown, with an urgent need in mind; to be visually and physically accessible to all my global friends and family. An alternate mode of intimacy allowed one to send a message from the website, which was printed in real-time with a thermal printer in my space. The work is now in an archived state, where a video is playing on loop.",
+  "spec": [
+    [
+      "Year",
+      "2020"
+    ],
+    [
+      "Medium",
+      "Interactive, Net Art"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20MOMIMSAFE"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "pair",
+      "files": [
+        "gallery-05.jpg",
+        "gallery-06.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "row",
+      "files": [
+        "gallery-02.jpg",
+        "gallery-03.jpg",
+        "gallery-04.jpg"
+      ],
+      "cap": "[Caption]"
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "about": {
+    "title": "About the work",
+    "paragraphs": [
+      "Virtual Printer is an interactive simulation of that physical thermal printer. This simulacra allows participants to explore the entire database of messages received during this work."
+    ]
+  },
+  "order": 18
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "timekeepers",
+  "title": "Timekeepers",
+  "year": "2020",
+  "medium": "Interactive, Holon, Extended Reality, Silkcube",
+  "cover": "cover.jpg",
+  "href": "/works/timekeepers",
+  "group": "works",
+  "external": false,
+  "lead": "Timekeepers is an immersive art installation developed in response to this year's Multiverse Theme for Burning Man 2020, which was hosted in Altspace VR (a social Virtual Reality platform), due to the pandemic. The design of this world revolved around the subject of time and the temporal phenomenon of becoming. It repurposed the ancient symbols of Timekeeping to create a site of philosophical introspection and deliberate play.",
+  "spec": [
+    [
+      "Year",
+      "2020"
+    ],
+    [
+      "Medium",
+      "Interactive, Holon, Extended Reality, Silkcube"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Timekeepers"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "row",
+      "files": [
+        "gallery-04.jpg",
+        "gallery-05.jpg",
+        "gallery-06.jpg"
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "row",
+      "files": [
+        "gallery-01.jpg",
+        "gallery-02.jpg",
+        "gallery-03.jpg"
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "pair",
+      "files": [
+        "gallery-09.jpg",
+        "gallery-08.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "pair",
+      "files": [
+        "gallery-07.jpg",
+        "gallery-10.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "row",
+      "files": [
+        "gallery-11.jpg",
+        "gallery-12.jpg",
+        "gallery-13.jpg"
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "vid",
+      "vimeo": "507311849",
+      "poster": "cover.jpg",
+      "title": "Timekeepers",
+      "duration": "[Duration]",
+      "cap": "Timekeepers",
+      "hoverPlay": true
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "about": {
+    "title": "About the work",
+    "paragraphs": [
+      "On the ground, sits the mammoth Janus",
+      "Timekeepers has also become a site to program a number of public events ranging from artist talks, discursive meditations, and music events to create an interactive, social, and engaging environment. Consequently, it's a technological relic that is permanently stored on the Altspace servers. Ocassionally, it gets restored and updated due to the affordances of the medium it was created with, and opens its doors for special events and program. It's a space to provoke and share conversations about deconstructing our everyday understanding of time."
+    ]
+  },
+  "order": 15
+}

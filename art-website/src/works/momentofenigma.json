@@ -1,0 +1,113 @@
+{
+  "slug": "momentofenigma",
+  "title": "Moment of Enigma",
+  "year": "2020",
+  "medium": "Holon, Interactive, Exhibitions, Net Art",
+  "cover": "cover.jpg",
+  "href": "/works/momentofenigma",
+  "group": "works",
+  "external": false,
+  "lead": "“To experience a moment of clarity, one must witness a moment of enigma. During this pandemic, the more I induced myself in self-reflection, the more anxious I felt due to the imposed lockdown, self-isolation, and the constant flow of information. In the creative act of responding to this state of being, I found solace, courage, and resolution to thrive in this time. In this process, I touched a moment of knowledge and kindness that helped me stand affirm,”",
+  "spec": [
+    [
+      "Year",
+      "2020"
+    ],
+    [
+      "Medium",
+      "Holon, Interactive, Exhibitions, Net Art"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Moment%20of%20Enigma"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "pair",
+      "files": [
+        "gallery-01.jpg",
+        "gallery-02.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "pair",
+      "files": [
+        "gallery-03.jpg",
+        "gallery-04.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "pair",
+      "files": [
+        "gallery-05.jpg",
+        "gallery-06.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "pair",
+      "files": [
+        "gallery-07.jpg",
+        "gallery-08.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "row",
+      "files": [
+        "gallery-12.jpg",
+        "gallery-13.jpg",
+        "gallery-14.jpg"
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "row",
+      "files": [
+        "gallery-09.jpg",
+        "gallery-10.jpg",
+        "gallery-11.jpg"
+      ],
+      "cap": "[Caption]"
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "about": {
+    "title": "About the work",
+    "paragraphs": [
+      "His central work Momimsafe is a disarmingly simple use of technology to passively link distant spaces during a time of isolation and unpredictability. It’s an interactive work that lets viewers peek into Kataria’s home studio through a webcam and send him messages that are printed in real-time in his space. It creates an alternate form of intimacy that makes him vulnerable and bold simultaneously. To view these messages from anywhere in the world, Virtual Printer) acts like a simulacra mediating the messages left by his loved ones. Over a period from April-August, 2020 when the feed was active, Kataria collected over 700 messages that were repurposed to create new physical works like (covid-19) Antidote",
+      "Conceptually rooted in Arthur Koestler's book Ghost in the Machine",
+      "Finally, Center of (Varying) Gravity is a timescape",
+      "Midway through the show, an emotionally charged conversation called Deconstructing Time was organized by Mana Contemporary with my scientific mentor Andreas Berlind, who is a Cosmologist and a professor of Astrophysics at Vanderbilt University. The temporal notion of past, present, and future was analyzed through the lens of Art, Science, and Philosophy. The lack of universal time proven by the theory of relativity acted like a point of departure to rationalize one’s internal experience of time."
+    ]
+  },
+  "order": 12
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "threeecologies",
+  "title": "Three Ecologies",
+  "year": "2019",
+  "medium": "Ecology, Commissions",
+  "cover": "cover.jpg",
+  "href": "/works/threeecologies",
+  "group": "commissions",
+  "external": false,
+  "lead": "Three Ecologies is a commission for Chicago-based artist",
+  "spec": [
+    [
+      "Year",
+      "2019"
+    ],
+    [
+      "Medium",
+      "Ecology, Commissions"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Three%20Ecologies"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "vid",
+      "vimeo": "406033405",
+      "poster": "cover.jpg",
+      "title": "Three Ecologies",
+      "duration": "[Duration]",
+      "cap": "Three Ecologies",
+      "hoverPlay": true
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "about": {
+    "title": "About the work",
+    "paragraphs": [
+      "project,",
+      ", for the 2019"
+    ]
+  },
+  "order": 30
+}

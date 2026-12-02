@@ -1,0 +1,59 @@
+{
+  "slug": "generativedecay",
+  "title": "Generative Decay",
+  "year": "2018",
+  "medium": "Ecology",
+  "cover": "cover.jpg",
+  "href": "/works/generativedecay",
+  "group": "works",
+  "external": false,
+  "lead": "Generative Decay meditates on the duality of objective and subjective phenomenon in the world. With the use of computation algorithms, it creates a moving digital perception of a physical flower vase.",
+  "spec": [
+    [
+      "Year",
+      "2018"
+    ],
+    [
+      "Medium",
+      "Ecology"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Generative%20Decay"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "pair",
+      "files": [
+        "gallery-02.jpg",
+        "gallery-01.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "vid",
+      "vimeo": "276561398",
+      "poster": "cover.jpg",
+      "title": "Generative Decay",
+      "duration": "[Duration]",
+      "cap": "Generative Decay",
+      "hoverPlay": true
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "order": 24
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "nest",
+  "title": "Nest",
+  "year": "2019",
+  "medium": "Interactive, Artificial Life, Sound",
+  "cover": "cover.jpg",
+  "href": "/works/nest",
+  "group": "works",
+  "external": false,
+  "lead": "Nest is a colony of synthetic agents that are constantly in a state of action. They exist at a hybrid of physical and virtual environments. Each agent is an artificial entity functioning according to some computation rules that manifest in the form of life-like behaviors like attraction and repulsion, with which they maneuver in their environment. Due to their interaction with humans in the physical world, they entangle with other agents to transpire into a super agent that moves and behaves like a collective consciousness.",
+  "spec": [
+    [
+      "Year",
+      "2019"
+    ],
+    [
+      "Medium",
+      "Interactive, Artificial Life, Sound"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Nest"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "pair",
+      "files": [
+        "gallery-02.jpg",
+        "gallery-03.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "vid",
+      "vimeo": "371485588",
+      "poster": "cover.jpg",
+      "title": "Nest",
+      "duration": "[Duration]",
+      "cap": "Nest",
+      "hoverPlay": true
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "order": 20
+}

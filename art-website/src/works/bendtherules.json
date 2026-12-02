@@ -1,0 +1,56 @@
+{
+  "slug": "bendtherules",
+  "title": "Bend the Rules",
+  "year": "2019",
+  "medium": "Interactive, Net Art",
+  "cover": "cover.jpg",
+  "href": "/works/bendtherules",
+  "group": "archive",
+  "external": false,
+  "lead": "Bend the Rules is an experimental project to create Risograph prints with",
+  "spec": [
+    [
+      "Year",
+      "2019"
+    ],
+    [
+      "Medium",
+      "Interactive, Net Art"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Bend%20the%20Rules"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "row",
+      "files": [
+        "gallery-05.jpg",
+        "gallery-01.jpg",
+        "gallery-03.jpg",
+        "gallery-04.jpg",
+        "gallery-06.jpg",
+        "gallery-02.jpg"
+      ],
+      "cap": "[Caption]"
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "about": {
+    "title": "About the work",
+    "paragraphs": [
+      "library. Images of American road signs were fed into custom software, which applied repetition and transformation techniques to create tainted abstractions of the originals."
+    ]
+  },
+  "order": 34
+}

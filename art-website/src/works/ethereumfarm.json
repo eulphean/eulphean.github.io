@@ -1,0 +1,37 @@
+{
+  "slug": "ethereumfarm",
+  "title": "Ethereum Farm",
+  "year": "2019",
+  "medium": "Blockchain, Commissions, Net Art",
+  "cover": "cover.jpg",
+  "href": "/works/ethereumfarm",
+  "group": "commissions",
+  "external": false,
+  "lead": "Stephanie Rothenberg's",
+  "spec": [
+    [
+      "Year",
+      "2019"
+    ],
+    [
+      "Medium",
+      "Blockchain, Commissions, Net Art"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Ethereum%20Farm"
+    }
+  ],
+  "blocks": [],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "order": 29
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "lostpassage",
+  "title": "The Lost Passage",
+  "year": "2021",
+  "medium": "Interactive, Net Art, Sound, Extended Reality, Artificial Life",
+  "cover": "cover.jpg",
+  "href": "/works/lostpassage",
+  "group": "works",
+  "external": false,
+  "lead": "In 1914, the passenger pigeon succumbed to the pressures of a rapidly industrialising world and faced extinction. The Lost Passage puts us in contact with a new virtual ‘habitat’ where pigeons populate a digital landscape and act as a substitute for real pigeons, navigating a constantly moving environment crafted with machine learning algorithms.",
+  "spec": [
+    [
+      "Year",
+      "2021"
+    ],
+    [
+      "Medium",
+      "Interactive, Net Art, Sound, Extended Reality, Artificial Life"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20The%20Lost%20Passage"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "img",
+      "file": "gallery-01.gif",
+      "alt": "",
+      "cap": "[Caption]"
+    },
+    {
+      "type": "pair",
+      "files": [
+        "gallery-02.jpg",
+        "gallery-03.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "vid",
+      "vimeo": "840253349",
+      "poster": "cover.jpg",
+      "title": "The Lost Passage",
+      "duration": "[Duration]",
+      "cap": "The Lost Passage",
+      "hoverPlay": true
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "order": 13
+}

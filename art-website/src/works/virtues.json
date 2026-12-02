@@ -1,0 +1,57 @@
+{
+  "slug": "virtues",
+  "title": "Virtues",
+  "year": "2017",
+  "medium": "Archive, Interactive, Sound",
+  "cover": "cover.jpg",
+  "href": "/works/virtues",
+  "group": "archive",
+  "external": false,
+  "lead": "Virtues draws inspiration from the philosophy of Aristotle's Nicomachean Ethics, where he explores the reasons behind the well being of humans. He rationalizes twelve virtues, which one should learn to identify in themselves and honor in others. These are courage, temperance, liberality, magnificence, magnanimity, ambition, patience, truthfulness, wittiness, friendliness, modesty, and righteous indignation. Virtues is an audio-visual interpretation of each virtue as a soundtrack and a visual representation using a custom interactive tool developed in processing.",
+  "spec": [
+    [
+      "Year",
+      "2017"
+    ],
+    [
+      "Medium",
+      "Archive, Interactive, Sound"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Virtues"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "row",
+      "files": [
+        "gallery-01.jpg",
+        "gallery-02.jpg",
+        "gallery-07.jpg",
+        "gallery-03.jpg",
+        "gallery-04.jpg",
+        "gallery-12.jpg",
+        "gallery-08.jpg",
+        "gallery-06.jpg",
+        "gallery-13.jpg",
+        "gallery-11.jpg",
+        "gallery-05.jpg",
+        "gallery-09.jpg",
+        "gallery-10.jpg"
+      ],
+      "cap": "[Caption]"
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "order": 41
+}

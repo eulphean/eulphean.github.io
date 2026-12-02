@@ -1,0 +1,53 @@
+{
+  "slug": "skype",
+  "title": "Skype",
+  "year": "2017",
+  "medium": "Archive, Interactive",
+  "cover": "cover.jpg",
+  "href": "/works/skype",
+  "group": "archive",
+  "external": false,
+  "lead": "From 2013-2017, I worked for Microsoft and spent the longest time in Skype to work on a myriad of projects like user interface development, scalable backend services, artificial intelligence driven bots, and infrastructure/platform work. The biggest impact of our team was to ship a newly developed Skype application in 2017 that people use today. Along with this, we open-sourced",
+  "spec": [
+    [
+      "Year",
+      "2017"
+    ],
+    [
+      "Medium",
+      "Archive, Interactive"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Skype"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "vid",
+      "vimeo": "198950033",
+      "poster": "cover.jpg",
+      "title": "Skype",
+      "duration": "[Duration]",
+      "cap": "Skype",
+      "hoverPlay": true
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "about": {
+    "title": "About the work",
+    "paragraphs": [
+      "which is developed on top of Facebook's React and React-Native that we used to develop Skype."
+    ]
+  },
+  "order": 40
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "timegrapher",
+  "title": "Timegrapher",
+  "year": "2024",
+  "medium": "3D Printing, PLA, solvent ink",
+  "cover": "cover.jpg",
+  "href": "/works/timegrapher",
+  "lead": "Six years after developing <a class=\"wp-inline-link\" href=\"/works/janus\">Janus Study (2020)</a>, the two-headed figure crossed into the physical world for the first time, where its digitality acquired weight, space, and form.",
+  "spec": [
+    [
+      "Year",
+      "2024"
+    ],
+    [
+      "Medium",
+      "3D Printing, PLA, solvent ink"
+    ],
+    [
+      "Dimensions",
+      "42\" x 8.5\" x 12\""
+    ]
+  ],
+  "credits": "Installation: Sydney Brofsky\nPhotography: Jonathan Michael Castillo\n3D Modeling: Phil Mulliken (2020)\nConcept and Direction: Amay Kataria",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Timegrapher"
+    }
+  ],
+  "about": {
+    "title": "About the work",
+    "paragraphs": [
+      "In Timegrapher, the virtual sculpture is translated into a tangible form. The 3D model is sliced into six distinct pieces, 3D printed, and joined together. Due to its laborious creation process using machines and historical symbolism of time, the title of the work, \"Timegrapher\" alludes to a mechanical device used to measure a clock's accuracy."
+    ]
+  },
+  "blocks": [
+    {
+      "type": "img",
+      "file": "gallery-01.jpg",
+      "alt": "Timegrapher, installation view",
+      "cap": "Timegrapher, installation view"
+    },
+    {
+      "type": "pair",
+      "files": [
+        "gallery-02.jpg",
+        "gallery-03.jpg"
+      ],
+      "alts": [
+        "Timegrapher, Detail Shots",
+        "Timegrapher, Detail Shots"
+      ],
+      "cap": "Detail Shots"
+    },
+    {
+      "type": "slider",
+      "files": [
+        "gallery-04.jpg",
+        "gallery-05.jpg",
+        "gallery-06.jpg",
+        "gallery-07.jpg"
+      ],
+      "title": "Process: Smoothing, sanding, and spray painting",
+      "captions": [
+        "Process: Smoothing, sanding, and spray painting",
+        "Process: Smoothing, sanding, and spray painting",
+        "Process: Smoothing, sanding, and spray painting",
+        "Process: Smoothing, sanding, and spray painting"
+      ]
+    },
+    {
+      "type": "slider",
+      "files": [
+        "gallery-08.jpg",
+        "gallery-09.jpg",
+        "gallery-10.jpg",
+        "gallery-11.jpg"
+      ],
+      "title": "Process: Slicing, printing, and gluing",
+      "captions": [
+        "Process: Slicing, printing, and gluing",
+        "Process: Slicing, printing, and gluing",
+        "Process: Slicing, printing, and gluing",
+        "Process: Slicing, printing, and gluing"
+      ]
+    }
+  ],
+  "history": [
+    [
+      "2025",
+      "Shadows of Time and Timegrapher, Noise Festival",
+      "Istanbul, Turkey"
+    ]
+  ],
+  "order": 4,
+  "group": "works",
+  "external": false
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "earthlens",
+  "title": "Earth Lens",
+  "year": "2017",
+  "medium": "Archive, Interactive",
+  "cover": "cover.jpg",
+  "href": "/works/earthlens",
+  "group": "archive",
+  "external": false,
+  "lead": "Earth Lens is an augmented reality concept application developed for Microsoft's HoloLens to immersively uncover and predict the health of our planet. For this version, the experience was focussed on creating a table-top experience of the Great Barrier Reef, where a user can interactively experience visual changes in the corals from the past and in the future.",
+  "spec": [
+    [
+      "Year",
+      "2017"
+    ],
+    [
+      "Medium",
+      "Archive, Interactive"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Earth%20Lens"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "vid",
+      "vimeo": "197704900",
+      "poster": "cover.jpg",
+      "title": "Earth Lens",
+      "duration": "[Duration]",
+      "cap": "Earth Lens",
+      "hoverPlay": true
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "order": 43
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "encryptionarchive",
+  "title": "Encryption Archive",
+  "year": "2019",
+  "medium": "Interactive, Commissions, Net Art",
+  "cover": "cover.jpg",
+  "href": "/works/encryptionarchive",
+  "group": "commissions",
+  "external": false,
+  "lead": "[One-line description of the work.]",
+  "spec": [
+    [
+      "Year",
+      "2019"
+    ],
+    [
+      "Medium",
+      "Interactive, Commissions, Net Art"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Visit the project ↗",
+      "href": "https://encryptionarchive.net"
+    },
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Encryption%20Archive"
+    }
+  ],
+  "blocks": [],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "url": "https://encryptionarchive.net",
+  "order": 28
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "touch",
+  "title": "Embroidered Touch",
+  "year": "2021",
+  "medium": "Interactive, Net Art, Sound, Commissions",
+  "cover": "cover.jpg",
+  "href": "/works/touch",
+  "group": "commissions",
+  "external": false,
+  "lead": "Embroidered Touch is a software engineering commission by the artist Anke Loh, as part of her collaborative research project RE-FREAM. Custom software was architected to enable a bi-directional communication protocol between a PCB (printed circuit board) powered by an Arduino, that was connected to an array of touch sensors bonded to a garment, and a web-application over bluetooh. The web-app allowed the user to calibrate the sensors using an algorithm and give visual and auditory responses upon interaction. A custom backend architecture was developed using web sockets and node.js to allow multiple garments to send sound signals to each other over a remote network.",
+  "spec": [
+    [
+      "Year",
+      "2021"
+    ],
+    [
+      "Medium",
+      "Interactive, Net Art, Sound, Commissions"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Embroidered%20Touch"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "pair",
+      "files": [
+        "gallery-04.jpg",
+        "gallery-05.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "row",
+      "files": [
+        "gallery-02.jpg",
+        "gallery-01.jpg",
+        "gallery-03.jpg"
+      ],
+      "cap": "[Caption]"
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "order": 25
+}

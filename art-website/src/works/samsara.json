@@ -1,0 +1,189 @@
+{
+  "slug": "samsara",
+  "title": "Saṃsāra",
+  "year": "2025",
+  "medium": "digital video, public art",
+  "cover": "samsara-cover.jpg",
+  "coverAlt": "Saṃsāra at night: nine glowing video panels framed by gilded columns across the Hyde Park Art Center facade",
+  "href": "/works/samsara",
+  "lead": "Saṃsāra questions our technological faith by revealing the algorithmic systems designed to trap us in endless cycles of creation and consumption. It symbolizes the digital temples we’ve built around technologies we’ve learned to worship but never to understand.",
+  "spec": [
+    [
+      "Year",
+      "2025"
+    ],
+    [
+      "Medium",
+      "digital video, public art"
+    ],
+    [
+      "Dimensions",
+      "54 feet wide"
+    ],
+    [
+      "Commissioned by",
+      "Hyde Park Art Center"
+    ],
+    [
+      "Duration",
+      "30 seconds"
+    ]
+  ],
+  "credits": "Curator: Teresa Silva\nInstallation: Liang He\nPhotography: Jonathan Michael Castillo\n3D Modeling: Max Toaster\nConcept & Direction: Amay Kataria\nUnreal Engine Programming: Amay Kataria",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Samsara"
+    }
+  ],
+  "about": {
+    "title": "The work",
+    "paragraphs": [
+      "The project is inspired by the nine genesis paintings by Michaelangelo in the Sistine Chapel vault. His narrative of creation, fall, and aftermath told through monumental architecture became an inspiration to create a new story: humanity’s relationship with nature and technology across past, present, and a speculative future.",
+      "Nine video panels tell a story of “separation” - a movement from the past to a speculative future, a disembodiment of humanity from its surroundings and from itself. Nine is spiritually significant across traditions — nine months of gestation, nine circles, nine virtues. It represents completion before renewal, the perfect number for cycles. The architecture housing them fuses server racks with Corinthian columns revealing the digital infrastructure behind our virtual existence."
+    ]
+  },
+  "blocks": [
+    {
+      "type": "img",
+      "file": "samsara-sistine-chapel.jpg",
+      "alt": "The nine Genesis paintings of the Sistine Chapel vault, laid out in a row",
+      "cap": "View of the Sistine Chapel vault: Michelangelo’s nine Genesis paintings"
+    },
+    {
+      "type": "pair",
+      "files": [
+        "samsara-detail-1.jpg",
+        "samsara-detail-2.jpg"
+      ],
+      "alts": [
+        "Two Saṃsāra panels framed by gilded Corinthian columns",
+        "Two more Saṃsāra panels: a burning city under drones and an overgrown landscape with a crashed aircraft"
+      ],
+      "cap": "Saṃsāra, detail views"
+    },
+    {
+      "type": "vid",
+      "vimeo": "1150568543",
+      "poster": "samsara-poster-scroll.jpg",
+      "title": "Saṃsāra (scroll)",
+      "duration": "1:00",
+      "hoverPlay": true
+    },
+    {
+      "type": "vid",
+      "vimeo": "1163403449",
+      "poster": "samsara-poster-aerial.jpg",
+      "title": "Saṃsāra (drone footage)",
+      "duration": "0:44",
+      "hoverPlay": true
+    },
+    {
+      "type": "line",
+      "title": "The nine panels",
+      "paragraphs": [
+        "Emergence -> Integration -> Awakening -> Expansion -> Interconnection -> Immersion -> Reckoning -> Collapse -> Renewal."
+      ]
+    },
+    {
+      "type": "three",
+      "items": [
+        {
+          "n": "01",
+          "label": "Emergence",
+          "file": "samsara-01-emergence.webp",
+          "vimeo": "1150573959"
+        },
+        {
+          "n": "02",
+          "label": "Integration",
+          "file": "samsara-02-integration.webp",
+          "vimeo": "1150578844"
+        },
+        {
+          "n": "03",
+          "label": "Awakening",
+          "file": "samsara-03-awakening.webp",
+          "vimeo": "1150578873"
+        }
+      ]
+    },
+    {
+      "type": "three",
+      "items": [
+        {
+          "n": "04",
+          "label": "Expansion",
+          "file": "samsara-04-expansion.webp",
+          "vimeo": "1150578901"
+        },
+        {
+          "n": "05",
+          "label": "Interconnection",
+          "file": "samsara-05-interconnection.webp",
+          "vimeo": "1150578929"
+        },
+        {
+          "n": "06",
+          "label": "Immersion",
+          "file": "samsara-06-immersion.webp",
+          "vimeo": "1150578958"
+        }
+      ]
+    },
+    {
+      "type": "three",
+      "items": [
+        {
+          "n": "07",
+          "label": "Reckoning",
+          "file": "samsara-07-reckoning.webp",
+          "vimeo": "1150578985"
+        },
+        {
+          "n": "08",
+          "label": "Collapse",
+          "file": "samsara-08-collapse.webp",
+          "vimeo": "1150579018"
+        },
+        {
+          "n": "09",
+          "label": "Renewal",
+          "file": "samsara-09-renewal.webp",
+          "vimeo": "1150579042"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Two forms",
+      "paragraphs": [
+        "Two forms are created for this work. Video Facade is A 40-foot wide, custom designed, site specific video piece with all nine panels in parallel, contained within a living architecture displayed as a large-scale public art project.",
+        "Video Installation is nine sequential panels in an architectural frame, where parallel narratives becoming one linear journey in time."
+      ]
+    },
+    {
+      "type": "vid",
+      "vimeo": "1150572872",
+      "poster": "samsara-poster-portrait.jpg",
+      "title": "Saṃsāra (Portrait Installation)",
+      "duration": "0:30",
+      "hoverPlay": true
+    }
+  ],
+  "history": [
+    [
+      "2028",
+      "Saṃsāra, Mana Highlights Feature (upcoming)",
+      "Chicago, IL"
+    ],
+    [
+      "2025",
+      "Saṃsāra, Mutuality — Center Program Biennial Exhibition, Hyde Park Art Center",
+      "Chicago, IL"
+    ]
+  ],
+  "order": 0,
+  "group": "works",
+  "external": false
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "holon",
+  "title": "Holons & Holarchy",
+  "year": "2020",
+  "medium": "",
+  "cover": "cover.jpg",
+  "href": "/works/holon",
+  "group": "works",
+  "external": false,
+  "lead": "Conceptually rooted in Arthur Koestler's book Ghost in the Machine, Holons & Holarchy print series unifies the duality between the finite and infinite, micro and the macro, or part and the whole. It's prepared using a precise genetic computation algorithm that organizes the information in discrete hierarchical order, which can be looked from top (left) to bottom (right) or bottom (right) to top (left). Every direction invokes a unique sense of perception. A top-down approach is a combination of parts into a whole, whereas a bottom-up approach is a disintegration of the whole into its parts. Each unit of information (reprsented by a colored quad) behaves as a part and a hole simultaneously - a phenomenon Koestler famously described as a Holon (Whole-Part). You can read more about my research in A Brief Primer on Holons and Holarchy, which was published by Mana Contemporary. You can interact with some of these Holarchies (hierarchies of Holons) here and here.",
+  "spec": [
+    [
+      "Year",
+      "2020"
+    ],
+    [
+      "Medium",
+      ""
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Holons%20%26%20Holarchy"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "row",
+      "files": [
+        "gallery-01.jpg",
+        "gallery-02.jpg",
+        "gallery-04.jpg",
+        "gallery-05.jpg"
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "row",
+      "files": [
+        "gallery-06.jpg",
+        "gallery-07.jpg",
+        "gallery-08.jpg"
+      ],
+      "cap": "[Caption]"
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "about": {
+    "title": "About the work",
+    "paragraphs": [
+      "Evolutionary Holarchy extends beyond the prints with a genetic system that is not confined within the bounds of the microscopic and the macroscopic. Previously, the works had a pre-defined start and an end point. The evolutionary approach is an open-ended system that can self-maintain itself between multiple states of its lifetime with an infinite duration."
+    ]
+  },
+  "order": 19
+}

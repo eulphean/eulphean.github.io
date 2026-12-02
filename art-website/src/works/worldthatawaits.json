@@ -1,0 +1,95 @@
+{
+  "slug": "worldthatawaits",
+  "title": "World That Awaits",
+  "year": "2022",
+  "medium": "Interactive, Net Art, Sound, Exhibitions",
+  "cover": "cover.jpg",
+  "href": "/works/worldthatawaits",
+  "group": "works",
+  "external": false,
+  "lead": "is a curatorial project developed by Amay Kataria, which includes work by Chicago-based artists Kayla Anderson, Scott Kemp, Sofia Diaz Fernandez, Cody Norman, Jungwoo Lee, and FÁTIMA.",
+  "spec": [
+    [
+      "Year",
+      "2022"
+    ],
+    [
+      "Medium",
+      "Interactive, Net Art, Sound, Exhibitions"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20World%20That%20Awaits"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "pair",
+      "files": [
+        "gallery-01.jpg",
+        "gallery-02.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "row",
+      "files": [
+        "gallery-03.jpg",
+        "gallery-04.gif",
+        "gallery-05.jpg"
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "row",
+      "files": [
+        "gallery-07.jpg",
+        "gallery-08.jpg",
+        "gallery-09.jpg"
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "row",
+      "files": [
+        "gallery-10.jpg",
+        "gallery-11.jpg",
+        "gallery-12.jpg"
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "pair",
+      "files": [
+        "gallery-13.jpg",
+        "gallery-14.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "about": {
+    "title": "About the work",
+    "paragraphs": [
+      "brings a compelling collection of new and existing objects that invite visitors to reflect upon a world that deviates from its assigned categories, a world that spills beyond meanings and attributes, a world that rejects trajectories ... a world that simply awaits. With a range of multimedia works rooted in contemporary and traditional practices, the exhibition glimpses upon the horizon of the unknown that unifies our existence with this world."
+    ]
+  },
+  "order": 10
+}

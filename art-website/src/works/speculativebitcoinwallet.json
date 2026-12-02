@@ -1,0 +1,42 @@
+{
+  "slug": "speculativebitcoinwallet",
+  "title": "Speculative Bitcoin Wallet",
+  "year": "2018",
+  "medium": "Blockchain, Interactive, Net Art",
+  "cover": "cover.jpg",
+  "href": "/works/speculativebitcoinwallet",
+  "group": "archive",
+  "external": false,
+  "lead": "[One-line description of the work.]",
+  "spec": [
+    [
+      "Year",
+      "2018"
+    ],
+    [
+      "Medium",
+      "Blockchain, Interactive, Net Art"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Visit the project ↗",
+      "href": "https://www.speculativebitcoinwallet.com/"
+    },
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Speculative%20Bitcoin%20Wallet"
+    }
+  ],
+  "blocks": [],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "url": "https://www.speculativebitcoinwallet.com/",
+  "order": 35
+}

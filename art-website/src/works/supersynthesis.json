@@ -1,0 +1,68 @@
+{
+  "slug": "supersynthesis",
+  "title": "Supersynthesis",
+  "year": "2022",
+  "medium": "Interactive, Net Art, Sound, Exhibitions",
+  "cover": "cover.jpg",
+  "href": "/works/supersynthesis",
+  "group": "works",
+  "external": false,
+  "lead": "Supersynthesis is an interactive audio-visual art installation that invites people to create a space for collective expression and participation. Accompanied with a physical installation, it utilizes the medium of light and sound to craft a communal experience where the audience activates the piece and the space around it by interacting with it through an online interface. In an increasingly fragmented society, this project aspires to create an inclusive space, where anybody can leave a trace of their thought with freedom. By participating in Supersynthesis, one becomes part of a communal wave that’ll anonymously accumulate until the forthcoming eternity.",
+  "spec": [
+    [
+      "Year",
+      "2022"
+    ],
+    [
+      "Medium",
+      "Interactive, Net Art, Sound, Exhibitions"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Supersynthesis"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "pair",
+      "files": [
+        "gallery-01.jpg",
+        "gallery-02.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "row",
+      "files": [
+        "gallery-04.jpg",
+        "gallery-05.jpg",
+        "gallery-06.jpg"
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "vid",
+      "vimeo": "694436668",
+      "poster": "cover.jpg",
+      "title": "Supersynthesis",
+      "duration": "[Duration]",
+      "cap": "Supersynthesis",
+      "hoverPlay": true
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "order": 11
+}

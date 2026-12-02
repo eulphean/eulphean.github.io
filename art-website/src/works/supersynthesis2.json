@@ -1,0 +1,74 @@
+{
+  "slug": "supersynthesis2",
+  "title": "Supersynthesis II",
+  "year": "2023",
+  "medium": "Interactive, Net Art, Sound, Exhibitions",
+  "cover": "cover.jpg",
+  "href": "/works/supersynthesis2",
+  "group": "works",
+  "external": false,
+  "lead": "This second iteration of Supersynthesis was developed as part of the Bridge program at Hyde Park Art Center. For this site-specific version, the piece activated the street-facing windows in the Hyde Park Art Center library. With a major software and hardware upgrade, this interactive artwork became accessible to the Hyde Park community through a QR code placed on the window. This allowed people to modify the installation from outside the art center.",
+  "spec": [
+    [
+      "Year",
+      "2023"
+    ],
+    [
+      "Medium",
+      "Interactive, Net Art, Sound, Exhibitions"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Supersynthesis%20II"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "row",
+      "files": [
+        "gallery-01.jpg",
+        "gallery-02.jpg",
+        "gallery-03.jpg"
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "row",
+      "files": [
+        "gallery-04.jpg",
+        "gallery-05.jpg",
+        "gallery-08.jpg"
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "pair",
+      "files": [
+        "gallery-06.jpg",
+        "gallery-07.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "about": {
+    "title": "About the work",
+    "paragraphs": [
+      "The upgraded version of Supersynthesis engaged the community and showcased the potential of interactive public art. Visitors could experiment with the installation's audio and visual elements while gaining a deeper appreciation for the experience. This iteration was also a testament to the power of community-driven projects, as it was developed in collaboration with the Hyde Park Art Center and the Bridge program."
+    ]
+  },
+  "order": 8
+}

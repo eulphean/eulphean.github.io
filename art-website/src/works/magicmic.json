@@ -1,0 +1,47 @@
+{
+  "slug": "magicmic",
+  "title": "Magic Mic",
+  "year": "2017",
+  "medium": "Archive, Interactive",
+  "cover": "cover.jpg",
+  "href": "/works/magicmic",
+  "group": "archive",
+  "external": false,
+  "lead": "Magic Mic is an interactive project inspired from vocal effects pedals used by live performers to augment their voices. It is specifically focussed on creating a stutter effect. It is developed as a PD (PureData) patch that collected a voice sample upon interaction. Once a sample is stored, a user can modify the sample's pitch and length by scrolling in the X or Y axis on the midipad to create effects like 'Che-che-che-check it out..' It also works as a handy sampler to collect audio samples. These samples were imported, enhanced, and used to create compositions in Ableton Live.",
+  "spec": [
+    [
+      "Year",
+      "2017"
+    ],
+    [
+      "Medium",
+      "Archive, Interactive"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Magic%20Mic"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "vid",
+      "vimeo": "197708511",
+      "poster": "cover.jpg",
+      "title": "Magic Mic",
+      "duration": "[Duration]",
+      "cap": "Magic Mic",
+      "hoverPlay": true
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "order": 42
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "janus",
+  "title": "Janus Study",
+  "year": "2020",
+  "medium": "Holon, Silkcube, Extended Reality",
+  "cover": "cover.jpeg",
+  "href": "/works/janus",
+  "group": "works",
+  "external": false,
+  "lead": "This work is an ongoing reinterpreation of Janus - a two-faced mythological figure considered a guardian of doorways, transitions, and time. It is one of the oldest symbols associated with the temporal nature of our Universe, where one head represents the past and other is the future. Traditionally, they both face away from each other. I first came across Janus in the book Ghost in the Machine",
+  "spec": [
+    [
+      "Year",
+      "2020"
+    ],
+    [
+      "Medium",
+      "Holon, Silkcube, Extended Reality"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Janus%20Study"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "pair",
+      "files": [
+        "gallery-02.jpg",
+        "gallery-03.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "vid",
+      "vimeo": "436124011",
+      "poster": "cover.jpeg",
+      "title": "Janus Study",
+      "duration": "[Duration]",
+      "cap": "Janus Study",
+      "hoverPlay": true
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "about": {
+    "title": "About the work",
+    "paragraphs": [
+      "Silent Digital Film, 7 minutes, 30 seconds"
+    ]
+  },
+  "order": 16
+}

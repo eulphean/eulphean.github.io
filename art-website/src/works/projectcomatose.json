@@ -1,0 +1,42 @@
+{
+  "slug": "projectcomatose",
+  "title": "Project Comatose",
+  "year": "2021",
+  "medium": "Interactive, Extended Reality, Artificial Life",
+  "cover": "cover.jpg",
+  "href": "http://amay.openforum.so",
+  "group": "archive",
+  "external": true,
+  "lead": "[One-line description of the work.]",
+  "spec": [
+    [
+      "Year",
+      "2021"
+    ],
+    [
+      "Medium",
+      "Interactive, Extended Reality, Artificial Life"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Visit the project ↗",
+      "href": "http://amay.openforum.so"
+    },
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Project%20Comatose"
+    }
+  ],
+  "blocks": [],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "url": "http://amay.openforum.so",
+  "order": 31
+}

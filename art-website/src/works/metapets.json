@@ -1,0 +1,90 @@
+{
+  "slug": "metapets",
+  "title": "Metapets",
+  "year": "2024",
+  "medium": "Exhibition",
+  "cover": "cover.jpg",
+  "href": "/works/metapets",
+  "group": "works",
+  "external": false,
+  "lead": "Do you have a pet? Perhaps, you need a Metapet",
+  "spec": [
+    [
+      "Year",
+      "2024"
+    ],
+    [
+      "Medium",
+      "Exhibition"
+    ]
+  ],
+  "credits": "Collaborator: Braxton Myles",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Metapets"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "img",
+      "file": "gallery-01.jpg",
+      "alt": "",
+      "cap": "[Caption]"
+    },
+    {
+      "type": "row",
+      "files": [
+        "gallery-02.jpg",
+        "gallery-03.jpg",
+        "gallery-04.jpg"
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "img",
+      "file": "gallery-05.jpg",
+      "alt": "",
+      "cap": "[Caption]"
+    },
+    {
+      "type": "row",
+      "files": [
+        "gallery-06.jpg",
+        "gallery-07.jpg",
+        "gallery-08.jpg"
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "img",
+      "file": "gallery-09.jpg",
+      "alt": "",
+      "cap": "[Caption]"
+    },
+    {
+      "type": "vid",
+      "vimeo": "1042839841",
+      "poster": "cover.jpg",
+      "title": "Metapets",
+      "duration": "[Duration]",
+      "cap": "Metapets",
+      "hoverPlay": true
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "about": {
+    "title": "About the work",
+    "paragraphs": [
+      "This ongoing investigation began with Bella, a majestic Persian cat whose flowing fur and regal demeanor sparked the imagination. Could digital art capture not just the physical form, but the essence of our beloved companions?",
+      "Using the faceted design language of Metagems"
+    ]
+  },
+  "order": 1
+}

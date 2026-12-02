@@ -1,0 +1,59 @@
+{
+  "slug": "treeoflife",
+  "title": "Tree of Life",
+  "year": "2017",
+  "medium": "Archive, Interactive, Sound",
+  "cover": "cover.jpg",
+  "href": "/works/treeoflife",
+  "group": "archive",
+  "external": false,
+  "lead": "Tree of Life is an audio-visual performance developed using handcrafted metal dishes and a custom interactive interface. The act accompanies a durational event of the unveiling of a virtual tree, around which the entire performance is crafted. The sound from the metal dishes is fed back into an audio system developed using Ableton Live, which is controlled by the touch interface. Other sound-reactive visuals blend in and out of the tree to create a non-linear mystical narrative around the act.",
+  "spec": [
+    [
+      "Year",
+      "2017"
+    ],
+    [
+      "Medium",
+      "Archive, Interactive, Sound"
+    ]
+  ],
+  "credits": "[Credits]",
+  "links": [
+    {
+      "label": "Inquire",
+      "href": "mailto:studio@amaykataria.com?subject=Inquiry%3A%20Tree%20of%20Life"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "pair",
+      "files": [
+        "gallery-02.jpg",
+        "gallery-03.jpg"
+      ],
+      "alts": [
+        "",
+        ""
+      ],
+      "cap": "[Caption]"
+    },
+    {
+      "type": "vid",
+      "vimeo": "252972419",
+      "poster": "cover.jpg",
+      "title": "Tree of Life",
+      "duration": "[Duration]",
+      "cap": "Tree of Life",
+      "hoverPlay": true
+    }
+  ],
+  "history": [
+    [
+      "[Year]",
+      "[Exhibition], [Venue]",
+      "[City]"
+    ]
+  ],
+  "order": 38
+}
