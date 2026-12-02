@@ -1,0 +1,163 @@
+---
+import { WorkHoverVideo } from "./WorkHoverVideo";
+import { WorkSlider } from "./WorkSlider";
+import { media } from "../lib/media";
+import type { BodyBlock } from "../works/types";
+
+type Props = { slug: string; blocks: BodyBlock[] };
+const { slug, blocks } = Astro.props;
+
+function asset(file: string) {
+  return media(slug, file);
+}
+
+function frame(src: string) {
+  const params = new URLSearchParams(src.split("?")[1] ?? "");
+  const width = Number(params.get("origWidth"));
+  const height = Number(params.get("origHeight"));
+  return { width: width || undefined, height: height || undefined };
+}
+---
+
+{blocks.map((block) => {
+  if (block.type === "text" || block.type === "line") {
+    return (
+      <section class="wp-txt">
+        <span class="pg-kick">{block.title}</span>
+        <div class="col">
+          {block.paragraphs.map((text) => <p>{text}</p>)}
+        </div>
+      </section>
+    );
+  }
+  if (block.type === "img") {
+    const src = asset(block.file);
+    if (!src) return null;
+    const size = frame(src);
+    return (
+      <figure class="wp-im">
+        <button
+          type="button"
+          class="wp-zoom"
+          data-lb
+          data-src={src}
+          data-cap={block.cap ?? ""}
+          aria-label={`View full screen${block.cap ? `: ${block.cap}` : ""}`}
+        >
+          <img src={src} alt={block.alt} width={size.width} height={size.height} loading="lazy" />
+        </button>
+        {block.cap ? <figcaption class="wp-cap">{block.cap}</figcaption> : null}
+      </figure>
+    );
+  }
+  if (block.type === "pair") {
+    const srcA = asset(block.files[0]);
+    const srcB = asset(block.files[1]);
+    if (!srcA || !srcB) return null;
+    const sizeA = frame(srcA);
+    const sizeB = frame(srcB);
+    const altA = block.alts?.[0] ?? "";
+    const altB = block.alts?.[1] ?? "";
+    return (
+      <figure class="wp-im">
+        <div class="wp-pair">
+          <button type="button" class="wp-zoom" data-lb data-src={srcA} data-cap={block.cap ?? ""} aria-label={`View full screen: ${altA || block.cap || "image"}`}>
+            <img src={srcA} alt={altA} width={sizeA.width} height={sizeA.height} loading="lazy" />
+          </button>
+          <button type="button" class="wp-zoom" data-lb data-src={srcB} data-cap={block.cap ?? ""} aria-label={`View full screen: ${altB || block.cap || "image"}`}>
+            <img src={srcB} alt={altB} width={sizeB.width} height={sizeB.height} loading="lazy" />
+          </button>
+        </div>
+        {block.cap ? <figcaption class="wp-cap">{block.cap}</figcaption> : null}
+      </figure>
+    );
+  }
+  if (block.type === "row") {
+    const cols = Math.min(3, Math.max(1, block.files.length));
+    return (
+      <figure class="wp-im">
+        <div class={`wp-row wp-row--${cols}`}>
+          {block.files.map((file, i) => {
+            const src = asset(file);
+            if (!src) return null;
+            const size = frame(src);
+            const alt = block.alts?.[i] ?? "";
+            return (
+              <button type="button" class="wp-zoom" data-lb data-src={src} data-cap={block.cap ?? ""} aria-label={`View full screen: ${alt || block.cap || "image"}`}>
+                <img src={src} alt={alt} width={size.width} height={size.height} loading="lazy" />
+              </button>
+            );
+          })}
+        </div>
+        {block.cap ? <figcaption class="wp-cap">{block.cap}</figcaption> : null}
+      </figure>
+    );
+  }
+  if (block.type === "slider") {
+    const slides = block.files.flatMap((file, i) => {
+      const src = asset(file);
+      if (!src) return [];
+      const size = frame(src);
+      return [{
+        src,
+        alt: block.alts?.[i] ?? block.captions?.[i] ?? block.cap ?? "",
+        cap: block.captions?.[i] ?? block.cap ?? "",
+        width: size.width,
+        height: size.height,
+      }];
+    });
+    if (!slides.length) return null;
+    return (
+      <WorkSlider
+        client:visible
+        slides={slides}
+        title={block.title ?? block.cap}
+        subtitle={block.subtitle}
+        captions={block.captions}
+      />
+    );
+  }
+  if (block.type === "vid") {
+    const poster = asset(block.poster);
+    if (!poster) return null;
+    return (
+      <WorkHoverVideo
+        client:visible
+        vimeo={block.vimeo}
+        poster={poster}
+        title={block.title}
+        duration={block.duration}
+        cap={block.cap}
+      />
+    );
+  }
+  if (block.type === "three") {
+    return (
+      <div class="wp-three">
+        {block.items.map((item) => {
+          const poster = asset(item.file);
+          const embed = `https://player.vimeo.com/video/${item.vimeo}?background=1&autopause=0&dnt=1`;
+          return (
+            <figure>
+              <button
+                type="button"
+                class="wp-zoom wp-three-panel"
+                data-lb
+                data-vimeo={item.vimeo}
+                data-src={poster}
+                data-cap={`${item.n} · ${item.label}`}
+                aria-label={`View ${item.label} full screen`}
+              >
+                <span class="wp-three-frame" aria-hidden="true">
+                  <iframe src={embed} title="" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen tabindex="-1" />
+                </span>
+              </button>
+              <figcaption><i>{item.n}</i>{item.label}</figcaption>
+            </figure>
+          );
+        })}
+      </div>
+    );
+  }
+  return null;
+})}
